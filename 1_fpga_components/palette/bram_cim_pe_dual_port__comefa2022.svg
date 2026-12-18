@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="46" viewBox="0 0 192 46" font-family="Consolas,Menlo,monospace" font-size="10">
+<rect x="0" y="0" width="64" height="30" fill="#99DEF9" stroke="#888" stroke-width="0.5"/><text x="32" y="42" text-anchor="middle" fill="#444">#99DEF9</text>
+<rect x="64" y="0" width="64" height="30" fill="#F79AAA" stroke="#888" stroke-width="0.5"/><text x="96" y="42" text-anchor="middle" fill="#444">#F79AAA</text>
+<rect x="128" y="0" width="64" height="30" fill="#231F20" stroke="#888" stroke-width="0.5"/><text x="160" y="42" text-anchor="middle" fill="#444">#231F20</text>
+</svg>

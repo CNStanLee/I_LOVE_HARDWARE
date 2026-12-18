@@ -1,0 +1,5 @@
+# 下载的论文源码缓存与转换中间文件（不入库：其中包含非 CC 许可的论文）
+.cache/
+# 检索过程日志
+catalog/discover.log
+catalog/license.log

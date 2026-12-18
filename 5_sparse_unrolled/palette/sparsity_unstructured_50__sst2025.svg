@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="704" height="46" viewBox="0 0 704 46" font-family="Consolas,Menlo,monospace" font-size="10">
+<rect x="0" y="0" width="64" height="30" fill="#305497" stroke="#888" stroke-width="0.5"/><text x="32" y="42" text-anchor="middle" fill="#444">#305497</text>
+<rect x="64" y="0" width="64" height="30" fill="#1E4E79" stroke="#888" stroke-width="0.5"/><text x="96" y="42" text-anchor="middle" fill="#444">#1E4E79</text>
+<rect x="128" y="0" width="64" height="30" fill="#2E75B5" stroke="#888" stroke-width="0.5"/><text x="160" y="42" text-anchor="middle" fill="#444">#2E75B5</text>
+<rect x="192" y="0" width="64" height="30" fill="#90AADB" stroke="#888" stroke-width="0.5"/><text x="224" y="42" text-anchor="middle" fill="#444">#90AADB</text>
+<rect x="256" y="0" width="64" height="30" fill="#9CC3E5" stroke="#888" stroke-width="0.5"/><text x="288" y="42" text-anchor="middle" fill="#444">#9CC3E5</text>
+<rect x="320" y="0" width="64" height="30" fill="#B5C6E7" stroke="#888" stroke-width="0.5"/><text x="352" y="42" text-anchor="middle" fill="#444">#B5C6E7</text>
+<rect x="384" y="0" width="64" height="30" fill="#203864" stroke="#888" stroke-width="0.5"/><text x="416" y="42" text-anchor="middle" fill="#444">#203864</text>
+<rect x="448" y="0" width="64" height="30" fill="#5B9BD5" stroke="#888" stroke-width="0.5"/><text x="480" y="42" text-anchor="middle" fill="#444">#5B9BD5</text>
+<rect x="512" y="0" width="64" height="30" fill="#BDD7EE" stroke="#888" stroke-width="0.5"/><text x="544" y="42" text-anchor="middle" fill="#444">#BDD7EE</text>
+<rect x="576" y="0" width="64" height="30" fill="#000000" stroke="#888" stroke-width="0.5"/><text x="608" y="42" text-anchor="middle" fill="#444">#000000</text>
+<rect x="640" y="0" width="64" height="30" fill="#F2F2F2" stroke="#888" stroke-width="0.5"/><text x="672" y="42" text-anchor="middle" fill="#444">#F2F2F2</text>
+</svg>

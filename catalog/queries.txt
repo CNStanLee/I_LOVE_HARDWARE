@@ -1,0 +1,200 @@
+# 层号 | 最大条数 | arXiv 查询式
+# 以 ti: 开头 = 点名论文（不做顶刊顶会过滤）；其余按主题检索，只保留 comment/journal_ref 含顶刊顶会字样的。
+
+# ---------- 第1层：FPGA 组件与结构 ----------
+1 | 5 | ti:"Koios" AND all:FPGA
+1 | 5 | ti:"Tensor Slices" AND all:FPGA
+1 | 5 | ti:"CoMeFa"
+1 | 5 | ti:"Compute RAMs"
+1 | 5 | ti:"LUXOR" AND all:FPGA
+1 | 5 | ti:"FABulous" AND all:FPGA
+1 | 5 | ti:"OpenFPGA"
+1 | 5 | ti:"RapidWright"
+1 | 5 | ti:"AutoBridge"
+1 | 5 | ti:"RapidStream"
+1 | 5 | ti:"BRAMAC"
+1 | 5 | ti:"M4BRAM"
+1 | 5 | ti:"DSP-Packing"
+1 | 5 | ti:"Rethinking Embedded Blocks"
+1 | 5 | ti:"PIR-DSP"
+1 | 5 | ti:"Double Duty" AND all:FPGA
+1 | 5 | ti:"Beyond Peak Performance" AND all:FPGA
+1 | 5 | ti:"RAD-Sim"
+1 | 5 | ti:"Hoplite" AND all:FPGA
+1 | 5 | ti:"Titan" AND all:FPGA AND all:benchmark
+1 | 5 | ti:"Verilog to Routing"
+1 | 5 | ti:"FPGA Architecture" AND all:"logic"
+1 | 60 | cat:cs.AR AND all:"FPGA architecture" AND all:"logic block"
+1 | 60 | cat:cs.AR AND all:FPGA AND all:"DSP block"
+1 | 60 | cat:cs.AR AND all:FPGA AND all:"block RAM" AND all:"in-memory"
+1 | 60 | cat:cs.AR AND all:FPGA AND all:"routing architecture"
+1 | 60 | cat:cs.AR AND all:FPGA AND all:"carry chain"
+1 | 60 | cat:cs.AR AND all:"embedded FPGA"
+1 | 60 | cat:cs.AR AND all:eFPGA
+1 | 60 | cat:cs.AR AND all:FPGA AND all:"look-up table" AND all:architecture
+1 | 60 | cat:cs.AR AND all:FPGA AND all:"switch block"
+1 | 60 | cat:cs.AR AND all:FPGA AND all:"high-level synthesis" AND all:floorplan
+1 | 60 | cat:cs.AR AND all:FPGA AND all:"partial reconfiguration"
+1 | 60 | cat:cs.AR AND all:FPGA AND all:"place and route" AND all:"open-source"
+1 | 60 | cat:cs.AR AND all:FPGA AND all:"logic synthesis" AND all:"technology mapping"
+
+# ---------- 第2层：ASIC 组件与结构 ----------
+2 | 5 | ti:"OpenRAM"
+2 | 5 | ti:"OpenROAD"
+2 | 5 | ti:"OpenLANE"
+2 | 5 | ti:"Ara" AND all:"vector processor"
+2 | 5 | ti:"Cost of Application-Class Processing"
+2 | 5 | ti:"Snitch" AND all:"RISC-V"
+2 | 5 | ti:"Manticore" AND all:"RISC-V"
+2 | 5 | ti:"Occamy" AND all:"RISC-V"
+2 | 5 | ti:"FPnew"
+2 | 5 | ti:"AXI4" AND all:"open-source"
+2 | 5 | ti:"Chipyard"
+2 | 5 | ti:"SonicBOOM"
+2 | 5 | ti:"BlackParrot"
+2 | 5 | ti:"Neural Cache"
+2 | 5 | ti:"Cheshire" AND all:"RISC-V"
+2 | 5 | ti:"MemPool" AND all:"RISC-V"
+2 | 5 | ti:"TeraPool"
+2 | 5 | ti:"Basilisk" AND all:"open-source"
+2 | 5 | ti:"FlooNoC"
+2 | 5 | ti:"iDMA"
+2 | 5 | ti:"Marsellus"
+2 | 5 | ti:"Siracusa" AND all:"RISC-V"
+2 | 5 | ti:"Vega" AND all:"IoT" AND all:"RISC-V"
+2 | 5 | ti:"ASAP7"
+2 | 60 | cat:cs.AR AND all:"standard cell" AND all:library
+2 | 60 | cat:cs.AR AND all:SRAM AND all:bitcell
+2 | 60 | cat:cs.AR AND all:"open-source" AND all:PDK
+2 | 60 | cat:cs.AR AND all:"RISC-V" AND all:"tape-out"
+2 | 60 | cat:cs.AR AND all:"RISC-V" AND all:silicon AND all:FinFET
+2 | 60 | cat:cs.AR AND all:"compute-in-memory" AND all:SRAM
+2 | 60 | cat:cs.AR AND all:"clock gating"
+2 | 60 | cat:cs.AR AND all:"clock tree"
+2 | 60 | cat:cs.AR AND all:"physical design" AND all:"open-source"
+2 | 60 | cat:cs.AR AND all:"floating-point unit"
+2 | 60 | cat:cs.AR AND all:chiplet AND all:interconnect
+2 | 60 | cat:cs.AR AND all:"network-on-chip" AND all:router AND all:"open-source"
+2 | 60 | cat:cs.AR AND all:"clock domain crossing"
+2 | 60 | cat:cs.AR AND all:"flip-flop" AND all:"standard cell"
+2 | 60 | cat:cs.AR AND all:"out-of-order" AND all:"RISC-V" AND all:core
+2 | 60 | cat:cs.AR AND all:"power gating"
+2 | 60 | cat:cs.AR AND all:"latch-based"
+2 | 60 | cat:cs.AR AND all:"scan chain"
+
+# ---------- 第3层：FPGA 运算结构 ----------
+3 | 5 | ti:"BISMO"
+3 | 5 | ti:"AddNet"
+3 | 5 | ti:"Karatsuba" AND all:FPGA
+3 | 5 | ti:"compressor tree"
+3 | 5 | ti:"FloPoCo"
+3 | 5 | ti:"da4ml"
+3 | 5 | ti:"distributed arithmetic" AND all:FPGA
+3 | 60 | cat:cs.AR AND all:FPGA AND all:multiplier AND all:LUT
+3 | 60 | cat:cs.AR AND all:"compressor tree"
+3 | 60 | cat:cs.AR AND all:"constant multiplication"
+3 | 60 | cat:cs.AR AND all:FPGA AND all:adder AND all:carry
+3 | 60 | cat:cs.AR AND all:FPGA AND all:"floating-point" AND all:operator
+3 | 60 | cat:cs.AR AND all:CORDIC
+3 | 60 | cat:cs.AR AND all:FPGA AND all:FFT
+3 | 60 | cat:cs.AR AND all:FPGA AND all:"number theoretic transform"
+3 | 60 | cat:cs.AR AND all:FPGA AND all:divider
+3 | 60 | cat:cs.AR AND all:"bit-serial" AND all:FPGA
+3 | 60 | cat:cs.AR AND all:posit AND all:hardware
+3 | 60 | cat:cs.AR AND all:FPGA AND all:DSP48
+3 | 60 | cat:cs.AR AND all:FPGA AND all:"sorting network"
+3 | 60 | cat:cs.AR AND all:FPGA AND all:"FIR filter"
+3 | 60 | cat:cs.AR AND all:"approximate multiplier"
+3 | 60 | cat:cs.AR AND all:FPGA AND all:"modular multiplication"
+3 | 60 | cat:cs.AR AND all:FPGA AND all:"systolic array"
+3 | 60 | cat:cs.AR AND all:FPGA AND all:stencil
+3 | 60 | cat:cs.AR AND all:FPGA AND all:"matrix multiplication"
+3 | 60 | cat:cs.AR AND all:"logarithmic number system"
+3 | 60 | cat:cs.AR AND all:FPGA AND all:"pipelining" AND all:retiming
+3 | 60 | cat:cs.AR AND all:FPGA AND all:"Booth"
+
+# ---------- 第4层：神经网络加速器 ----------
+4 | 5 | ti:"FINN" AND all:"Binarized Neural Network"
+4 | 5 | ti:"FINN-R"
+4 | 5 | ti:"hls4ml"
+4 | 5 | ti:"Fast inference of deep neural networks in FPGAs"
+4 | 5 | ti:"Gemmini"
+4 | 5 | ti:"VTA" AND all:"deep learning"
+4 | 5 | ti:"Eyeriss"
+4 | 5 | ti:"EIE: Efficient Inference Engine"
+4 | 5 | ti:"SCNN" AND all:"sparse"
+4 | 5 | ti:"ESE: Efficient Speech Recognition Engine"
+4 | 5 | ti:"FlightLLM"
+4 | 5 | ti:"DFX" AND all:"transformer"
+4 | 5 | ti:"HG-PIPE"
+4 | 5 | ti:"fpgaConvNet"
+4 | 5 | ti:"DNNBuilder"
+4 | 5 | ti:"Efficient Processing of Deep Neural Networks"
+4 | 5 | ti:"HPIPE"
+4 | 5 | ti:"A Survey of FPGA-Based Neural Network"
+4 | 5 | ti:"MAERI"
+4 | 5 | ti:"Timeloop"
+4 | 5 | ti:"Tailor" AND all:"hls4ml"
+4 | 60 | cat:cs.AR AND all:"CNN accelerator" AND all:FPGA
+4 | 60 | cat:cs.AR AND all:"DNN accelerator" AND all:architecture
+4 | 60 | cat:cs.AR AND all:transformer AND all:accelerator AND all:FPGA
+4 | 60 | cat:cs.AR AND all:"binarized neural network" AND all:FPGA
+4 | 60 | cat:cs.AR AND all:"quantized neural network" AND all:FPGA
+4 | 60 | cat:cs.AR AND all:dataflow AND all:"neural network" AND all:FPGA
+4 | 60 | cat:cs.AR AND all:systolic AND all:"neural network"
+4 | 60 | cat:cs.AR AND all:"large language model" AND all:FPGA
+4 | 60 | cat:cs.AR AND all:"processing element" AND all:"neural network" AND all:accelerator
+4 | 60 | cat:cs.AR AND all:"graph neural network" AND all:accelerator
+4 | 60 | cat:cs.AR AND all:attention AND all:accelerator AND all:hardware
+4 | 60 | cat:cs.AR AND all:"neural network" AND all:overlay AND all:FPGA
+4 | 60 | cat:cs.AR AND all:"neural network" AND all:ASIC AND all:"energy-efficient" AND all:accelerator
+4 | 60 | cat:cs.AR AND all:"in-memory computing" AND all:"neural network" AND all:accelerator
+4 | 60 | cat:cs.AR AND all:"vision transformer" AND all:accelerator
+4 | 60 | cat:cs.AR AND all:"line buffer"
+4 | 60 | cat:cs.AR AND all:LSTM AND all:FPGA
+4 | 60 | cat:cs.AR AND all:"neural network" AND all:FPGA AND all:"low latency"
+
+# ---------- 第5层：稀疏运算引擎 / 全展开图 ----------
+5 | 5 | ti:"LogicNets"
+5 | 5 | ti:"PolyLUT"
+5 | 5 | ti:"NeuraLUT"
+5 | 5 | ti:"LUTNet"
+5 | 5 | ti:"NullaNet"
+5 | 5 | ti:"TreeLUT"
+5 | 5 | ti:"AmigoLUT"
+5 | 5 | ti:"Unrolling Ternary Neural Networks"
+5 | 5 | ti:"Kratos" AND all:FPGA
+5 | 5 | ti:"Sextans"
+5 | 5 | ti:"Serpens" AND all:"sparse"
+5 | 5 | ti:"HiSparse"
+5 | 5 | ti:"SpArch"
+5 | 5 | ti:"MatRaptor"
+5 | 5 | ti:"ExTensor"
+5 | 5 | ti:"Sparse-TPU"
+5 | 5 | ti:"Tensaurus"
+5 | 5 | ti:"OuterSPACE"
+5 | 5 | ti:"Hardware Acceleration of Sparse and Irregular Tensor Computations"
+5 | 5 | ti:"Differentiable Weightless Neural Networks"
+5 | 5 | ti:"Deep Differentiable Logic Gate Networks"
+5 | 5 | ti:"Logic Shrinkage"
+5 | 5 | ti:"CompressedLUT"
+5 | 60 | cat:cs.AR AND all:"sparse matrix" AND all:accelerator
+5 | 60 | cat:cs.AR AND all:SpMV
+5 | 60 | cat:cs.AR AND all:SpGEMM
+5 | 60 | cat:cs.AR AND all:sparse AND all:CNN AND all:accelerator
+5 | 60 | cat:cs.AR AND all:"sparse tensor" AND all:accelerator
+5 | 60 | all:"LUT-based" AND all:"neural network" AND all:FPGA
+5 | 60 | all:unrolled AND all:FPGA AND all:"neural network"
+5 | 60 | cat:cs.AR AND all:"fine-grained" AND all:sparsity AND all:FPGA
+5 | 60 | cat:cs.AR AND all:pruning AND all:FPGA AND all:sparse
+5 | 60 | all:"weightless neural network"
+5 | 60 | cat:cs.AR AND all:"fully parallel" AND all:FPGA
+5 | 60 | cat:cs.AR AND all:sparse AND all:transformer AND all:accelerator
+5 | 60 | cat:cs.AR AND all:"graph processing" AND all:accelerator AND all:FPGA
+5 | 60 | cat:cs.AR AND all:"zero-skipping"
+5 | 60 | cat:cs.AR AND all:"compressed sparse" AND all:hardware
+5 | 60 | all:"logic gate networks"
+5 | 60 | cat:cs.AR AND all:multiplierless
+5 | 60 | cat:cs.AR AND all:"shift-add" AND all:"neural network"
+5 | 60 | cat:cs.AR AND all:sparse AND all:"triangular"
+5 | 60 | all:"lookup table" AND all:"neural network" AND all:"ultra-low latency"

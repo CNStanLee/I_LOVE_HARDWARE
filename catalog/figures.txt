@@ -1,0 +1,158 @@
+# 层 | slug | arXiv编号 | 源文件[#页] | 原图号 | 中文标题
+1 | fpga_baseline_logic_block__kratos2024 | 2407.06033 | figures/fpga_arch.pdf | 4 | 基线 FPGA 逻辑块结构（VTR 架构探索用）
+1 | bram_top_level_cim__comefa2022 | 2203.12521 | figures_bagus/Top_Level_Diagram.pdf | 4 | FPGA BRAM 顶层逻辑结构（存内计算新增模块高亮）
+1 | bram_cim_pe_dual_port__comefa2022 | 2203.12521 | figures_bagus/processing_element.pdf | 5 | BRAM 存内计算处理单元（CoMeFa-D）
+1 | bram_cim_pe_area__comefa2022 | 2203.12521 | figures_bagus/comefa_processing_element.pdf | 6 | BRAM 存内计算处理单元（CoMeFa-A）
+1 | bram_cim_rw_cycle__comefa2022 | 2203.12521 | figures_bagus/read_write_cycle_in_comefa.pdf | 7 | 单周期内的读-算-写时序
+1 | fpga_column_layouts__koios2021 | 2106.07087 | figures/arch_exploration_layouts4-crop.pdf | 5 | FPGA 列式版图（LB / DSP / BRAM 列排布）
+2 | butterfly_interconnect__mempool2021 | 2012.02973 | fig/bfly.pdf | 1 | 16x16 radix-4 蝶形互连拓扑
+2 | manycore_tile__mempool2021 | 2012.02973 | fig/tile.pdf | 2 | 众核 tile 结构（核 + SRAM + 本地互连）
+2 | manycore_cluster_hier__mempool2021 | 2012.02973 | fig/cluster.pdf | 3b | 层次化集群互连结构
+3 | dsp48e2_dataflow__sommer2022 | 2203.11028 | pictures/DSP48E2.pdf | 1 | DSP48E2 简化数据通路（预加器→乘法器→累加器）
+3 | dsp_int4_packing__sommer2022 | 2203.11028 | pictures/INT4-packing.pdf | 2 | 单个 DSP 内打包 4 个 INT4 乘法
+3 | dsp_packing_rounding_fix__sommer2022 | 2203.11028 | pictures/INT4-packing_corrected.pdf | 3 | DSP 打包的舍入修正电路
+3 | dsp_addition_packing_guardbit__sommer2022 | 2203.11028 | pictures/addition_packing_guardbit.pdf | 8 | 带保护位的加法打包
+3 | cmvm_decompose_graph__da4ml2025 | 2507.04535 | plt/decompose-example.pdf | 2 | 常数矩阵分解得到的图（CMVM 第一阶段）
+3 | cmvm_cse_example__da4ml2025 | 2507.04535 | plt/h264.pdf | 3 | 公共子表达式消除示例（H.264 常数矩阵）
+3 | cmvm_adder_graph__da4ml2025 | 2507.04535 | plt/comb.pdf | 4 | 优化前后的加法器图
+4 | dfx_appliance_arch__dfx2022 | 2209.10797 | Figures/Architecture.pdf | 5 | 多 FPGA Transformer 加速系统总体结构
+4 | dfx_core_microarch__dfx2022 | 2209.10797 | Figures/Core.pdf | 7 | 计算核微结构
+4 | dfx_processing_units__dfx2022 | 2209.10797 | Figures/Micro_Arch.pdf | 10 | 矩阵处理单元与向量处理单元
+4 | dfx_mvm_tiling__dfx2022 | 2209.10797 | Figures/Dataflow.pdf | 9 | 矩阵-向量乘的分块（tiling）方案
+4 | vit_accel_overview__hgpipe2024 | 2407.17879 | figs/overview.pdf | 4 | 全流水 ViT 加速器总览
+4 | mha_dataflow__hgpipe2024 | 2407.17879 | figs/attention_module.pdf | 5 | 多头注意力模块的数据流设计
+4 | pipeline_coarse_vs_fine__hgpipe2024 | 2407.17879 | figs/pipeline_diff.pdf | 2a | 粗粒度与细粒度流水对比
+4 | hybrid_grained_hw_view__hgpipe2024 | 2407.17879 | figs/hybrid-grained-hardware-view.pdf | 8 | 混合粒度流水的硬件视图
+5 | unrolled_dnn_overview__kratos2024 | 2407.06033 | figures/unrolled_dnn.pdf | 1 | 全展开 DNN 示意与面积增长
+5 | unrolling_factor_dataflow__kratos2024 | 2407.06033 | figures/unroll_factor.pdf | 2 | 不同输入展开因子下的数据流
+5 | gemm_adder_tree_vs_systolic__kratos2024 | 2407.06033 | figures/unroll_hardware.pdf | 3 | GEMM 硬件实现：乘加树 vs. 权重驻留脉动阵列
+5 | llut_lutnet__polylut2023 | 2309.02334 | lutnet.pdf | 1a | LUTNet：K-LUT 替换 XNOR
+5 | llut_logicnets__polylut2023 | 2309.02334 | logicnets.pdf | 1b | LogicNets：神经元整体映射为 L-LUT
+5 | llut_polylut__polylut2023 | 2309.02334 | polylut.pdf | 1c | PolyLUT：LUT 内学习分段多项式
+5 | lut_network_3layer__polylut2023 | 2309.02334 | network.pdf | 2 | 三层 LUT 网络示意
+5 | toolflow__polylut2023 | 2309.02334 | flow.pdf | 4 | PolyLUT 工具流
+5 | llut_neuralut__neuralut2024 | 2403.00849 | neuralut.pdf | 1c | NeuraLUT：LUT 内隐藏子网络
+5 | subnetwork_arch__neuralut2024 | 2403.00849 | flow.pdf | 2 | 稀疏连接的稠密子网络（带跳连）
+5 | toolflow__neuralut2024 | 2403.00849 | toolflow.pdf | 4 | NeuraLUT 四阶段工具流
+5 | treelut_binary_arch__treelut2025 | 2501.01511 | figures/binary.pdf | 3 | TreeLUT 二分类总体结构
+5 | treelut_multiclass_arch__treelut2025 | 2501.01511 | figures/multi.pdf | 4 | TreeLUT 多分类总体结构
+5 | treelut_key_generator__treelut2025 | 2501.01511 | figures/key.pdf | 5 | Key 生成层（比较器阵列）
+5 | treelut_decision_tree_arch__treelut2025 | 2501.01511 | figures/dt.pdf | 6 | 决策树的硬件结构
+5 | cmvm_flow__da4ml2025 | 2507.04535 | figures/approach.pdf | 1 | 常数矩阵-向量乘（CMVM）自动优化流程
+1 | alm_stratix10_baseline__doubleduty2025 | 2507.11709 | images/baseline.pdf | 2a | 基线 Stratix-10 ALM 结构
+1 | alm_double_duty_dd5__doubleduty2025 | 2507.11709 | images/dd5.pdf | 2b | Double-Duty-5 ALM：LUT 与加法链可同时使用
+1 | alm_double_duty_dd6__doubleduty2025 | 2507.11709 | images/dd6.pdf | 2c | Double-Duty-6 ALM
+1 | addmux_crossbar__doubleduty2025 | 2507.11709 | images/crossbar.pdf#trim=0,20,0,20 | 3 | AddMux 交叉开关：逻辑块输入到加法链直连路径
+1 | sst_slice_arch__sst2025 | 2502.03763 | 03_Architecture_Overview/SST_architecture.pdf | 2 | Systolic Sparse Tensor slice 硬核结构
+1 | sst_sparse_element_modes__sst2025 | 2502.03763 | 03_Architecture_Overview/SPE_all_sparse_modes.pdf | 3 | 脉动稀疏单元的各稀疏模式
+1 | bram_m20k_cim_top__bramac2023 | 2304.03974 | Figures/fig1_bramac_architecture.pdf | 1 | 基于 Intel M20K 改造的 BRAMAC 顶层框图
+1 | bram_dummy_array_circuit__bramac2023 | 2304.03974 | Figures/fig3_dummy_array_circuit.pdf | 3 | BRAMAC 电路模块：双端口 dummy 阵列等
+1 | bram_mac_pipeline__bramac2023 | 2304.03974 | Figures/fig5_dummy_array_pipeline.pdf | 5 | 4-bit MAC2 的流水时序
+1 | bram_cim_dataflow_compare__m4bram2023 | 2311.02758 | Figures/fig2_top_level_dataflow.pdf | 2 | 三种 BRAM 存内计算方案的顶层数据流对比
+1 | bram_m20k_m4bram_top__m4bram2023 | 2311.02758 | Figures/fig4_m4bram_architecture.pdf | 4 | 基于 M20K 改造的 M4BRAM 顶层结构
+1 | rad_fpga_noc_accel__radsim2022 | 2301.04767 | Figures/rad-2d.pdf | 1 | RAD 器件示例：FPGA 织构 + 硬核加速块 + 片上网络
+3 | multiplier_cascade_wallace_dadda__doubleduty2025 | 2507.11709 | images/trees.pdf | 1 | 4-bit 乘法器的 Cascade / Wallace / Dadda 压缩结构
+3 | unrolled_multiplier_reduction__doubleduty2025 | 2507.11709 | images/parmys-strength.pdf | 4 | 6x6 展开乘法及其压缩级
+4 | systolic_gemm_2d__sst2025 | 2502.03763 | 03_Architecture_Overview/GEMM_2D_design.pdf | 4 | 2D 脉动 GEMM：稠密实现与稀疏模式动态配置
+4 | npu_overlay_arch__radsim2022 | 2301.04767 | Figures/npu-arch.pdf | 5 | NPU overlay 结构总览
+4 | dla_bramac_arch__bramac2023 | 2304.03974 | Figures/dla_bramac_architecture.pdf | 12 | DLA 加速器结构与并行维度
+5 | sparsity_unstructured_50__sst2025 | 2502.03763 | 03_Architecture_Overview/unstructured_50_percent_sparsity.pdf | 1a | 50% 非结构化稀疏矩阵
+5 | sparsity_structured_2_4__sst2025 | 2502.03763 | 03_Architecture_Overview/structured_2_4_sparsity.pdf | 1b | 2:4 结构化稀疏矩阵及压缩格式
+2 | tile_log_crossbar_interconnect__terapool2026 | 2603.01629 | figures/interco_blockdiagram.pdf | 2 | 层次化 Tile 与对数级交叉开关互连
+2 | core_lsu_block__terapool2026 | 2603.01629 | figures/cluster_cc_lsu.pdf | 4 | Snitch 核框图（突出 LSU 与事务表）
+2 | tile_block_diagram__terapool2026 | 2603.01629 | figures/cluster_tile.pdf | 5 | Tile 框图：8 核 + 共享 FP 单元 + 本地 SRAM
+2 | cluster_top_with_layout__terapool2026 | 2603.01629 | figures/cluster_top.pdf | 6 | 集群级框图与版图视图
+2 | axi_hbml_system__terapool2026 | 2603.01629 | figures/system_hbml.pdf | 7 | 系统级高带宽存储链路（层次化 AXI + DMA）
+2 | cim_design_hierarchy__accelcim2026 | 2604.17692 | fig/CIM.drawio.pdf | 1 | SRAM 存内计算加速器的设计层次
+2 | cim_macro_array_layouts__accelcim2026 | 2604.17692 | fig/layout.drawio.pdf | 6 | 宏阵列生成器产生的版图示例
+2 | wafer_scale_cim_hierarchy__ouroboros2026 | 2603.02737 | figure/overall_architecture.pdf | 2 | 晶圆级 SRAM CIM 的层次化结构
+2 | cim_crossbar_microarch__ouroboros2026 | 2603.02737 | figure/CIM_macro.pdf | 10 | CIM crossbar 微结构
+2 | npu_chip_arch__regate2025 | 2508.02536 | figures/npu_power_gating-npu-arch.drawio.pdf | 1 | NPU 芯片结构
+2 | power_gated_pe__regate2025 | 2508.02536 | figures/power_gating_PE.pdf | 11 | 带电源门控的 PE 结构（NMOS Gated-Vdd）
+2 | power_gating_row_col_ctrl__regate2025 | 2508.02536 | figures/SA_row_col_PG_control.pdf | 12 | 脉动阵列按行/列的电源门控控制逻辑
+2 | chiplet_hardware_template__gemini2024 | 2312.16436 | figures/Hardwartemplate_0.3.pdf | 2 | 可扩展 chiplet 加速器硬件模板
+4 | accel_arch_operand_reuse__s2ta2022 | 2107.07983 | figs/npu_arch.pdf | 2 | 常见加速器结构对比（点积 / 脉动阵列 / 张量 PE）
+4 | s2ta_accelerator_overview__s2ta2022 | 2107.07983 | figs/acc-and-tpes.pdf | 9 | S2TA 加速器与 TPE 阵列总览
+4 | pipeline_stage_partition__ouroboros2026 | 2603.02737 | figure/pipe_stage.pdf | 4 | Transformer 块的流水级划分
+4 | pg_systolic_dataflow__regate2025 | 2508.02536 | figures/PG_SA_dataflow.pdf | 13 | 电源门控脉动阵列的数据流
+5 | sparse_datapaths_unrolled__s2ta2022 | 2107.07983 | figs/dbb_weight_and_activation.pdf | 3 | 空间展开的稠密 / 稀疏数据通路对比
+5 | sparse_gemm_structures__s2ta2022 | 2107.07983 | figs/sparse-gemm.pdf | 4 | 稀疏 GEMM 硬件结构及其重排开销
+5 | dbb_block_compression__s2ta2022 | 2107.07983 | figs/fig5.pdf | 7 | 4/8 密度约束块（DBB）压缩示例
+5 | parallel_sparse_mac__s2ta2022 | 2107.07983 | figs/dbb-overview.pdf | 8 | 并行稀疏 MAC 硬件（稠密 / 零值门控 / DBB）
+5 | time_unrolled_sparse_block__s2ta2022 | 2107.07983 | figs/dbb-variable.pdf | 10 | 时间展开的可变 NNZ 结构化稀疏块处理
+5 | dynamic_activation_pruning__s2ta2022 | 2107.07983 | figs/dap-fig2.pdf | 12 | 硬件动态激活剪枝阵列（级联最大池化）
+3 | multiplier_arch_ppg_ct_cpa__ufomac2024 | 2408.06935 | fig/multiplier_arch_short.pdf | 2 | 乘法器结构：部分积生成 + 压缩树 + 进位传播加法器
+3 | fused_mac_arch__ufomac2024 | 2408.06935 | fig/MAC_arch.pdf | 3 | 融合 MAC 结构
+3 | compressor_interconnect_order__ufomac2024 | 2408.06935 | fig/interconnection.pdf | 6 | 压缩树一列内的互连顺序
+3 | prefix_adder_transforms__ufomac2024 | 2408.06935 | fig/depth_fanout.pdf | 8 | 前缀加法器的两种优化变换（深度 / 扇出）
+3 | multiplier_arch__rlmul2025 | 2404.00639 | fig/Multiplier.pdf | 2 | 乘法器结构
+3 | compressor_tree_representation__rlmul2025 | 2404.00639 | fig/2d-and-3d-rep.pdf | 4 | 压缩树的矩阵 / 张量表示
+3 | mac_architectures__rlmul2025 | 2404.00639 | fig/mac/mac_new.pdf | 5 | MAC 结构（分离式与融合式）
+3 | cordic_iterative_mac__corvet2026 | 2602.19268 | iterative_cordic_mac.pdf | 5 | 迭代式 CORDIC MAC（迭代深度可运行时配置）
+3 | cordic_vector_engine__corvet2026 | 2602.19268 | vector_engine.pdf | 1 | 基于 CORDIC 的向量引擎框图
+3 | fhe_ntt_pipeline__matcha2022 | 2202.08814 | mat_pipeline_hardware2.pdf | 3 | 同态加密加速器的流水硬件
+3 | fhe_accel_arch__matcha2022 | 2202.08814 | mat_overall_arch.pdf | 4 | 加速器总体结构（存储控制 / 地址生成 / 蝶形单元）
+3 | pim_gemv_tile_arch__imagine2024 | 2410.04367 | sys-tile-arch.pdf | 3 | BRAM 存内 GEMV 引擎的系统与 tile 结构
+3 | pim_gemv_controller__imagine2024 | 2410.04367 | control-pim-arch.pdf | 4 | GEMV 控制器与 PIM 单元结构
+3 | hardblock_floorplan__imagine2024 | 2410.04367 | floorplan.pdf | 6 | 通过 floorplan 避免跨越硬核
+3 | systolic_conv_block_cascade__rapidlayout2020 | 2002.06998 | img/array.pdf | 1 | FPGA 优化脉动阵列的卷积单元（URAM / BRAM / DSP 级联）
+3 | hardblock_floorplan_block__rapidlayout2020 | 2002.06998 | img/block1.pdf | 4 | 单个卷积块的硬核布局可视化
+3 | lut_multiplication__lutmul2025 | 2411.11852 | figures/lutmul.drawio.pdf | 5 | 用查找表实现乘法
+3 | mac_pe_bitbrick__mixedprec2022 | 2208.04854 | img/BitBrick_orig.pdf | 1 | 常规 MAC PE 与可分部分积 MAC PE
+3 | pe_bitserial_vs_parallel__mixedprec2022 | 2208.04854 | img/PE_TG.pdf | 4 | PE 设计选项：位串行 / 位并行
+4 | lutmul_accel_arch__lutmul2025 | 2411.11852 | figures/hardware_architecture.drawio.pdf | 4 | 全片上数据流加速器结构
+4 | mixed_precision_dataflow__mixedprec2022 | 2208.04854 | img/dataflowScheme.pdf | 5 | 混合精度 CNN 加速器通用方案
+4 | spatial_accel_pe__salo2022 | 2206.14550 | figure/hardware.pdf | 5 | 空间型加速器与 PE 内部设计（稀疏注意力）
+4 | pe_5stage_datapath__salo2022 | 2206.14550 | figure/stage.pdf | 6 | 5 级数据通路
+4 | vit_accel_memory_hierarchy__vitality2023 | 2211.05109 | figures/hardware_overall.pdf | 6 | ViT 加速器总体结构（DRAM / SRAM / NoC / 寄存器四级存储）
+4 | intra_layer_pipeline__vitality2023 | 2211.05109 | figures/intra-layer-pipeline.pdf | 7 | 层内流水设计
+4 | dataflow_input_vs_output_stationary__vitality2023 | 2211.05109 | figures/is_os.pdf | 8 | 稠密矩阵乘的两种数据流：输入驻留 / 输出驻留
+4 | systolic_g_stationary_dataflow__vitality2023 | 2211.05109 | figures/gs_down_forward.pdf | 9 | 脉动阵列的两种候选数据流
+4 | systolic_weight_stationary__trim2025 | 2408.01254 | Figures/Example_WS_fig.pdf | 2 | 权重驻留（WS）脉动阵列
+4 | systolic_row_stationary__trim2025 | 2408.01254 | Figures/Example_RS_fig.pdf | 3 | 行驻留（RS）脉动阵列
+4 | systolic_triangular_input_movement__trim2025 | 2408.01254 | Figures/TrIM_example_fig.pdf | 5 | TrIM：三角形输入移动的脉动阵列与数据流
+4 | conv_layer_example__trim2025 | 2408.01254 | Figures/Example_CNN_fig.pdf | 1 | 卷积层运算示意
+4 | dataflow_accel_pattern__streamtensor2025 | 2509.13694 | figures/dataflow.pdf | 1 | 数据流加速器的计算模式
+4 | dataflow_path_balancing__hida2024 | 2311.03379 | figures/balance_dataflow.pdf | 8 | 数据流路径平衡（token buffer / FIFO）
+4 | vit_sparse_hw_overview__vitprune2024 | 2403.14047 | figures/hardware_overview.pdf | 6 | 稀疏 ViT 加速器硬件结构总览
+4 | swin_accel_microarch__swat2022 | 2405.17025 | figures/arch_design.pdf | 6 | 窗口注意力加速器微结构
+4 | attention_input_stationary__swat2022 | 2405.17025 | figures/row_dia_dataflow.pdf | 5 | 输入驻留数据流
+4 | lstm_scan_operator__finngl2025 | 2506.20810 | figures/Scan-2.pdf#trim=10,12,26,10 | 4 | 用 Scan 算子表达 LSTM 的循环状态计算
+4 | stream_line_buffer_arch__aocstream2023 | 2212.11438 | figures/architecture.pdf | 3 | 基于流的行缓冲（line buffer）结构
+4 | gemm_chip_arch__gemmchip2026 | 2602.11357 | img/gemm_chip_figure-f2_chip_arch_new.pdf | 2 | 16 nm DNN 加速芯片结构总览
+4 | spatial_array_2d_vs_3d__gemmchip2026 | 2602.11357 | img/gemm_chip_figure-f1_intro.pdf | 1 | 2D 空间阵列 vs. 共享存储的 3D 空间阵列
+5 | spmspm_dataflows__flexagon2023 | 2301.10852 | Figures/dataflows.pdf | 3 | 矩阵乘的三种数据流：内积 / 外积 / Gustavson
+5 | spgemm_accel_overview__flexagon2023 | 2301.10852 | Figures/High_Level_Overview.pdf | 4 | 多数据流 SpMSpM 加速器总览
+5 | merger_reduction_network__flexagon2023 | 2301.10852 | Figures/Unified_RN.pdf | 5 | 合并-归约网络（MRN）拓扑与节点微结构
+5 | spmspm_inner_product_example__flexagon2023 | 2301.10852 | Figures/Inner_product.pdf | 6 | 内积数据流运行示例
+5 | spmspm_outer_product_example__flexagon2023 | 2301.10852 | Figures/outer_product.pdf | 7 | 外积数据流运行示例
+5 | spmspm_gustavson_example__flexagon2023 | 2301.10852 | Figures/Gustavsons.pdf | 8 | Gustavson（逐行）数据流运行示例
+5 | sparse_memory_structures__flexagon2023 | 2301.10852 | Figures/L1_Memory_Hierarchy.pdf | 10 | 稀疏加速器的片上存储结构
+5 | topk_spmv_multicore__topkspmv2021 | 2103.04808 | img/topk_architecture.pdf | 4 | 多核 Top-K SpMV 框图（HBM + BS-CSR）
+5 | llut_tree__neuralutassemble2025 | 2504.00592 | Assemble_1.pdf | 1 | 单个 L-LUT 与 L-LUT 树
+5 | llut_tree_configs__neuralutassemble2025 | 2504.00592 | Assemble_2.pdf | 2 | 16 输入树的两种组装配置
+5 | lut_network_6layer__neuralutassemble2025 | 2504.00592 | NeuraLUT-Assemble.pdf | 4 | 6 层 LUT 网络的高层视图
+5 | snn_sparse_accel_overview__phi2025 | 2505.10909 | figure/overview.pdf | 3 | 分层稀疏 SNN 加速器结构总览
+5 | reconfigurable_adder_tree__phi2025 | 2505.10909 | figure/reconfig.pdf | 6 | 可重构加法树
+5 | ternary_spmm_bitserial_dataflow__sparta2027 | 2610.34824 | figs/unified_compute_model.pdf | 7 | 三值 SpMM/SpMV 与位串行注意力的统一数据流
+5 | sparse_ternary_llm_arch__sparta2027 | 2610.34824 | figs/architecture_overview.pdf | 8 | 稀疏三值 LLM 加速器结构总览
+5 | sparse_training_arch__sparsetrain2020 | 2007.13595 | fig-architecture-overview.pdf | 6a | 稀疏训练加速器总体结构
+5 | sparse_training_ppu__sparsetrain2020 | 2007.13595 | fig-architecture-ppu.pdf | 6b | 后处理单元（PPU）
+5 | sparse_training_pe__sparsetrain2020 | 2007.13595 | fig-architecture-pe.pdf | 6c | 处理单元（PE）
+5 | sparse_buffer_hierarchy__tailors2023 | 2310.00192 | fig4-final.pdf | 4 | 稀疏张量加速器的存储层次与缓冲溢出
+5 | sparse_tiling_overview__tailors2023 | 2310.00192 | fig6-final.pdf | 6 | 稀疏张量分块（tiling）概览
+5 | fibertree_matrix__sam2023 | 2208.14610 | figures/data-model-matrix.pdf | 1a | 稀疏矩阵示例
+5 | fibertree_coordinate_tree__sam2023 | 2208.14610 | figures/data-model-crdtree.pdf | 1b | 坐标 fibertree 表示
+5 | fibertree_memory_layout__sam2023 | 2208.14610 | figures/data-model-memory.pdf | 1c | 压缩格式的内存布局
+5 | fibertree_streams__sam2023 | 2208.14610 | figures/data-model-stream.pdf | 1d | 稀疏数据流（stream）表示
+5 | sam_spmm_dataflow_graph__sam2023 | 2208.14610 | figures/sam-spmm-ikj.pdf | 4 | 稀疏矩阵乘的数据流图（DCSR，ikj 顺序）
+5 | sparse_union_coiteration__sam2023 | 2208.14610 | figures/union.pdf | 5 | 并集协同迭代（union）示例
+5 | sparse_row_reducer__sam2023 | 2208.14610 | figures/reducer.pdf | 7 | 行归约器（reducer）示例
+5 | lut_dont_care_decomposition__reducedlut2025 | 2412.18579 | reducedlut_spaces.pdf | 1 | 利用无关项（don't care）压缩查找表
+5 | nm_sparse_compact_storage__nmsparse2022 | 2208.06118 | figs/TVLSI-4-algo-compressed_storage.pdf | 4 | N:M 稀疏参数矩阵的紧凑存储
+5 | nm_sparse_accel_arch__nmsparse2022 | 2208.06118 | figs/TVLSI-5-hwaccel-arch.pdf | 5 | N:M 稀疏 Transformer 加速器总体结构
+5 | matmul_engine_hier__nmsparse2022 | 2208.06118 | figs/TVLSI-5-hwaccel-dmme_microarch.pdf | 6 | 统一 MatMul 计算引擎的层次结构
+5 | pe_dense_vs_sparse_datapath__nmsparse2022 | 2208.06118 | figs/TVLSI-5-hwaccel-datapath.pdf | 7 | PE 在稠密-稠密 / 稀疏-稠密模式下的激活通路
+5 | sparsity_exploit_flows__tasd2025 | 2403.07953 | figures/tasd-high-level-fig.pdf | 1 | 利用 DNN 稀疏性的几种流程
+5 | structured_decomposition_example__tasd2025 | 2403.07953 | figures/tasd-example.pdf | 4 | 把非结构化稀疏分解为结构化稀疏之和
+5 | pe_array_tasd_dataflow__tasd2025 | 2403.07953 | figures/tasd-flow.pdf | 10 | PE 阵列与分解单元间的数据流

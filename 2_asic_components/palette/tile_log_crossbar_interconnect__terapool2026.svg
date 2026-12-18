@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="46" viewBox="0 0 1024 46" font-family="Consolas,Menlo,monospace" font-size="10">
+<rect x="0" y="0" width="64" height="30" fill="#009900" stroke="#888" stroke-width="0.5"/><text x="32" y="42" text-anchor="middle" fill="#444">#009900</text>
+<rect x="64" y="0" width="64" height="30" fill="#A5201F" stroke="#888" stroke-width="0.5"/><text x="96" y="42" text-anchor="middle" fill="#444">#A5201F</text>
+<rect x="128" y="0" width="64" height="30" fill="#019A00" stroke="#888" stroke-width="0.5"/><text x="160" y="42" text-anchor="middle" fill="#444">#019A00</text>
+<rect x="192" y="0" width="64" height="30" fill="#9A0000" stroke="#888" stroke-width="0.5"/><text x="224" y="42" text-anchor="middle" fill="#444">#9A0000</text>
+<rect x="256" y="0" width="64" height="30" fill="#9A0101" stroke="#888" stroke-width="0.5"/><text x="288" y="42" text-anchor="middle" fill="#444">#9A0101</text>
+<rect x="320" y="0" width="64" height="30" fill="#9B0202" stroke="#888" stroke-width="0.5"/><text x="352" y="42" text-anchor="middle" fill="#444">#9B0202</text>
+<rect x="384" y="0" width="64" height="30" fill="#9B0303" stroke="#888" stroke-width="0.5"/><text x="416" y="42" text-anchor="middle" fill="#444">#9B0303</text>
+<rect x="448" y="0" width="64" height="30" fill="#9C0404" stroke="#888" stroke-width="0.5"/><text x="480" y="42" text-anchor="middle" fill="#444">#9C0404</text>
+<rect x="512" y="0" width="64" height="30" fill="#9C0505" stroke="#888" stroke-width="0.5"/><text x="544" y="42" text-anchor="middle" fill="#444">#9C0505</text>
+<rect x="576" y="0" width="64" height="30" fill="#9C0606" stroke="#888" stroke-width="0.5"/><text x="608" y="42" text-anchor="middle" fill="#444">#9C0606</text>
+<rect x="640" y="0" width="64" height="30" fill="#9D0707" stroke="#888" stroke-width="0.5"/><text x="672" y="42" text-anchor="middle" fill="#444">#9D0707</text>
+<rect x="704" y="0" width="64" height="30" fill="#9D0808" stroke="#888" stroke-width="0.5"/><text x="736" y="42" text-anchor="middle" fill="#444">#9D0808</text>
+<rect x="768" y="0" width="64" height="30" fill="#000000" stroke="#888" stroke-width="0.5"/><text x="800" y="42" text-anchor="middle" fill="#444">#000000</text>
+<rect x="832" y="0" width="64" height="30" fill="#FFFFFF" stroke="#888" stroke-width="0.5"/><text x="864" y="42" text-anchor="middle" fill="#444">#FFFFFF</text>
+<rect x="896" y="0" width="64" height="30" fill="#F4E4E4" stroke="#888" stroke-width="0.5"/><text x="928" y="42" text-anchor="middle" fill="#444">#F4E4E4</text>
+<rect x="960" y="0" width="64" height="30" fill="#F5E5E5" stroke="#888" stroke-width="0.5"/><text x="992" y="42" text-anchor="middle" fill="#444">#F5E5E5</text>
+</svg>

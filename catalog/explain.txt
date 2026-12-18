@@ -1,0 +1,169 @@
+# 每张图的中文讲解。格式: slug | 讲解（一两句话：这张图画的是什么、看的时候注意什么）
+# 讲解依据原论文图题和图面内容撰写；会出现在各层 README 和 PDF 图册里。文字里不要用竖线和星号。
+
+# ---------- 第1层 ----------
+fpga_baseline_logic_block__kratos2024 | 学术界做架构探索（VTR）时常用的基线逻辑块。一个簇里有 N 个 BLE，每个 BLE 可以工作在“可分裂 K-LUT”或“算术”两种模式；输入经左侧的局部交叉开关进来，输出 O1 到 O4 回到布线通道，也反馈回交叉开关。
+alm_stratix10_baseline__doubleduty2025 | Intel Stratix 10 的 ALM 基线结构：4 个 4-LUT 逐级合成 5-LUT 和 6-LUT，两个全加器串在自上而下的进位链上，右侧是四路可选寄存的输出。后面两张图都是在它上面做改动。
+alm_double_duty_dd5__doubleduty2025 | 在基线 ALM 的加法器输入前加一级选择器（AddMux），外部信号 Z1 到 Z4 可以绕过 LUT 直接进加法器。这样加法器在用的时候，前面的 LUT 还能腾出来实现别的逻辑。红色部分就是新增的内容。
+alm_double_duty_dd6__doubleduty2025 | 同一思路的另一个版本（原文称 DD6）。和上一张图逐处对照，看 5-LUT、6-LUT 的输出和 AddMux 的接法有什么不同。
+addmux_crossbar__doubleduty2025 | 新增的 AddMux 交叉开关：把逻辑块已有的输入接到加法链的直连输入 Z1 到 Z4 上，让这些信号不经过 LUT 就能到达加法器。
+bram_top_level_cim__comefa2022 | FPGA BRAM 的顶层逻辑结构，红框是为存内计算新增或修改的模块。原图题特别说明：图上两个端口的灵敏放大器画得很远，但在物理版图里它们是相邻的，所以才有条件在旁边加一组处理单元。
+bram_cim_pe_dual_port__comefa2022 | 存内计算处理单元的一种实现（原文的 CoMeFa-D）。它夹在灵敏放大器（SA）和写驱动（WD）之间，对位线上同时读出的数据做位串行运算，再写回阵列。
+bram_cim_pe_area__comefa2022 | 处理单元的另一种实现（原文的 CoMeFa-A）。和上一张图对照着看：同样的功能，电路组织方式不同，图中用颜色区分了各组信号。
+bram_cim_rw_cycle__comefa2022 | 一个时钟周期内各控制信号的先后顺序：预充电、读字线、读选择、灵敏放大器使能、写字线、写选择、写驱动使能。读时序图时先看左侧信号名的分组，再看彩色小方块标出的关键时刻。
+fpga_column_layouts__koios2021 | 架构探索里用到的几种器件列排布。B 是 BRAM 列，L 是逻辑块列，D 是 DSP 列。上面一组从基线逐步加密硬核列，下面一组分别加重 DSP 或 BRAM 的比例。
+sst_slice_arch__sst2025 | 硬核内部是 4×4 的脉动稀疏单元（SPE）阵列。a、b 两路数据先经过阶梯状的寄存器组对齐，再从左、上两侧进入阵列，结果 c 从右下输出；虚线是只连相邻硬核的专用级联口。
+sst_sparse_element_modes__sst2025 | 单个脉动稀疏单元在各种稀疏模式下的等效结构。原图为了清楚，省略了模式切换用的选择器。
+bram_m20k_cim_top__bramac2023 | 在 Intel M20K 上改出来的 BRAMAC：主阵列不动，另外加了一个 7×160 的小阵列（dummy array）、符号扩展选择器、精度可配置的加法器和一个内嵌状态机，专门用来算乘加。新增模块全部是橙色。
+bram_dummy_array_circuit__bramac2023 | BRAMAC 的三块关键电路：(a) 双端口的 dummy 阵列，(b) 可配置的符号扩展选择器（五个相同模块里画了一个），(c) 带读写电路的一位全加器。
+bram_mac_pipeline__bramac2023 | 4 位乘加运算在两个变体里的流水时序。横轴是周期，每格写这一拍读哪行、算什么、写回哪行；相邻两次运算有重叠的周期，用虚线标出。
+bram_cim_dataflow_compare__m4bram2023 | 三种 BRAM 存内计算方案（CCB、CoMeFa、BRAMAC）的顶层数据流并排对比，假设数据字宽 4 位。对照着看：操作数放在阵列的哪里，运算发生在哪里，结果写回哪里。
+bram_m20k_m4bram_top__m4bram2023 | M4BRAM 的顶层结构，同样基于 M20K，新增模块为橙色。可以和上面的 BRAMAC 对照，看两者新增的模块有什么差别。
+rad_fpga_noc_accel__radsim2022 | 一种新型可重构器件的示意：常规 FPGA 织构，旁边一组粗粒度的加速硬核，再加一张贯穿全片的分组交换片上网络，负责各部分之间的通信。
+
+# ---------- 第2层 ----------
+butterfly_interconnect__mempool2021 | 16×16 的 radix-4 蝶形网络。每个方块是一个 4×4 的基本交换单元，两层就能把任意输入连到任意输出。
+manycore_tile__mempool2021 | 众核处理器的一个 tile：若干个核、本地的 SRAM bank、请求和响应两套互连，以及通往其他 tile 的远程请求口和响应口。
+manycore_cluster_hier__mempool2021 | 层次化的集群拓扑：64 个 tile 分成 4 组，每组 16 个，组内和组间各有一级互连。
+tile_log_crossbar_interconnect__terapool2026 | 层次化 tile 设计的总览：从核到 tile 内的存储，再到更高层次，每一级用分级的对数交叉开关连接。
+core_lsu_block__terapool2026 | Snitch 核的框图，重点画了访存单元（LSU）和它的事务表：表里记着已经发出、还没返回的读写请求，所以核可以连续发请求。
+tile_block_diagram__terapool2026 | 一个 tile 的内部：8 个核复合体、2 个共享的浮点除法 / 开方单元、单周期可达的本地交叉开关和紧耦合存储（TCDM），以及 7 组通往上层的远程请求 / 响应口。
+cluster_top_with_layout__terapool2026 | 集群级的框图配上版图视图，标出了每一级交叉开关的规模和访问 L1 存储需要几拍。
+axi_hbml_system__terapool2026 | 系统级的高带宽存储链路：层次化的 AXI 互连加模块化的 DMA 引擎，负责集群和片外大容量存储之间的批量数据搬运。
+cim_design_hierarchy__accelcim2026 | 典型存内计算加速器的设计层次。SRAM 存内计算宏的容量有限，所以数据在各层之间怎样流动是设计的重点。
+cim_macro_array_layouts__accelcim2026 | 宏阵列生成器产出的版图示例：(a) 单个存内计算宏，(b) 多个宏拼成的阵列。
+wafer_scale_cim_hierarchy__ouroboros2026 | 晶圆级系统的层次结构，从整片晶圆逐级放大到内部的计算单元。
+cim_crossbar_microarch__ouroboros2026 | 存内计算阵列（原文称 crossbar）的微结构：位单元阵列、外围读写电路，以及对各列结果求和的加法树。
+npu_chip_arch__regate2025 | 一颗 NPU 芯片的组成：脉动阵列、向量单元、片上 SRAM、DMA 引擎，以及连接 HBM 和其他芯片的控制器与 PHY。
+power_gated_pe__regate2025 | 支持电源门控的 PE（假设用 NMOS 做睡眠晶体管）。i、j 是 PE 的行列号；输入画在左边和上边，输出画在右边和下边；绿色部分全是为门控新增的逻辑。
+power_gating_row_col_ctrl__regate2025 | 脉动阵列按行、按列的电源门控控制逻辑：通过检测零权重，把某一维上没用到的 PE 整行或整列关掉。
+chiplet_hardware_template__gemini2024 | 可扩展的 chiplet 加速器硬件模板：(a) 单个计算核的内部结构，(b) 多个 chiplet 拼成的整体。
+
+# ---------- 第3层 ----------
+dsp48e2_dataflow__sommer2022 | DSP48E2 的简化数据通路：A 和 D 先在预加器里相加，再和 B 相乘，最后与 C 或级联输入相加；每一段之间都有寄存器。
+dsp_int4_packing__sommer2022 | 把两个 4 位权重和两个 4 位激活错开位置拼进 A / D 和 B 端口，一次乘法就在 P 端口的不同位域里同时得到 4 个积。`$` 是符号扩展位，`δ` 是填充位。
+dsp_packing_rounding_fix__sommer2022 | 用额外的硬件实现四舍五入修正，消除位宽打包带来的误差。橙色圆点标出的是各结果位域里假想的小数点位置。
+dsp_addition_packing_guardbit__sommer2022 | 两个窄加法共用一个宽加法器：中间插一位保护位，接住低位那个加法的进位，不让它串进高位那个加法。
+cmvm_decompose_graph__da4ml2025 | 算法的第一阶段：把常数矩阵的各列看成图的顶点，边权是把一列变成另一列需要多少个非零数字，然后取最小生成树（彩色边）来分解矩阵。
+cmvm_cse_example__da4ml2025 | 第二阶段的公共子表达式消除。同色的框圈出重复出现的两项组合，出现次数最多的（如 x0 + x3）先实现；每一步被消掉的部分用底色标出。
+cmvm_adder_graph__da4ml2025 | H.264 变换矩阵的加法器图：优化前要 12 个加法器，优化后只要 8 个。方块是加法器或减法器，边的颜色表示系数的符号和大小。
+multiplier_cascade_wallace_dadda__doubleduty2025 | 同一个 4 位乘法器的三种压缩方式。蓝色圆角矩形是一条全加器链，黑色胶囊形是一个用 LUT 实现的压缩器，每条横线隔开一级压缩。
+unrolled_multiplier_reduction__doubleduty2025 | 一个 6×6 展开乘法的例子：乘数已知时，各级压缩里会出现重复的加法链；图中逐级标出了每一级压缩的强度。
+multiplier_arch_ppg_ct_cpa__ufomac2024 | 乘法器三段式结构的全貌：部分积生成，压缩树（橙框是 2:2 压缩器，蓝框是 3:2 压缩器），最后是由前缀网络构成的进位传播加法器。
+fused_mac_arch__ufomac2024 | 常规 MAC（乘法器后面再接一个累加器）和融合 MAC（把被累加数并进压缩树，只做一次进位传播）的结构对比。
+compressor_interconnect_order__ufomac2024 | 压缩树一列之内的互连顺序示例：同一列里的压缩器谁接谁的输出，会影响关键路径的长短。
+prefix_adder_transforms__ufomac2024 | 前缀网络上的两种优化变换：一种用来降低深度，另一种用来降低扇出。
+multiplier_arch__rlmul2025 | 另一篇论文画的乘法器结构：左边是部分积生成、压缩树、最终加法器三步流程，右边配了对应的点图。
+compressor_tree_representation__rlmul2025 | 压缩树的两种数字化表示：矩阵表示记录每一列用了几个压缩器，张量表示再加上“第几级”这一维；右边是对应的点图。
+mac_architectures__rlmul2025 | 几种 MAC 结构的对比：累加器接在乘法器之后，或者把累加并进压缩树。
+cordic_iterative_mac__corvet2026 | 迭代式 CORDIC 乘加单元：X、Y、Z 三路各有输入选择器、寄存器和加减器，一级硬件反复迭代，迭代次数可以在运行时配置。
+cordic_vector_engine__corvet2026 | 以 CORDIC 向量引擎为核心的轻量级加速器框图，可以看到控制、存储和向量运算几部分之间的关系。
+fhe_ntt_pipeline__matcha2022 | 同态加密加速器里自举运算的流水安排：(a) 计算流程，(b) 流水各级分别在做什么。
+fhe_accel_arch__matcha2022 | 加速器的总体结构和内部的两种运算核。图中缩写：mem. ctrl 存储控制，addr gen. 地址生成，twid 旋转因子，butt. 蝶形单元，shift. 移位器。
+pim_gemv_tile_arch__imagine2024 | BRAM 存内的矩阵-向量乘引擎：(a) 数据和指令怎样流过整个引擎，(b) 在一个 tile 内部怎样流动。
+pim_gemv_controller__imagine2024 | (a) 矩阵-向量乘控制器的结构，(b) 改造后的存内计算单元。
+hardblock_floorplan__imagine2024 | 用 floorplan 约束避免逻辑跨越不相关的硬核：(a) 约束前的布局和连线，(b) 加上的 floorplan，(c) 最终设计的布局和连线。这张图是工具截图，属于位图。
+systolic_conv_block_cascade__rapidlayout2020 | 面向 FPGA 优化的脉动阵列里的一个卷积单元，由 URAM、RAMB18、DSP48 三类硬核组成；加粗的箭头是硬核之间的专用级联线。
+hardblock_floorplan_block__rapidlayout2020 | 单个卷积块里各硬核的摆放位置。彩色竖条是 DSP48、BRAM、URAM 所在的列，灰色区域是包住所有硬核和连线的外接多边形。
+lut_multiplication__lutmul2025 | 用 LUT6_2 原语实现乘法：把权重和 4 位激活的乘积表写进 LUT 的 INIT，4 个 LUT6_2 的 8 个输出拼成 8 位乘积。原图题说明图中嵌入的是两个示例权重的乘积。
+mac_pe_bitbrick__mixedprec2022 | 输入字长 4 位时的两种 MAC PE：(a) 常规乘法器，(b) 把部分积生成拆成 2 位乘 2 位的小块，可以重组成不同精度。
+pe_bitserial_vs_parallel__mixedprec2022 | PE 的几种设计选项：输入按位串行还是位并行处理；部分和用加法树合并（Sum-Apart），还是不设加法树（Sum-Together）。
+
+# ---------- 第4层 ----------
+dfx_appliance_arch__dfx2022 | 多 FPGA 文本生成系统的全貌：左边是 GPT-2 模型怎样切分并行，中间是切分后的模型怎样映射到多块 FPGA，右边是单块加速器的微结构。
+dfx_core_microarch__dfx2022 | 单个计算核的微结构，可以看到内部的模块划分和它们之间的连接。
+dfx_processing_units__dfx2022 | 两种处理单元的内部结构：(a) 矩阵处理单元，(b) 向量处理单元。
+dfx_mvm_tiling__dfx2022 | 矩阵-向量乘的分块方案：矩阵从 HBM 里按块取出，和寄存器堆里的向量逐块相乘。
+vit_accel_overview__hgpipe2024 | 三级放大的总览图：FPGA 级（处理器、DMA 和流水主体），块间级（注意力和 MLP 模块之间的 FIFO 与残差连接），块内级（LayerNorm、矩阵乘、GeLU 等算子和各自的控制器）。
+mha_dataflow__hgpipe2024 | 多头注意力模块的数据流设计：把注意力计算拆成几个阶段，阶段之间用流和缓冲衔接。
+pipeline_coarse_vs_fine__hgpipe2024 | 粗粒度流水和细粒度流水在时间轴上的对比：粗粒度按整块数据交接，细粒度逐元素流动，各级重叠得更紧。
+hybrid_grained_hw_view__hgpipe2024 | 混合粒度流水的硬件视图：各个算子模块按什么粒度衔接，缓冲放在哪里。
+systolic_gemm_2d__sst2025 | 二维脉动阵列做矩阵乘：(a) 稠密实现，(b) 运行时在各种稀疏模式之间切换的配置。
+npu_overlay_arch__radsim2022 | NPU overlay 的总览：中间是指令译码与分发，上方是几个矩阵-向量单元，下方是各类向量运算单元。红色连线是对延迟敏感的通道。
+dla_bramac_arch__bramac2023 | (a) DLA 加速器的结构，(b) 卷积计算沿各个维度的并行方式，(c) 接入 BRAMAC 之后的结构（只画了一个 PE）。
+accel_arch_operand_reuse__s2ta2022 | 三类常见加速器结构在“操作数复用”上的差别：左边点积式，中间脉动阵列，右边空间阵列。
+s2ta_accelerator_overview__s2ta2022 | (a) 加速器总览：张量 PE 阵列、动态激活剪枝、本地 SRAM 和微控制器；(b) 起是几种 PE 配置，从最简单的标量 MAC 到支持结构化稀疏的版本。
+pipeline_stage_partition__ouroboros2026 | 把一个 Transformer 块切成若干流水级的划分方式。
+pg_systolic_dataflow__regate2025 | 阵列的一个维度没有用满时，电源门控的脉动阵列怎样工作。图例区分了已关断、正在关断、计算中、空闲、正在上电几种状态的 PE。
+lutmul_accel_arch__lutmul2025 | 全片上的流式加速器结构：各层模块串成流水，权重和中间结果都放在片上，不使用 DRAM 或 HBM。
+mixed_precision_dataflow__mixedprec2022 | 混合精度 CNN 加速器的通用方案：片外存储，权重、激活、部分和三个缓冲，加一个 PE 阵列。
+spatial_accel_pe__salo2022 | 面向稀疏注意力的空间型加速器：左边是按注意力稀疏模式排布的 PE 阵列，右边是单个 PE 的内部设计。
+pe_5stage_datapath__salo2022 | PE 行和加权求和模块的 5 级数据通路，不同颜色的箭头对应不同的流水级。
+vit_accel_memory_hierarchy__vitality2023 | 加速器全貌：DRAM、SRAM、片上网络、寄存器四级存储；运算部分由几个前 / 后处理器（累加、除法、加法阵列）和一个脉动阵列组成。
+intra_layer_pipeline__vitality2023 | 层内流水的时间线：累加阵列、除法阵列、加法阵列、脉动阵列各自在什么时候工作。前处理和后处理的开销被安排在主运算的同时进行。
+dataflow_input_vs_output_stationary__vitality2023 | 稠密矩阵乘的两种数据流：(a) 输入驻留，部分和向下逐级累加；(b) 输出驻留，部分和在 PE 内部累加。
+systolic_g_stationary_dataflow__vitality2023 | 同一个脉动阵列上的两种候选数据流，区别在于让哪一个中间矩阵留在 PE 里不动。
+systolic_weight_stationary__trim2025 | 权重驻留脉动阵列：输入从左向右移动，部分和自上而下累加，FIFO 负责在时间上对齐。(b) 用 5×5 输入、3×3 卷积核的例子说明数据怎样重排，红色是重复出现的冗余数据。
+systolic_row_stationary__trim2025 | 行驻留脉动阵列（3×3 个 PE）：权重行水平广播，输入行沿对角线广播，部分和竖直累加。(b) 列出了每个 PE 在各拍做的乘法。
+systolic_triangular_input_movement__trim2025 | TrIM 结构：3×3 个 PE 加两个移位寄存器缓冲，让输入沿三角形的路径移动。(b) 逐拍列出每个 PE 的运算：蓝色是从外部新取的输入，红色是从右向左复用的，橙色是沿对角线复用的，绿色是加法树的输出。
+conv_layer_example__trim2025 | 卷积层运算示意：(a) N 个三维卷积核作用在 M 个输入特征图上，得到 N 个输出特征图；(b) 一个 5×5 输入和 3×3 卷积核做二维卷积的例子。
+dataflow_accel_pattern__streamtensor2025 | 数据流加速器的计算模式示意：算子之间用流连接，数据一边流动一边被处理。
+dataflow_path_balancing__hida2024 | 平衡数据通路：(a) 原始调度，(b)(c) 两种优化后的调度。虚线框是 1 位的 token 缓冲；太深的 FIFO 放到片外存储里，经 AXI 访问。
+vit_sparse_hw_overview__vitprune2024 | 稀疏 ViT 加速器的硬件结构总览。这张图用的是深色实心块配白字，在本书收录的图里比较少见。
+swin_accel_microarch__swat2022 | 面向窗口注意力的加速器微结构。
+attention_input_stationary__swat2022 | 窗口注意力计算采用的输入驻留数据流。
+lstm_scan_operator__finngl2025 | 用 Scan 算子表达 LSTM 的循环计算：黄、红、蓝三种箭头分别标出每个时间步里输入数据处理和状态更新的路径。
+stream_line_buffer_arch__aocstream2023 | 流式行缓冲结构：底部是逐层串联的流水，放大的那一层里有 (K−1) 行的行缓冲、权重缓冲、一组 PE、累加缓冲和输出单元。
+gemm_chip_arch__gemmchip2026 | 一颗 16 nm DNN 加速芯片的结构总览。
+spatial_array_2d_vs_3d__gemmchip2026 | (a) 数据缓冲和分发器各自独立的 2D 空间阵列，(b) 共享存储加数据流送器的 3D 空间阵列，(c) 两者在相同分块策略下的存储占用对比。
+
+# ---------- 第5层 ----------
+unrolled_dnn_overview__kratos2024 | 全展开 DNN 的示意，以及一个 64×64 矩阵乘在 FPGA 上的面积：朴素展开要占 63% 的器件，经过专用化 ①、剪枝 ②、量化 ③ 之后面积缩小约 600 倍，只占 0.1%。
+unrolling_factor_dataflow__kratos2024 | (a) 矩阵乘和 (b) 卷积在三种输入展开因子下的数据流：逐像素、整行并行、全展开。权重始终是全展开的。
+gemm_adder_tree_vs_systolic__kratos2024 | 矩阵乘的两种全展开硬件实现：(a) 乘加树，(b) 权重驻留脉动阵列。
+llut_lutnet__polylut2023 | LUTNet：用 K-LUT（图中是 3-LUT）代替二值网络里的 XNOR。每个 LUT 的额外输入是从输入向量里随机挑选的。
+llut_logicnets__polylut2023 | LogicNets：把“线性组合 + 批归一化 + 量化激活”整体当成一张逻辑 LUT。
+llut_polylut__polylut2023 | PolyLUT：LUT 内部先生成输入的各个单项式再求和，表里装的是多元多项式。
+lut_network_3layer__polylut2023 | 一个三层网络的示意：每个方块是一个神经元（线性或多项式函数加激活），层与层之间只有稀疏的连接。
+toolflow__polylut2023 | 工具流：从训练到生成硬件的各个步骤。红色标出的是相对 LogicNets 工具流改动的部分。
+llut_neuralut__neuralut2024 | NeuraLUT 的逻辑 LUT：框里是一个全连接的小网络，末端接量化。
+subnetwork_arch__neuralut2024 | NeuraLUT 的整体结构：每个子网络内部是稠密的（带跳连），子网络之间是稀疏连接。
+toolflow__neuralut2024 | NeuraLUT 从训练到硬件实现的四阶段工具流。
+treelut_binary_arch__treelut2025 | 二分类的总体结构：输入先过 key 生成层，再进 M 棵决策树，最后把各棵树的输出和偏置加起来。
+treelut_multiclass_arch__treelut2025 | 多分类版本：每个类别有自己的一组决策树和一个加法器，key 生成层共用。
+treelut_key_generator__treelut2025 | key 生成层：每个三角形是一个比较器，把一个输入特征和一个阈值比较，输出一位的 key。
+treelut_decision_tree_arch__treelut2025 | 一棵决策树的硬件结构：(a) 树本身，(b) 用 key 的逻辑组合选出叶子值的电路。
+cmvm_flow__da4ml2025 | 常数矩阵-向量乘的自动优化流程：先用图方法把常数矩阵分解成两个子矩阵，再分别做公共子表达式消除，得到加法器更少、延迟更低的加法树。
+sparsity_unstructured_50__sst2025 | 稀疏度 50% 的非结构化稀疏矩阵：零可以出现在任何位置，没有规律。
+sparsity_structured_2_4__sst2025 | 2:4 结构化稀疏：每 4 个元素里恰好 2 个非零。压缩后只存非零值，外加每个值一个 2 位的位置索引。
+sparse_datapaths_unrolled__s2ta2022 | 吞吐相同（每拍 16 次运算）的几种空间展开数据通路：稠密、随机稀疏加时钟门控、DBB 结构化稀疏。每个方案下面的红绿文字给出能耗、硬件利用率和操作数带宽。
+sparse_gemm_structures__s2ta2022 | 通用的稀疏矩阵乘硬件需要显式重排数据，带来额外开销（红色模块）：(a) 计算前先收集操作数，(b) 计算后把结果分发到分布式累加器。
+dbb_block_compression__s2ta2022 | 4/8 DBB 的例子：沿通道方向每 8 个元素一块，每块最多 4 个非零。压缩后只存非零值和一个位置掩码 M；权重和激活都可以这样压缩。
+parallel_sparse_mac__s2ta2022 | 并行稀疏乘加硬件的演进：(a) 稠密的 8 路点积，(b) 加上零值时钟门控，(c) 权重用 4/8 DBB，只需要 4 个乘加单元，各配一个 8:1 选择器，(d) 权重和激活都用 DBB，选择器降为 4:1，(e) 激活一侧改成按时间展开。
+time_unrolled_sparse_block__s2ta2022 | 时间展开的结构化稀疏处理：每块的非零个数可以连续变化（从全稠密到 87.5% 稀疏），硬件利用率始终是 100%，操作数带宽不变。
+dynamic_activation_pruning__s2ta2022 | 硬件上的动态激活剪枝：一串级联的“取最大幅值”单元，每一级选出当前幅值最大的元素并把它排除（红色），选够规定的个数为止，同时得到位置掩码。
+spmspm_dataflows__flexagon2023 | 矩阵乘的六种循环嵌套顺序（内积、外积、Gustavson 三种数据流，各分以 M 或 N 为外层两种）。为了看得清，画的是稠密矩阵。
+spgemm_accel_overview__flexagon2023 | 多数据流稀疏矩阵乘加速器的高层总览，以及它运行时经历的几个阶段。
+merger_reduction_network__flexagon2023 | (a) 合并-归约网络的树形拓扑，(b) 加法器 / 比较器节点的微结构，(c) 乘法器的微结构。
+spmspm_inner_product_example__flexagon2023 | 内积数据流在加速器上的运行示例：逐个阶段画出各节点的配置和数据流向。带星号的是部分和。
+spmspm_outer_product_example__flexagon2023 | 外积数据流的运行示例。带星号表示输出的还是部分和，不是最终结果，后面还要合并。
+spmspm_gustavson_example__flexagon2023 | Gustavson（逐行）数据流的运行示例。带星号的同样是部分和。
+sparse_memory_structures__flexagon2023 | 加速器里的几种片上存储结构。
+topk_spmv_multicore__topkspmv2021 | 多核 Top-K 稀疏矩阵-向量乘的框图：矩阵分成若干分区，每个核处理一个分区、从 HBM 读取按包组织的压缩数据，各自求出局部的 Top-K 再汇总。
+llut_tree__neuralutassemble2025 | 左边是单个 NeuraLUT 的逻辑 LUT，右边是 NeuraLUT-Assemble 把多个逻辑 LUT 组装成的树。圆点表示仿射变换，f 是激活函数。
+llut_tree_configs__neuralutassemble2025 | 16 输入的树的两种组装配置。红色连接由最初的稠密训练阶段决定，黑色连接始终固定。
+lut_network_6layer__neuralutassemble2025 | 一个 6 层示例网络的高层视图。
+snn_sparse_accel_overview__phi2025 | 利用分层稀疏模式的脉冲神经网络加速器的总体结构。
+reconfigurable_adder_tree__phi2025 | 可重构加法树及其配置示例。
+ternary_spmm_bitserial_dataflow__sparta2027 | 把三值权重的稀疏矩阵乘和位串行注意力统一到同一套数据流里：(a) 解码阶段的稀疏矩阵-向量乘，(b) 预填充阶段的稀疏矩阵-矩阵乘，(c) 位串行注意力。
+sparse_ternary_llm_arch__sparta2027 | 稀疏三值大模型加速器的结构总览。
+sparse_training_arch__sparsetrain2020 | 稀疏训练加速器的总体结构：控制器、缓冲、一组 PE 和后处理单元，外接片外存储。
+sparse_training_ppu__sparsetrain2020 | 后处理单元（PPU）：累加、ReLU 和格式转换。
+sparse_training_pe__sparsetrain2020 | 处理单元（PE）：几个端口各带格式转换器，中间是乘加单元，另有寄存器和数据合并器。
+sparse_buffer_hierarchy__tailors2023 | 左：典型的加速器存储层次（全局缓冲、PE 缓冲、运算），每个缓冲配一个地址生成器。中、右：缓冲上的几种操作，以及数据什么时候可以被释放。
+sparse_tiling_overview__tailors2023 | 稀疏张量的分块过程。深色格是非零：先按全局平均稀疏度估一个初始块大小，再采样若干块（黄色虚线框）看实际占用，最后调整出最终分块（黄色实线框）。
+fibertree_matrix__sam2023 | 示例用的稀疏矩阵，共 5 个非零元素。
+fibertree_coordinate_tree__sam2023 | 同一个矩阵画成坐标树：第一层是有非零的行号，第二层是各行里非零的列号，叶子是数值。
+fibertree_memory_layout__sam2023 | 坐标树在内存里的样子（DCSR 格式）：每一层是一个段数组加一个坐标数组，最后是数值数组。
+fibertree_streams__sam2023 | 同样的数据作为“流”在硬件里传递：数据之间夹着表示一个 fiber 结束的停止记号，最后是表示整个流结束的完成记号。时间方向是从右向左。
+sam_spmm_dataflow_graph__sam2023 | 稀疏矩阵乘（按行的线性组合，i、k、j 顺序）的数据流图。点线、实线、双线箭头分别表示引用流、坐标流、数值流。
+sparse_union_coiteration__sam2023 | 并集协同迭代的例子：两个稀疏向量相加，只要任一方在某个坐标上有值就要输出。
+sparse_row_reducer__sam2023 | 行归约器的例子：把前面那个示例矩阵的各列累加起来。
+lut_dont_care_decomposition__reducedlut2025 | 利用无关项的例子：训练数据里从未出现过的输入，对应的表项可以任意取值，查找表因此可以分解得更小。
+nm_sparse_compact_storage__nmsparse2022 | N:M 稀疏参数矩阵的紧凑存储（图中是 2:4）：只存非零元素，矩阵缩小一半，另外加一张标记位置的位掩码。
+nm_sparse_accel_arch__nmsparse2022 | 加速器由计算、存储、控制三类模块组成。红色箭头传控制信号，黑色箭头传数据。
+matmul_engine_hier__nmsparse2022 | 矩阵乘引擎的层次：(a) H 个并行的统一计算引擎，(b) 每个引擎由 R×C 个统一的脉动 PE 组成，(c) 非零元素选择器，(d) N 路并行乘加。
+pe_dense_vs_sparse_datapath__nmsparse2022 | 同一个 PE 在 (a) 稠密-稠密和 (b) 稀疏-稠密两种模式下各自被激活的通路。
+sparsity_exploit_flows__tasd2025 | 利用 DNN 稀疏性的几条路线的对比，最后一行是该文提出的做法。
+structured_decomposition_example__tasd2025 | 用一个 2×8 的矩阵演示分解：先取出一个结构化稀疏的部分，对剩下的余项再取一个结构化稀疏的部分，几项相加近似原矩阵。
+pe_array_tasd_dataflow__tasd2025 | PE 阵列和分解单元之间的数据流：PE 阵列的输出送进各个分解单元，变成下一层要用的结构化稀疏输入。
