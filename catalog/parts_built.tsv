@@ -1,0 +1,23 @@
+id	tier	slug	x	y	w	h	zh	cite
+lut	1	fpga_baseline_logic_block__kratos2024	90	23	76	28	LUT 查找表	Dai et al., FPL 2024
+mux	1	fpga_baseline_logic_block__kratos2024	164	29	30	30	MUX 选择器	Dai et al., FPL 2024
+frac_lut	1	fpga_baseline_logic_block__kratos2024	78	16	197.6	74	可分裂 LUT	Dai et al., FPL 2024
+ff_outmux	1	fpga_baseline_logic_block__kratos2024	192	22	83.6	30	触发器与输出选择器	Dai et al., FPL 2024
+adder_carry	1	fpga_baseline_logic_block__kratos2024	160	92	38	42	全加器与进位链	Dai et al., FPL 2024
+arith_mode	1	fpga_baseline_logic_block__kratos2024	78	90	197.6	82	算术模式	Dai et al., FPL 2024
+local_xbar	1	fpga_baseline_logic_block__kratos2024	0	0	80	200	局部交叉开关	Dai et al., FPL 2024
+ble_stack	1	fpga_baseline_logic_block__kratos2024	78	171	197.6	23	BLE 的重复	Dai et al., FPL 2024
+routing_chan	1	fpga_baseline_logic_block__kratos2024	0	169	275.6	43.4	布线通道	Dai et al., FPL 2024
+alm_4lut	1	alm_stratix10_baseline__doubleduty2025	100	24	118	80	ALM 里的 4-LUT	Pun et al., FPL 2025
+alm_adder	1	alm_stratix10_baseline__doubleduty2025	228	30	100	132	ALM 里的全加器	Pun et al., FPL 2025
+alm_56lut	1	alm_stratix10_baseline__doubleduty2025	332	118	110	173	5-LUT 与 6-LUT	Pun et al., FPL 2025
+alm_outstage	1	alm_stratix10_baseline__doubleduty2025	490	45	145	140	ALM 的输出级	Pun et al., FPL 2025
+conn_block	1	addmux_crossbar__doubleduty2025	20	166.5	222	118.5	连接盒	Pun et al., FPL 2025
+dsp_inreg	3	dsp48e2_dataflow__sommer2022	70	200	400	240	输入寄存器与位宽标注	Sommer et al., FPL 2022
+dsp_preadd	3	dsp48e2_dataflow__sommer2022	70	180	1040	640	预加器	Sommer et al., FPL 2022
+dsp_mult	3	dsp48e2_dataflow__sommer2022	1080	560	650	360	乘法器	Sommer et al., FPL 2022
+dsp_postadd	3	dsp48e2_dataflow__sommer2022	1720	30	800	920	后加器、输出寄存器与级联输出	Sommer et al., FPL 2022
+sst_spe	1	sst_slice_arch__sst2025	228	190	110	100	脉动阵列单元	Taka et al., FPGA 2025
+sst_regs	1	sst_slice_arch__sst2025	91	207	128	152	阶梯寄存器组	Taka et al., FPGA 2025
+sst_cascade	1	sst_slice_arch__sst2025	125	22	356	160	硬核边界与专用级联输入	Taka et al., FPGA 2025
+col_floorplan	3	hardblock_floorplan_block__rapidlayout2020	24	22	370	187	硬核块按列排布	Zhang et al., FPL 2020

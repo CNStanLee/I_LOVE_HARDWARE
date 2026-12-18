@@ -189,6 +189,35 @@
 | [structured_decomposition_example__tasd2025](5_sparse_unrolled/svg/structured_decomposition_example__tasd2025.svg) | 把非结构化稀疏分解为结构化稀疏之和 | Geonhwa Jeong et al., *Enabling Unstructured Sparse Acceleration on Structured Sparse Accelerators* | MLSys 2025 · [arXiv:2403.07953](https://arxiv.org/abs/2403.07953) | Fig. 4 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |  |
 | [pe_array_tasd_dataflow__tasd2025](5_sparse_unrolled/svg/pe_array_tasd_dataflow__tasd2025.svg) | PE 阵列与分解单元间的数据流 | Geonhwa Jeong et al., *Enabling Unstructured Sparse Acceleration on Structured Sparse Accelerators* | MLSys 2025 · [arXiv:2403.07953](https://arxiv.org/abs/2403.07953) | Fig. 10 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |  |
 
+## 零件裁剪图（22 张）
+
+由 `catalog/parts.txt` 定义：从上面的整图里裁出局部（只改写 SVG 的 viewBox，不重画、不改色、不改字），用在第 1 层开头的“先认识零件”一节。只裁允许演绎的许可（CC BY / CC BY-SA / CC0），裁剪图沿用来源图的许可，文件头注释里写有出处和裁剪范围。
+
+| 零件图 | 内容 | 裁自 | 裁剪框 x,y,w,h | 许可 |
+|---|---|---|---|---|
+| [lut](1_fpga_components/parts/lut.svg) | LUT 查找表 | [fpga_baseline_logic_block__kratos2024](1_fpga_components/svg/fpga_baseline_logic_block__kratos2024.svg)（Dai et al., FPL 2024，Fig. 4） | 90,23,76,28 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [mux](1_fpga_components/parts/mux.svg) | MUX 选择器 | [fpga_baseline_logic_block__kratos2024](1_fpga_components/svg/fpga_baseline_logic_block__kratos2024.svg)（Dai et al., FPL 2024，Fig. 4） | 164,29,30,30 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [frac_lut](1_fpga_components/parts/frac_lut.svg) | 可分裂 LUT | [fpga_baseline_logic_block__kratos2024](1_fpga_components/svg/fpga_baseline_logic_block__kratos2024.svg)（Dai et al., FPL 2024，Fig. 4） | 78,16,197.6,74 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [ff_outmux](1_fpga_components/parts/ff_outmux.svg) | 触发器与输出选择器 | [fpga_baseline_logic_block__kratos2024](1_fpga_components/svg/fpga_baseline_logic_block__kratos2024.svg)（Dai et al., FPL 2024，Fig. 4） | 192,22,83.6,30 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [adder_carry](1_fpga_components/parts/adder_carry.svg) | 全加器与进位链 | [fpga_baseline_logic_block__kratos2024](1_fpga_components/svg/fpga_baseline_logic_block__kratos2024.svg)（Dai et al., FPL 2024，Fig. 4） | 160,92,38,42 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [arith_mode](1_fpga_components/parts/arith_mode.svg) | 算术模式 | [fpga_baseline_logic_block__kratos2024](1_fpga_components/svg/fpga_baseline_logic_block__kratos2024.svg)（Dai et al., FPL 2024，Fig. 4） | 78,90,197.6,82 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [local_xbar](1_fpga_components/parts/local_xbar.svg) | 局部交叉开关 | [fpga_baseline_logic_block__kratos2024](1_fpga_components/svg/fpga_baseline_logic_block__kratos2024.svg)（Dai et al., FPL 2024，Fig. 4） | 0,0,80,200 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [ble_stack](1_fpga_components/parts/ble_stack.svg) | BLE 的重复 | [fpga_baseline_logic_block__kratos2024](1_fpga_components/svg/fpga_baseline_logic_block__kratos2024.svg)（Dai et al., FPL 2024，Fig. 4） | 78,171,197.6,23 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [routing_chan](1_fpga_components/parts/routing_chan.svg) | 布线通道 | [fpga_baseline_logic_block__kratos2024](1_fpga_components/svg/fpga_baseline_logic_block__kratos2024.svg)（Dai et al., FPL 2024，Fig. 4） | 0,169,275.6,43.4 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [alm_4lut](1_fpga_components/parts/alm_4lut.svg) | ALM 里的 4-LUT | [alm_stratix10_baseline__doubleduty2025](1_fpga_components/svg/alm_stratix10_baseline__doubleduty2025.svg)（Pun et al., FPL 2025，Fig. 2a） | 100,24,118,80 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [alm_adder](1_fpga_components/parts/alm_adder.svg) | ALM 里的全加器 | [alm_stratix10_baseline__doubleduty2025](1_fpga_components/svg/alm_stratix10_baseline__doubleduty2025.svg)（Pun et al., FPL 2025，Fig. 2a） | 228,30,100,132 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [alm_56lut](1_fpga_components/parts/alm_56lut.svg) | 5-LUT 与 6-LUT | [alm_stratix10_baseline__doubleduty2025](1_fpga_components/svg/alm_stratix10_baseline__doubleduty2025.svg)（Pun et al., FPL 2025，Fig. 2a） | 332,118,110,173 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [alm_outstage](1_fpga_components/parts/alm_outstage.svg) | ALM 的输出级 | [alm_stratix10_baseline__doubleduty2025](1_fpga_components/svg/alm_stratix10_baseline__doubleduty2025.svg)（Pun et al., FPL 2025，Fig. 2a） | 490,45,145,140 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [conn_block](1_fpga_components/parts/conn_block.svg) | 连接盒 | [addmux_crossbar__doubleduty2025](1_fpga_components/svg/addmux_crossbar__doubleduty2025.svg)（Pun et al., FPL 2025，Fig. 3） | 20,166.5,222,118.5 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [dsp_inreg](3_fpga_arithmetic/parts/dsp_inreg.svg) | 输入寄存器与位宽标注 | [dsp48e2_dataflow__sommer2022](3_fpga_arithmetic/svg/dsp48e2_dataflow__sommer2022.svg)（Sommer et al., FPL 2022，Fig. 1） | 70,200,400,240 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [dsp_preadd](3_fpga_arithmetic/parts/dsp_preadd.svg) | 预加器 | [dsp48e2_dataflow__sommer2022](3_fpga_arithmetic/svg/dsp48e2_dataflow__sommer2022.svg)（Sommer et al., FPL 2022，Fig. 1） | 70,180,1040,640 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [dsp_mult](3_fpga_arithmetic/parts/dsp_mult.svg) | 乘法器 | [dsp48e2_dataflow__sommer2022](3_fpga_arithmetic/svg/dsp48e2_dataflow__sommer2022.svg)（Sommer et al., FPL 2022，Fig. 1） | 1080,560,650,360 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [dsp_postadd](3_fpga_arithmetic/parts/dsp_postadd.svg) | 后加器、输出寄存器与级联输出 | [dsp48e2_dataflow__sommer2022](3_fpga_arithmetic/svg/dsp48e2_dataflow__sommer2022.svg)（Sommer et al., FPL 2022，Fig. 1） | 1720,30,800,920 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [sst_spe](1_fpga_components/parts/sst_spe.svg) | 脉动阵列单元 | [sst_slice_arch__sst2025](1_fpga_components/svg/sst_slice_arch__sst2025.svg)（Taka et al., FPGA 2025，Fig. 2） | 228,190,110,100 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [sst_regs](1_fpga_components/parts/sst_regs.svg) | 阶梯寄存器组 | [sst_slice_arch__sst2025](1_fpga_components/svg/sst_slice_arch__sst2025.svg)（Taka et al., FPGA 2025，Fig. 2） | 91,207,128,152 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [sst_cascade](1_fpga_components/parts/sst_cascade.svg) | 硬核边界与专用级联输入 | [sst_slice_arch__sst2025](1_fpga_components/svg/sst_slice_arch__sst2025.svg)（Taka et al., FPGA 2025，Fig. 2） | 125,22,356,160 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [col_floorplan](3_fpga_arithmetic/parts/col_floorplan.svg) | 硬核块按列排布 | [hardblock_floorplan_block__rapidlayout2020](3_fpga_arithmetic/svg/hardblock_floorplan_block__rapidlayout2020.svg)（Zhang et al., FPL 2020，Fig. 4） | 24,22,370,187 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0) |
+
 ## 统计
 
 共 157 张图，来自 51 篇论文。按许可：CC BY 4.0 × 93，CC BY-NC-ND 4.0 × 24，CC BY-NC-SA 4.0 × 20，CC BY-SA 4.0 × 11，CC0 1.0 × 9。

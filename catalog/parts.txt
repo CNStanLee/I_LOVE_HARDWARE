@@ -1,0 +1,37 @@
+# 零件图清单：从已收录的论文图里裁出的局部，用在第 1 层开头的“先认识零件”一节。
+# 格式: 部件 id | 来源图 slug | 裁剪框 x,y,w,h（来源 SVG 的用户单位，左上角为原点）| 中文名
+#
+# - 只做裁剪（改写 SVG 的 viewBox），不重画、不改色、不改字。
+# - 只能裁允许演绎的许可（CC BY / CC BY-SA / CC0）；来源图带 ND 时 tools/build.pl 会拒绝并报告。
+# - 生成位置: <来源图所在层>/parts/<id>.svg，文件头写明出处、许可和裁剪范围。
+# - 在 notes.md 里用 {{part:id 宽度}} 引用，通常放在表格的单元格里（所以宽度用空格分隔，不用竖线）。
+
+# ---- 逻辑块（Kratos, FPL 2024, CC BY 4.0）----
+lut            | fpga_baseline_logic_block__kratos2024 | 90,23,76,28       | LUT 查找表
+mux            | fpga_baseline_logic_block__kratos2024 | 164,29,30,30      | MUX 选择器
+frac_lut       | fpga_baseline_logic_block__kratos2024 | 78,16,197.6,74    | 可分裂 LUT
+ff_outmux      | fpga_baseline_logic_block__kratos2024 | 192,22,83.6,30    | 触发器与输出选择器
+adder_carry    | fpga_baseline_logic_block__kratos2024 | 160,92,38,42      | 全加器与进位链
+arith_mode     | fpga_baseline_logic_block__kratos2024 | 78,90,197.6,82    | 算术模式
+local_xbar     | fpga_baseline_logic_block__kratos2024 | 0,0,80,200        | 局部交叉开关
+ble_stack      | fpga_baseline_logic_block__kratos2024 | 78,171,197.6,23   | BLE 的重复
+routing_chan   | fpga_baseline_logic_block__kratos2024 | 0,169,275.6,43.4  | 布线通道
+
+# ---- Intel ALM 与 LAB（Double Duty, FPL 2025, CC BY-SA 4.0）----
+alm_4lut       | alm_stratix10_baseline__doubleduty2025 | 100,24,118,80    | ALM 里的 4-LUT
+alm_adder      | alm_stratix10_baseline__doubleduty2025 | 228,30,100,132   | ALM 里的全加器
+alm_56lut      | alm_stratix10_baseline__doubleduty2025 | 332,118,110,173  | 5-LUT 与 6-LUT
+alm_outstage   | alm_stratix10_baseline__doubleduty2025 | 490,45,145,140   | ALM 的输出级
+conn_block     | addmux_crossbar__doubleduty2025        | 20,166.5,222,118.5 | 连接盒
+
+# ---- DSP48E2（DSP-Packing, FPL 2022, CC BY 4.0）----
+dsp_inreg      | dsp48e2_dataflow__sommer2022 | 70,200,400,240     | 输入寄存器与位宽标注
+dsp_preadd     | dsp48e2_dataflow__sommer2022 | 70,180,1040,640    | 预加器
+dsp_mult       | dsp48e2_dataflow__sommer2022 | 1080,560,650,360   | 乘法器
+dsp_postadd    | dsp48e2_dataflow__sommer2022 | 1720,30,800,920    | 后加器、输出寄存器与级联输出
+
+# ---- 硬核块（SST, FPGA 2025, CC BY 4.0）与列式排布（RapidLayout, FPL 2020, CC0）----
+sst_spe        | sst_slice_arch__sst2025 | 228,190,110,100   | 脉动阵列单元
+sst_regs       | sst_slice_arch__sst2025 | 91,207,128,152    | 阶梯寄存器组
+sst_cascade    | sst_slice_arch__sst2025 | 125,22,356,160   | 硬核边界与专用级联输入
+col_floorplan  | hardblock_floorplan_block__rapidlayout2020 | 24,22,370,187 | 硬核块按列排布

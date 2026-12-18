@@ -2,7 +2,7 @@
 
 硬件结构图的学习图库：把 FPGA / ASIC / 加速器里常见的资源和结构，按“顶刊顶会论文里是怎么画的”整理出来，配上知识要点、画法要点和配色数据。
 
-- **图全部是论文作者的原图**，从 arXiv 上的 LaTeX 源码包里取出矢量 PDF，无损转成 SVG，没有任何重画或修改。
+- **图全部是论文作者的原图**，从 arXiv 上的 LaTeX 源码包里取出矢量 PDF，无损转成 SVG，没有任何重画或修改。（“先认识零件”一节里的零件小图是从这些原图上裁下来的局部，同样不重画。）
 - **只收 Creative Commons 许可的论文**，每张图的出处、原图号、许可都有记录。
 - 目前共 **157 张图，来自 51 篇论文**。
 
@@ -25,7 +25,10 @@
 | [SOURCES.md](SOURCES.md) | 每张图的论文、会议、原图号、许可（自动生成） |
 | [INDEX_ONLY.md](INDEX_ONLY.md) | 许可不允许收录的经典图（EIE、Eyeriss、FINN、LogicNets、SpArch 等）：只列出处和图号 |
 | `gallery.html` | 本地总览页，双击用浏览器打开，可以一屏浏览全部图 |
-| [book/I_LOVE_HARDWARE_book.pdf](book/I_LOVE_HARDWARE_book.pdf) | **手机版 PDF 图册**（259 页）：五章图文 + 画法与配色总结 + 两个附录，每张图配中文讲解、出处和色值；宽图排在横版页上 |
+| [book/I_LOVE_HARDWARE_book_A4.pdf](book/I_LOVE_HARDWARE_book_A4.pdf) | **A4 打印版 PDF 图册**（104 页）：五章图文 + 画法与配色总结 + 两个附录，每张图配中文讲解、出处和色值；小图与讲解左右并排，一页两三张图，有页眉和页码 |
+| [book/I_LOVE_HARDWARE_book.pdf](book/I_LOVE_HARDWARE_book.pdf) | **手机版 PDF 图册**（284 页）：内容与 A4 版相同，按手机屏幕比例排，一页一张图；宽图排在横版页上 |
+
+第 1 层开头有一节[“先认识零件”](1_fpga_components/README.md#10-先认识零件fpga-里有哪些资源)：一张总览表列出 FPGA 里的各类资源（是什么、两家厂商各自怎么叫、论文图里怎么画），再用从论文图上裁下来的 22 张零件小图逐个介绍 LUT、选择器、触发器、进位链、连接盒、DSP 各级等。第一次看这类结构图，建议从这一节读起。
 
 每层目录的结构：
 
@@ -35,6 +38,7 @@
   notes.md      人工撰写的知识要点与画法要点，要改内容改这个
   svg/          论文原图（SVG，文件头注释里写有出处与许可）
   palette/      每张图的色卡（SVG）
+  parts/        零件图：从本库的论文图上裁出的局部（目前只有第 1、3 层有）
 ```
 
 ## 取图原则
@@ -74,12 +78,20 @@ perl tools/build.pl
 
 想在说明文档里放一张图，在对应层的 `notes.md` 里写 `{{fig:图的slug}}`（可加宽度：`{{fig:slug|600}}`），图、出处、许可、色卡会自动填进去；没被引用的图会自动列在文末。
 
-重新生成 PDF 图册（需要本机有 Chrome 或 Edge，用它的无头模式打印）：
+想单独介绍某张图里的一个局部（零件图），在 `catalog/parts.txt` 加一行 `id | 来源图 slug | x,y,w,h | 中文名`（裁剪框用来源 SVG 的坐标），再在 `notes.md` 的表格单元格里写 `{{part:id 宽度}}`。零件图只裁剪、不重画；来源图的许可带 ND 时 `build.pl` 会拒绝，这种图只能整张放出来，另配一张对照表。
+
+刚克隆下来的仓库没有 `.cache/` 里的论文源码包，这时 `build.pl` 会沿用仓库里已有的 SVG，只重新生成零件图、文档和数据，所以只改文字不需要重新下载论文。
+
+重新生成 PDF 图册（需要本机有 Chrome 或 Edge，用它的无头模式打印；另需 `pdftotext` 来定位目录页码）：
 
 ```bash
-perl tools/build.pl        # 先更新图和数据
-perl tools/build_book.pl   # 生成 book/I_LOVE_HARDWARE_book.pdf
+perl tools/build.pl                # 先更新图和数据
+perl tools/build_book.pl           # A4 打印版：book/I_LOVE_HARDWARE_book_A4.pdf
+perl tools/build_book.pl --phone   # 手机版：book/I_LOVE_HARDWARE_book.pdf
+perl tools/build_book.pl --all     # 两版都生成
 ```
+
+A4 版里每张图的大小由 `{{fig:slug|宽度}}` 里的宽度和图的宽高比决定：较窄的图排在左边、讲解在右边，宽图或写了 700 以上宽度的图尽量排满版心、讲解在图下分两栏。打印时选 A4、实际大小（100%）、双面即可。
 
 想找更多候选论文：在 `catalog/queries.txt` 里加检索式，运行 `perl tools/arxiv_discover.pl catalog/queries.txt catalog/candidates.tsv`，再用 `perl tools/cc_candidates.pl <层号>` 列出其中 CC 许可的。
 
@@ -87,6 +99,7 @@ perl tools/build_book.pl   # 生成 book/I_LOVE_HARDWARE_book.pdf
 
 - [x] 第一步：SVG 图库 + 说明文档 + 画法与配色总结（本次完成）
 - [x] 手机版 PDF 图册（`book/`）
+- [x] A4 打印版 PDF 图册；第 1 层开头的“先认识零件”（资源总览表 + 零件小图）
 - [ ] 第二步：做成 Visio 模具库（`.vssx`）。形状清单、两套主题色、线型和字体的方案见 [STYLE.md 第 7 节](STYLE.md#7-给-visio-库的落地建议)
 - [ ] 补齐各层 README 末尾“本层还缺什么”里列出的内容：FPGA 布线结构、时钟网络、标准单元与 SRAM 位单元电路、Booth / Karatsuba / 除法 / FFT 等
 
@@ -100,3 +113,5 @@ perl tools/build_book.pl   # 生成 book/I_LOVE_HARDWARE_book.pdf
 ## 许可
 
 `svg/` 下的每张图沿用其原论文的许可（见文件头注释和 [SOURCES.md](SOURCES.md)），使用时请按各自许可的要求署名。本仓库对这些图只做了格式转换。
+
+`parts/` 下的零件图是从 `svg/` 里的图上裁出的局部，只裁剪、不重画、不改色，属于对原图的改动，所以只取自许可允许演绎的图（CC BY、CC BY-SA、CC0），并沿用来源图的许可；每张的来源和裁剪范围写在文件头注释和 [SOURCES.md](SOURCES.md) 里。

@@ -7,13 +7,17 @@
 #   catalog/figures.txt      层 | slug | arXiv编号 | 源文件[#页] | 图号 | 中文标题
 #   catalog/papers_meta.tsv  tools/arxiv_meta.pl 生成
 #   catalog/licenses.tsv     tools/arxiv_license.pl 生成
+#   catalog/parts.txt        零件 id | 来源图 slug | 裁剪框 x,y,w,h | 中文名
 # 输出:
 #   <层目录>/svg/<slug>.svg            原图（仅格式转换，文件头写明出处与许可）
 #   <层目录>/palette/<slug>.svg        该图用到的颜色色卡
+#   <层目录>/parts/<id>.svg            零件图：从原图裁出的局部（只改 viewBox）
 #   catalog/palettes.tsv               全部配色数据
 #   SOURCES.md                         出处与许可总表
+#   各层 README.md、PALETTES.md、gallery.html
 #
 # 只处理 Creative Commons 许可的论文；其他许可的条目会被跳过并报告。
+# 论文源码缓存（.cache/arxiv）不在时，沿用仓库里已有的 SVG，只重新生成零件图和文档。
 use strict;
 use warnings;
 use utf8;
@@ -137,10 +141,14 @@ for my $f (@figs) {
     ($file, my $frag) = split /#/, $file, 2;
     if (defined $frag) { $page = $1 if $frag =~ /(?:^|&)p=?(\d+)/; $crop = $1 if $frag =~ /crop=([\d.,]+)/; $page = $frag if $frag =~ /^\d+$/; }
     my $src = "$root/.cache/arxiv/$id/src/$file";
-    unless (-f $src) { push @skipped, "$slug: missing source file $file (run tools/fetch_arxiv.sh $id)"; next }
-
     my $dir = "$root/$t->[0]"; make_path("$dir/svg", "$dir/palette");
     my $out = "$dir/svg/$slug.svg";
+    my ($svg, $kept);
+    if (!-f $src) {
+        # 没有论文源码缓存（比如刚克隆下来的仓库）：沿用仓库里已经转换好的 SVG，只重新生成配色、零件图和各种文档
+        unless (-f $out) { push @skipped, "$slug: missing source file $file (run tools/fetch_arxiv.sh $id)"; next }
+        open my $h, '<:raw', $out or die "$out: $!"; $svg = do { local $/; <$h> }; close $h; $kept = 1;
+    } else {
     my $tmp = "$conv_dir/$slug.svg";
     unlink $tmp;
     my $how;
@@ -166,7 +174,7 @@ for my $f (@figs) {
              . ($crop ? ' (cropped to the area shown in the paper)' : '') . '; no other modification';
     }
     open my $h, '<:raw', $tmp or do { push @skipped, "$slug: no output"; next };
-    my $svg = do { local $/; <$h> }; close $h;
+    $svg = do { local $/; <$h> }; close $h;
 
     my $au = authors_short($m->[3]);
     my $note = xml_comment_safe(join("\n",
@@ -178,6 +186,7 @@ for my $f (@figs) {
     utf8::encode($note);
     $svg =~ s/(<\?xml[^>]*\?>\s*)/$1<!--\n$note\n-->\n/ or $svg = "<!--\n$note\n-->\n$svg";
     open my $o, '>:raw', $out or die "$out: $!"; print $o $svg; close $o;
+    }
 
     my ($chroma, $neutral) = palette($svg);
     open my $s, '>:raw', "$dir/palette/$slug.svg" or die $!; print $s swatch_svg($chroma, $neutral); close $s;
@@ -190,10 +199,44 @@ for my $f (@figs) {
                   chroma => scalar(@$chroma), fam => \%fam, famstr => $famstr,
                   hexes => [ map { "#$_->[0]" } @$chroma ], neutrals => [ map { "#$_->[0]" } @$neutral ],
                   exp => $explain{$slug} // "", dims => [ $svg =~ /viewBox="[\d.]+ [\d.]+ ([\d.]+) ([\d.]+)"/ ] };
-    printf "ok  %-44s %5d KB  colors:%2d%s\n", $slug, $done[-1]{kb}, scalar(@$chroma), $raster ? "  [contains $raster embedded bitmap(s)]" : '';
+    printf "%-5s%-44s %5d KB  colors:%2d%s\n", ($kept ? 'keep' : 'ok'), $slug, $done[-1]{kb}, scalar(@$chroma), $raster ? "  [contains $raster embedded bitmap(s)]" : '';
 }
 print "SKIP $_\n" for @skipped;
 exit 0 if $only;
+my %bySlug = map { $_->{slug} => $_ } @done;
+
+# ---- 零件图：按 catalog/parts.txt 从整图里裁出局部（只改写 viewBox，不重画）----
+my (@parts, %part);
+for my $r (-e "$root/catalog/parts.txt" ? rows("$root/catalog/parts.txt") : ()) {
+    my ($pid, $slug, $box, $zh) = @$r;
+    my $d = $bySlug{$slug} or do { print "SKIP part $pid: 找不到来源图 $slug\n"; next };
+    if ($d->{lname} =~ /ND/) { print "SKIP part $pid: 来源图 $slug 是 $d->{lname}，不允许演绎，不能裁剪\n"; next }
+    my ($x, $y, $w, $h) = split /\s*,\s*/, $box;
+    unless (defined $h && $w > 0 && $h > 0) { print "SKIP part $pid: 裁剪框写法应为 x,y,w,h\n"; next }
+    my $dir = "$root/$TIER{ $d->{tier} }[0]";
+    open my $i, '<:raw', "$dir/svg/$slug.svg" or die "$dir/svg/$slug.svg: $!";
+    my $svg = do { local $/; <$i> }; close $i; $svg =~ s/\r\n/\n/g;
+    my ($note) = $svg =~ /<!--\n(.*?)\n-->/s;
+    $note //= ''; $note =~ s/^  Collected for study.*\n?//m; $note =~ s/\s+\z//;
+    my $extra = "  Part   : \"$pid\", a cropped detail of the figure above: x=$x y=$y w=$w h=$h in the units of the converted SVG.\n"
+              . "           Only the viewBox was changed; nothing was redrawn, recolored or relabeled."
+              . ($d->{lname} =~ /SA/ ? "\n           This cropped version is shared under the same license ($d->{lname})." : '')
+              . "\n  Collected for study in the I_LOVE_HARDWARE figure library.";
+    $svg =~ s/<!--\n.*?\n-->/<!--\n$note\n$extra\n-->/s or do { print "SKIP part $pid: 来源 SVG 没有出处注释\n"; next };
+    $svg =~ s/(<svg\b[^>]*?)\swidth="[^"]*"\s+height="[^"]*"\s+viewBox="[^"]*"/$1 width="$w" height="$h" viewBox="$x $y $w $h"/
+        or do { print "SKIP part $pid: 来源 SVG 的根元素不是预期的写法\n"; next };
+    make_path("$dir/parts");
+    open my $o, '>:raw', "$dir/parts/$pid.svg" or die $!; print $o $svg; close $o;
+    my @au = split /;\s*/, $meta{ $d->{id} }[3] // '';    # 简短出处：第一作者的姓 + 会议
+    my $cite = (split ' ', $au[0] // '')[-1] . (@au > 1 ? ' et al.' : '') . ", $paper{ $d->{id} }{venue}";
+    $part{$pid} = { id => $pid, slug => $slug, box => [$x, $y, $w, $h], zh => $zh, fig => $d, cite => $cite };
+    push @parts, $part{$pid};
+    printf "part %-16s %-44s %sx%s\n", $pid, $slug, $w, $h;
+}
+open my $pb, q{>:encoding(UTF-8)}, "$root/catalog/parts_built.tsv" or die $!;
+print $pb join("\t", qw(id tier slug x y w h zh cite)), "\n";
+print $pb join("\t", $_->{id}, $_->{fig}{tier}, $_->{slug}, @{ $_->{box} }, $_->{zh}, $_->{cite}), "\n" for @parts;
+close $pb;
 
 # ---- catalog/palettes.tsv ----
 open my $fb, q{>:encoding(UTF-8)}, "$root/catalog/figures_built.tsv" or die $!;
@@ -228,31 +271,53 @@ for my $tier (sort keys %TIER) {
     }
     print $so "\n";
 }
+if (@parts) {
+    print $so "## 零件裁剪图（", scalar(@parts), " 张）\n\n";
+    print $so "由 `catalog/parts.txt` 定义：从上面的整图里裁出局部（只改写 SVG 的 viewBox，不重画、不改色、不改字），用在第 1 层开头的“先认识零件”一节。只裁允许演绎的许可（CC BY / CC BY-SA / CC0），裁剪图沿用来源图的许可，文件头注释里写有出处和裁剪范围。\n\n";
+    print $so "| 零件图 | 内容 | 裁自 | 裁剪框 x,y,w,h | 许可 |\n|---|---|---|---|---|\n";
+    for my $p (@parts) {
+        my $d = $p->{fig}; my $dir = $TIER{ $d->{tier} }[0];
+        printf $so "| [%s](%s/parts/%s.svg) | %s | [%s](%s/svg/%s.svg)（%s，Fig. %s） | %s | [%s](%s) |\n",
+            $p->{id}, $dir, $p->{id}, $p->{zh}, $p->{slug}, $dir, $p->{slug}, $p->{cite}, $d->{figno}, join(',', @{ $p->{box} }), $d->{lname}, $d->{lurl};
+    }
+    print $so "\n";
+}
 print $so "## 统计\n\n共 ", scalar(@done), " 张图，来自 ", scalar(keys %papers_used), " 篇论文。按许可：",
     join('，', map { "$_ × $licount{$_}" } sort { $licount{$b} <=> $licount{$a} } keys %licount), "。\n";
 close $so;
 
 # ---- 各层 README.md：由人工撰写的 notes.md 展开 {{fig:slug}} 占位符生成 ----
-my %bySlug = map { $_->{slug} => $_ } @done;
 sub fig_block {
     my ($slug, $w, $used, $tier) = @_;
     my $d = $bySlug{$slug} or return "\n> ⚠️ 找不到图 `$slug`（请检查 catalog/figures.txt）\n";
-    $used->{$slug} = 1; $w ||= 640;
+    my $again = $used->{$slug}++; $w ||= 640;
     my $m = $meta{ $d->{id} }; my $p = $paper{ $d->{id} };
     my $pre = $d->{tier} == $tier ? '' : "../$TIER{$d->{tier}}[0]/";
     my $alt = $d->{zh}; $alt =~ s/"/&quot;/g;
-    return qq{<p align="center"><a href="${pre}svg/$slug.svg"><img src="${pre}svg/$slug.svg" width="$w" alt="$alt"></a></p>\n\n}
+    my $img = qq{<p align="center"><a href="${pre}svg/$slug.svg"><img src="${pre}svg/$slug.svg" width="$w" alt="$alt"></a></p>\n\n};
+    return $img . "> **$d->{zh}**（这张图前面已经出现过，出处、讲解和用色见上文）\n" if $again;    # 同一页里第二次引用：只放图
+    return $img
          . "> **$d->{zh}** — " . authors_short($m->[3]) . ", *$m->[2]*, **$p->{venue}**，原图 Fig. $d->{figno} · [arXiv:$d->{id}](https://arxiv.org/abs/$d->{id}) · [$d->{lname}]($d->{lurl})"
          . ($d->{lname} =~ /ND/ ? "（禁止改画）" : '') . "  \n"
          . ($d->{exp} ne "" ? "> **讲解**：$d->{exp}  \n" : "")
          . ($d->{chroma} ? qq{> 用色：<img src="${pre}palette/$slug.svg" height="28" alt="palette">} : '> 用色：纯黑白灰') . "\n"
 }
+sub part_img {    # {{part:id 宽度}}：零件裁剪图，放在表格单元格里（所以宽度用空格分隔，不用竖线），图下一行小字注明裁自哪张图
+    my ($pid, $w, $tier) = @_;
+    my $p = $part{$pid} or return "⚠️ 找不到零件图 `$pid`（请检查 catalog/parts.txt）";
+    my $d = $p->{fig}; $w ||= 160;
+    my $pre = $d->{tier} == $tier ? '' : "../$TIER{$d->{tier}}[0]/";
+    return qq{<a href="${pre}parts/$pid.svg"><img src="${pre}parts/$pid.svg" width="$w" alt="$p->{zh}"></a><br>}
+         . qq{<sub>裁自 <a href="${pre}svg/$d->{slug}.svg">$p->{cite}, Fig. $d->{figno}</a> · $d->{lname}</sub>};
+}
 for my $tier (sort keys %TIER) {
     my $dir = "$root/$TIER{$tier}[0]";
     next unless -e "$dir/notes.md";
     open my $n, '<:encoding(UTF-8)', "$dir/notes.md" or die $!; my $text = do { local $/; <$n> }; close $n;
+    $text =~ s/\r//g;
     my %used;
     $text =~ s/\{\{fig:([\w.-]+?)(?:\|(\d+))?\}\}/fig_block($1, $2, \%used, $tier)/ge;
+    $text =~ s/\{\{part:([\w.-]+?)(?:[|\s]\s*(\d+))?\}\}/part_img($1, $2, $tier)/ge;
     my @rest = grep { $_->{tier} == $tier && !$used{ $_->{slug} } } @done;
     $text .= "\n## 本层其余图\n\n" . join("\n", map { fig_block($_->{slug}, 520, \%used, $tier) } @rest) if @rest;
     open my $o, '>:encoding(UTF-8)', "$dir/README.md" or die $!;
