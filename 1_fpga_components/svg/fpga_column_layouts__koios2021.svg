@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Source : Aman Arora et al., "Koios: A Deep Learning Benchmark Suite for FPGA Architecture and CAD Research", FPL 2021.
-           arXiv:2106.07087 (https://arxiv.org/abs/2106.07087), Fig. 5, file "figures/arch_exploration_layouts4-crop.pdf".
+           arXiv:2106.07087 (https://arxiv.org/abs/2106.07087), Fig. 4, file "figures/arch_exploration_layouts4-crop.pdf".
   License: CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0)
   Changes: converted from the authors' original PDF figure to SVG with pdftocairo; no other modification.
   Collected for study in the I_LOVE_HARDWARE figure library.

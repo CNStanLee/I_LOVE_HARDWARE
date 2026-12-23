@@ -253,9 +253,9 @@
 
 <p align="center"><a href="svg/dbb_block_compression__s2ta2022.svg"><img src="svg/dbb_block_compression__s2ta2022.svg" width="520" alt="4/8 密度约束块（DBB）压缩示例"></a></p>
 
-> **4/8 密度约束块（DBB）压缩示例** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 7 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **4/8 密度约束块（DBB）压缩示例** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 5 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：4/8 DBB 的例子：沿通道方向每 8 个元素一块，每块最多 4 个非零。压缩后只存非零值和一个位置掩码 M；权重和激活都可以这样压缩。  
-> 用色：纯黑白灰
+> 用色：颜色在图里内嵌的位图上，没有提取
 
 
 <p align="center"><a href="svg/nm_sparse_compact_storage__nmsparse2022.svg"><img src="svg/nm_sparse_compact_storage__nmsparse2022.svg" width="520" alt="N:M 稀疏参数矩阵的紧凑存储"></a></p>
@@ -336,14 +336,14 @@
 
 <p align="center"><a href="svg/sparse_datapaths_unrolled__s2ta2022.svg"><img src="svg/sparse_datapaths_unrolled__s2ta2022.svg" width="860" alt="空间展开的稠密 / 稀疏数据通路对比"></a></p>
 
-> **空间展开的稠密 / 稀疏数据通路对比** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 3 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **空间展开的稠密 / 稀疏数据通路对比** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，源码包内的图（arXiv 版正文未使用） · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：吞吐相同（每拍 16 次运算）的几种空间展开数据通路：稠密、随机稀疏加时钟门控、DBB 结构化稀疏。每个方案下面的红绿文字给出能耗、硬件利用率和操作数带宽。  
 > 用色：<img src="palette/sparse_datapaths_unrolled__s2ta2022.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/parallel_sparse_mac__s2ta2022.svg"><img src="svg/parallel_sparse_mac__s2ta2022.svg" width="860" alt="并行稀疏 MAC 硬件（稠密 / 零值门控 / DBB）"></a></p>
 
-> **并行稀疏 MAC 硬件（稠密 / 零值门控 / DBB）** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 8 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **并行稀疏 MAC 硬件（稠密 / 零值门控 / DBB）** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 6 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：并行稀疏乘加硬件的演进：(a) 稠密的 8 路点积，(b) 加上零值时钟门控，(c) 权重用 4/8 DBB，只需要 4 个乘加单元，各配一个 8:1 选择器，(d) 权重和激活都用 DBB，选择器降为 4:1，(e) 激活一侧改成按时间展开。  
 > 用色：<img src="palette/parallel_sparse_mac__s2ta2022.svg" height="28" alt="palette">
 
@@ -358,21 +358,21 @@
 
 <p align="center"><a href="svg/sparse_gemm_structures__s2ta2022.svg"><img src="svg/sparse_gemm_structures__s2ta2022.svg" width="520" alt="稀疏 GEMM 硬件结构及其重排开销"></a></p>
 
-> **稀疏 GEMM 硬件结构及其重排开销** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 4 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **稀疏 GEMM 硬件结构及其重排开销** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 2 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：通用的稀疏矩阵乘硬件需要显式重排数据，带来额外开销（红色模块）：(a) 计算前先收集操作数，(b) 计算后把结果分发到分布式累加器。  
 > 用色：<img src="palette/sparse_gemm_structures__s2ta2022.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/time_unrolled_sparse_block__s2ta2022.svg"><img src="svg/time_unrolled_sparse_block__s2ta2022.svg" width="680" alt="时间展开的可变 NNZ 结构化稀疏块处理"></a></p>
 
-> **时间展开的可变 NNZ 结构化稀疏块处理** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 10 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **时间展开的可变 NNZ 结构化稀疏块处理** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，源码包内的图（arXiv 版正文未使用） · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：时间展开的结构化稀疏处理：每块的非零个数可以连续变化（从全稠密到 87.5% 稀疏），硬件利用率始终是 100%，操作数带宽不变。  
 > 用色：<img src="palette/time_unrolled_sparse_block__s2ta2022.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/dynamic_activation_pruning__s2ta2022.svg"><img src="svg/dynamic_activation_pruning__s2ta2022.svg" width="680" alt="硬件动态激活剪枝阵列（级联最大池化）"></a></p>
 
-> **硬件动态激活剪枝阵列（级联最大池化）** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 12 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **硬件动态激活剪枝阵列（级联最大池化）** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 8 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：硬件上的动态激活剪枝：一串级联的“取最大幅值”单元，每一级选出当前幅值最大的元素并把它排除（红色），选够规定的个数为止，同时得到位置掩码。  
 > 用色：<img src="palette/dynamic_activation_pruning__s2ta2022.svg" height="28" alt="palette">
 
@@ -449,7 +449,7 @@
 
 <p align="center"><a href="svg/spmspm_dataflows__flexagon2023.svg"><img src="svg/spmspm_dataflows__flexagon2023.svg" width="640" alt="矩阵乘的三种数据流：内积 / 外积 / Gustavson"></a></p>
 
-> **矩阵乘的三种数据流：内积 / 外积 / Gustavson** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 3 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
+> **矩阵乘的三种数据流：内积 / 外积 / Gustavson** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 2 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
 > **讲解**：矩阵乘的六种循环嵌套顺序（内积、外积、Gustavson 三种数据流，各分以 M 或 N 为外层两种）。为了看得清，画的是稠密矩阵。  
 > 用色：<img src="palette/spmspm_dataflows__flexagon2023.svg" height="28" alt="palette">
 
@@ -465,7 +465,7 @@
 
 <p align="center"><a href="svg/merger_reduction_network__flexagon2023.svg"><img src="svg/merger_reduction_network__flexagon2023.svg" width="760" alt="合并-归约网络（MRN）拓扑与节点微结构"></a></p>
 
-> **合并-归约网络（MRN）拓扑与节点微结构** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 5 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
+> **合并-归约网络（MRN）拓扑与节点微结构** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 4 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
 > **讲解**：(a) 合并-归约网络的树形拓扑，(b) 加法器 / 比较器节点的微结构，(c) 乘法器的微结构。  
 > 用色：<img src="palette/merger_reduction_network__flexagon2023.svg" height="28" alt="palette">
 
@@ -479,35 +479,35 @@
 
 <p align="center"><a href="svg/spgemm_accel_overview__flexagon2023.svg"><img src="svg/spgemm_accel_overview__flexagon2023.svg" width="600" alt="多数据流 SpMSpM 加速器总览"></a></p>
 
-> **多数据流 SpMSpM 加速器总览** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 4 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
+> **多数据流 SpMSpM 加速器总览** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 3 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
 > **讲解**：多数据流稀疏矩阵乘加速器的高层总览，以及它运行时经历的几个阶段。  
 > 用色：<img src="palette/spgemm_accel_overview__flexagon2023.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/spmspm_inner_product_example__flexagon2023.svg"><img src="svg/spmspm_inner_product_example__flexagon2023.svg" width="720" alt="内积数据流运行示例"></a></p>
 
-> **内积数据流运行示例** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 6 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
+> **内积数据流运行示例** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 5 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
 > **讲解**：内积数据流在加速器上的运行示例：逐个阶段画出各节点的配置和数据流向。带星号的是部分和。  
 > 用色：<img src="palette/spmspm_inner_product_example__flexagon2023.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/spmspm_outer_product_example__flexagon2023.svg"><img src="svg/spmspm_outer_product_example__flexagon2023.svg" width="720" alt="外积数据流运行示例"></a></p>
 
-> **外积数据流运行示例** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 7 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
+> **外积数据流运行示例** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 6 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
 > **讲解**：外积数据流的运行示例。带星号表示输出的还是部分和，不是最终结果，后面还要合并。  
 > 用色：<img src="palette/spmspm_outer_product_example__flexagon2023.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/spmspm_gustavson_example__flexagon2023.svg"><img src="svg/spmspm_gustavson_example__flexagon2023.svg" width="720" alt="Gustavson（逐行）数据流运行示例"></a></p>
 
-> **Gustavson（逐行）数据流运行示例** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 8 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
+> **Gustavson（逐行）数据流运行示例** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 7 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
 > **讲解**：Gustavson（逐行）数据流的运行示例。带星号的同样是部分和。  
 > 用色：<img src="palette/spmspm_gustavson_example__flexagon2023.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/sparse_memory_structures__flexagon2023.svg"><img src="svg/sparse_memory_structures__flexagon2023.svg" width="640" alt="稀疏加速器的片上存储结构"></a></p>
 
-> **稀疏加速器的片上存储结构** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 10 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
+> **稀疏加速器的片上存储结构** — Francisco Muñoz-Martínez et al., *Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing*, **ASPLOS 2023**，原图 Fig. 9 · [arXiv:2301.10852](https://arxiv.org/abs/2301.10852) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0)  
 > **讲解**：加速器里的几种片上存储结构。  
 > 用色：<img src="palette/sparse_memory_structures__flexagon2023.svg" height="28" alt="palette">
 
@@ -571,21 +571,21 @@
 
 <p align="center"><a href="svg/sparse_training_arch__sparsetrain2020.svg"><img src="svg/sparse_training_arch__sparsetrain2020.svg" width="520" alt="稀疏训练加速器总体结构"></a></p>
 
-> **稀疏训练加速器总体结构** — Pengcheng Dai et al., *SparseTrain: Exploiting Dataflow Sparsity for Efficient Convolutional Neural Networks Training*, **DAC 2020**，原图 Fig. 6a · [arXiv:2007.13595](https://arxiv.org/abs/2007.13595) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **稀疏训练加速器总体结构** — Pengcheng Dai et al., *SparseTrain: Exploiting Dataflow Sparsity for Efficient Convolutional Neural Networks Training*, **DAC 2020**，原图 Fig. 7a · [arXiv:2007.13595](https://arxiv.org/abs/2007.13595) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：稀疏训练加速器的总体结构：控制器、缓冲、一组 PE 和后处理单元，外接片外存储。  
 > 用色：<img src="palette/sparse_training_arch__sparsetrain2020.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/sparse_training_pe__sparsetrain2020.svg"><img src="svg/sparse_training_pe__sparsetrain2020.svg" width="480" alt="处理单元（PE）"></a></p>
 
-> **处理单元（PE）** — Pengcheng Dai et al., *SparseTrain: Exploiting Dataflow Sparsity for Efficient Convolutional Neural Networks Training*, **DAC 2020**，原图 Fig. 6c · [arXiv:2007.13595](https://arxiv.org/abs/2007.13595) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **处理单元（PE）** — Pengcheng Dai et al., *SparseTrain: Exploiting Dataflow Sparsity for Efficient Convolutional Neural Networks Training*, **DAC 2020**，原图 Fig. 7c · [arXiv:2007.13595](https://arxiv.org/abs/2007.13595) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：处理单元（PE）：几个端口各带格式转换器，中间是乘加单元，另有寄存器和数据合并器。  
 > 用色：<img src="palette/sparse_training_pe__sparsetrain2020.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/sparse_training_ppu__sparsetrain2020.svg"><img src="svg/sparse_training_ppu__sparsetrain2020.svg" width="360" alt="后处理单元（PPU）"></a></p>
 
-> **后处理单元（PPU）** — Pengcheng Dai et al., *SparseTrain: Exploiting Dataflow Sparsity for Efficient Convolutional Neural Networks Training*, **DAC 2020**，原图 Fig. 6b · [arXiv:2007.13595](https://arxiv.org/abs/2007.13595) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **后处理单元（PPU）** — Pengcheng Dai et al., *SparseTrain: Exploiting Dataflow Sparsity for Efficient Convolutional Neural Networks Training*, **DAC 2020**，原图 Fig. 7b · [arXiv:2007.13595](https://arxiv.org/abs/2007.13595) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：后处理单元（PPU）：累加、ReLU 和格式转换。  
 > 用色：<img src="palette/sparse_training_ppu__sparsetrain2020.svg" height="28" alt="palette">
 

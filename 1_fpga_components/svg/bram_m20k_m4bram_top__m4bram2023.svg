@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Source : Yuzong Chen, Jordan Dotzel, Mohamed S. Abdelfattah, "M4BRAM: Mixed-Precision Matrix-Matrix Multiplication in FPGA Block RAMs", FPT 2023.
-           arXiv:2311.02758 (https://arxiv.org/abs/2311.02758), Fig. 4, file "Figures/fig4_m4bram_architecture.pdf".
+           arXiv:2311.02758 (https://arxiv.org/abs/2311.02758), Fig. 3, file "Figures/fig4_m4bram_architecture.pdf".
   License: CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0)
   Changes: converted from the authors' original PDF figure to SVG with pdftocairo; no other modification.
   Collected for study in the I_LOVE_HARDWARE figure library.

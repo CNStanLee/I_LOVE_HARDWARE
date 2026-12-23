@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Source : Dongsheng Zuo et al., "UFO-MAC: A Unified Framework for Optimization of High-Performance Multipliers and Multiply-Accumulators", ICCAD 2024.
-           arXiv:2408.06935 (https://arxiv.org/abs/2408.06935), Fig. 8, file "fig/depth_fanout.pdf".
+           arXiv:2408.06935 (https://arxiv.org/abs/2408.06935), Fig. 9, file "fig/depth_fanout.pdf".
   License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0)
   Changes: converted from the authors' original PDF figure to SVG with pdftocairo; no other modification.
   Collected for study in the I_LOVE_HARDWARE figure library.

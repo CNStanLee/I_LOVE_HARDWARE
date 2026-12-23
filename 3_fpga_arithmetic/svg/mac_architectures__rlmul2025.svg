@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Source : Dongsheng Zuo et al., "RL-MUL 2.0: Multiplier Design Optimization with Parallel Deep Reinforcement Learning and Space Reduction", ACM TODAES 2025.
-           arXiv:2404.00639 (https://arxiv.org/abs/2404.00639), Fig. 5, file "fig/mac/mac_new.pdf".
+           arXiv:2404.00639 (https://arxiv.org/abs/2404.00639), Fig. 4, file "fig/mac/mac_new.pdf".
   License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0)
   Changes: converted from the authors' original PDF figure to SVG with pdftocairo; no other modification.
   Collected for study in the I_LOVE_HARDWARE figure library.

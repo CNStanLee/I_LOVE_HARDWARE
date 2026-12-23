@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Source : Zhi-Gang Liu et al., "S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration", HPCA 2022.
-           arXiv:2107.07983 (https://arxiv.org/abs/2107.07983), Fig. 4, file "figs/sparse-gemm.pdf".
+           arXiv:2107.07983 (https://arxiv.org/abs/2107.07983), Fig. 2, file "figs/sparse-gemm.pdf".
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
   Changes: converted from the authors' original PDF figure to SVG with pdftocairo; no other modification.
   Collected for study in the I_LOVE_HARDWARE figure library.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Source : Francisco Muñoz-Martínez et al., "Flexagon: A Multi-Dataflow Sparse-Sparse Matrix Multiplication Accelerator for Efficient DNN Processing", ASPLOS 2023.
-           arXiv:2301.10852 (https://arxiv.org/abs/2301.10852), Fig. 5, file "Figures/Unified_RN.pdf".
+           arXiv:2301.10852 (https://arxiv.org/abs/2301.10852), Fig. 4, file "Figures/Unified_RN.pdf".
   License: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0)
   Changes: converted from the authors' original PDF figure to SVG with pdftocairo; no other modification.
   Collected for study in the I_LOVE_HARDWARE figure library.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Source : Chenhao Xue et al., "AccelCIM: Systematic Dataflow Exploration for SRAM Compute-in-Memory Accelerator", DAC 2026.
-           arXiv:2604.17692 (https://arxiv.org/abs/2604.17692), Fig. 6, file "fig/layout.drawio.pdf".
+           arXiv:2604.17692 (https://arxiv.org/abs/2604.17692), Fig. 7, file "fig/layout.drawio.pdf".
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
   Changes: converted from the authors' original PDF figure to SVG with pdftocairo; no other modification.
   Collected for study in the I_LOVE_HARDWARE figure library.

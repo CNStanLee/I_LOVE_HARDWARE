@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="832" height="46" viewBox="0 0 832 46" font-family="Consolas,Menlo,monospace" font-size="10">
+<rect x="0" y="0" width="64" height="30" fill="#97D077" stroke="#888" stroke-width="0.5"/><text x="32" y="42" text-anchor="middle" fill="#444">#97D077</text>
+<rect x="64" y="0" width="64" height="30" fill="#009900" stroke="#888" stroke-width="0.5"/><text x="96" y="42" text-anchor="middle" fill="#444">#009900</text>
+<rect x="128" y="0" width="64" height="30" fill="#B5739D" stroke="#888" stroke-width="0.5"/><text x="160" y="42" text-anchor="middle" fill="#444">#B5739D</text>
+<rect x="192" y="0" width="64" height="30" fill="#32CD32" stroke="#888" stroke-width="0.5"/><text x="224" y="42" text-anchor="middle" fill="#444">#32CD32</text>
+<rect x="256" y="0" width="64" height="30" fill="#51DBFF" stroke="#888" stroke-width="0.5"/><text x="288" y="42" text-anchor="middle" fill="#444">#51DBFF</text>
+<rect x="320" y="0" width="64" height="30" fill="#98FB98" stroke="#888" stroke-width="0.5"/><text x="352" y="42" text-anchor="middle" fill="#444">#98FB98</text>
+<rect x="384" y="0" width="64" height="30" fill="#F0E68C" stroke="#888" stroke-width="0.5"/><text x="416" y="42" text-anchor="middle" fill="#444">#F0E68C</text>
+<rect x="448" y="0" width="64" height="30" fill="#FAD6EB" stroke="#888" stroke-width="0.5"/><text x="480" y="42" text-anchor="middle" fill="#444">#FAD6EB</text>
+<rect x="512" y="0" width="64" height="30" fill="#FFD700" stroke="#888" stroke-width="0.5"/><text x="544" y="42" text-anchor="middle" fill="#444">#FFD700</text>
+<rect x="576" y="0" width="64" height="30" fill="#FFE4B5" stroke="#888" stroke-width="0.5"/><text x="608" y="42" text-anchor="middle" fill="#444">#FFE4B5</text>
+<rect x="640" y="0" width="64" height="30" fill="#000000" stroke="#888" stroke-width="0.5"/><text x="672" y="42" text-anchor="middle" fill="#444">#000000</text>
+<rect x="704" y="0" width="64" height="30" fill="#808080" stroke="#888" stroke-width="0.5"/><text x="736" y="42" text-anchor="middle" fill="#444">#808080</text>
+<rect x="768" y="0" width="64" height="30" fill="#FFFFFF" stroke="#888" stroke-width="0.5"/><text x="800" y="42" text-anchor="middle" fill="#444">#FFFFFF</text>
+</svg>

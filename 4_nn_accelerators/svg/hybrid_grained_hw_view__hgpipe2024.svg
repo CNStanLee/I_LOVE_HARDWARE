@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Source : Qingyu Guo et al., "HG-PIPE: Vision Transformer Acceleration with Hybrid-Grained Pipeline", ICCAD 2024.
-           arXiv:2407.17879 (https://arxiv.org/abs/2407.17879), Fig. 8, file "figs/hybrid-grained-hardware-view.pdf".
+           arXiv:2407.17879 (https://arxiv.org/abs/2407.17879), Fig. 7, file "figs/hybrid-grained-hardware-view.pdf".
   License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0)
   Changes: converted from the authors' original PDF figure to SVG with pdftocairo; no other modification.
   Collected for study in the I_LOVE_HARDWARE figure library.

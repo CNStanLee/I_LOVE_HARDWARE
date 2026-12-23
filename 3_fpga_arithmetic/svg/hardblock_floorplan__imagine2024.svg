@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Source : MD Arafat Kabir et al., "IMAGine: An In-Memory Accelerated GEMV Engine Overlay", FPL 2024.
-           arXiv:2410.04367 (https://arxiv.org/abs/2410.04367), Fig. 6, file "floorplan.pdf".
+           arXiv:2410.04367 (https://arxiv.org/abs/2410.04367), Fig. 5, file "floorplan.pdf".
   License: CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0)
   Changes: converted from the authors' original PDF figure to SVG with pdftocairo; no other modification.
   Collected for study in the I_LOVE_HARDWARE figure library.

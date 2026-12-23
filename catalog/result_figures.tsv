@@ -1,0 +1,302 @@
+# 51 篇论文里的全部结果图（数据图和物理实现图），一个图文件一行；用 pgfplots 画在源码里的图一张一行。
+# 图型和用途是逐张看图后人工归类的；slug 一栏有值的已收进第 6 层。统计表由 tools/chart_stats.pl 从这份清单生成。
+arxiv	key	fig	sub	layout	source	tool	file	chart	use	slug
+2203.11028	sommer2022	9		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	简单柱状图	面积与资源, 与已有工作对比	packing_density_horizontal_bars__sommer2022
+2407.06033	kratos2024	5		单栏	矢量文件	Inkscape	figures/alm_quartus.pdf	箱线图	面积与资源, 随参数的趋势	alm_vs_sparsity_boxplots_trend__kratos2024
+2407.06033	kratos2024	6		单栏	矢量文件	Inkscape	figures/precision_vs_alm.pdf	分组柱状图	面积与资源, 随参数的趋势	alm_vs_precision_small_multiples__kratos2024
+2407.06033	kratos2024	7		单栏	矢量文件	Inkscape	figures/freq_quartus.pdf	范围与误差线图	性能对比	fmax_range_plot__kratos2024
+2407.06033	kratos2024	8		单栏	矢量文件	Inkscape	figures/lutsize_ADP.pdf	折线图	权衡与设计空间, 随参数的趋势	adp_vs_lut_size_lines__kratos2024
+2309.02334	polylut2023	3	a	单栏	矢量文件	Chromium 导出（draw.io 桌面版等）	linear.pdf	等高线图	算法过程	
+2309.02334	polylut2023	3	b	单栏	矢量文件	Chromium 导出（draw.io 桌面版等）	poly.pdf	等高线图	算法过程	decision_surface_contours__polylut2023
+2309.02334	polylut2023	5		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	折线图	算法过程	
+2309.02334	polylut2023	6		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	折线图	精度与质量, 随参数的趋势	accuracy_vs_layers_annotated_lines__polylut2023
+2309.02334	polylut2023	7		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	Pareto 前沿图	权衡与设计空间	
+2309.02334	polylut2023	8		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	Pareto 前沿图	权衡与设计空间	error_vs_luts_pareto_steps__polylut2023
+2403.00849	neuralut2024	3		单栏	位图		decision_bound.png	等高线图	算法过程	
+2403.00849	neuralut2024	5		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	箱线图	消融, 精度与质量	accuracy_boxplots_ablation__neuralut2024
+2403.00849	neuralut2024	6		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	Pareto 前沿图	权衡与设计空间, 与已有工作对比	error_vs_latency_pareto_labeled__neuralut2024
+2403.00849	neuralut2024	7		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	Pareto 前沿图	权衡与设计空间, 与已有工作对比	
+2501.01511	treelut2025	8	a	单栏	矢量文件	Matplotlib	figures/comparison_plot_mnist_blue.pdf	柱线组合图	精度与质量, 面积与资源, 与已有工作对比	adp_bars_accuracy_line_highlight_ours__treelut2025
+2501.01511	treelut2025	8	b	单栏	矢量文件	Matplotlib	figures/comparison_plot_jsc_blue.pdf	柱线组合图	精度与质量, 面积与资源, 与已有工作对比	
+2501.01511	treelut2025	8	c	单栏	矢量文件	Matplotlib	figures/comparison_plot_nid_blue.pdf	柱线组合图	精度与质量, 面积与资源, 与已有工作对比	
+2507.04535	da4ml2025	7		单栏	矢量文件	Matplotlib	plt/rand_mat/rand_mat_time_long.pdf	折线图	算法过程, 随参数的趋势	
+2203.12521	comefa2022	8		单栏	矢量文件	CorelDRAW	figures_bagus/throughput_comefa.pdf	堆叠柱状图, 分组柱状图	性能对比, 构成分解	throughput_base_plus_increment_bars__comefa2022
+2203.12521	comefa2022	9		单栏	矢量文件	CorelDRAW	figures_bagus/speedups2.pdf	分组柱状图	性能对比	speedup_bars_baseline_geomean__comefa2022
+2203.12521	comefa2022	10		单栏	矢量文件	CorelDRAW	figures_bagus/energy.pdf	分组柱状图	能耗与能效	
+2203.12521	comefa2022	11		单栏	矢量文件	CorelDRAW	figures_bagus/speedup_with_work_distribution.pdf	折线图	敏感性分析	
+2203.12521	comefa2022	12		单栏	矢量文件	CorelDRAW	figures_bagus/accum_precision_sweep.pdf	柱线组合图	敏感性分析, 性能对比	precision_sweep_bars_lines_outside_legend__comefa2022
+2106.07087	koios2021	1		单栏	矢量文件	cairo	figures/runtime.pdf	散点图	算法过程, 随参数的趋势	runtime_scatter_trendline__koios2021
+2106.07087	koios2021	2		单栏	矢量文件	cairo	figures/scatters.pdf	散点图	负载特征与动机	
+2106.07087	koios2021	3		单栏	矢量文件	cairo	figures/ranges_avg.pdf	范围与误差线图	负载特征与动机	benchmark_metric_ranges__koios2021
+2106.07087	koios2021	5		单栏	矢量文件	cairo	figures/case_study.pdf	分组柱状图	权衡与设计空间	arch_density_sequential_bars__koios2021
+2209.10797	dfx2022	3		单栏	矢量文件	Excel	Figures/Motiv2.pdf	堆叠柱状图	负载特征与动机, 性能对比	latency_grayscale_stack_axis_arrow__dfx2022
+2209.10797	dfx2022	4		单栏	矢量文件	Excel	Figures/Breakdown.pdf	百分比堆叠柱	构成分解, 负载特征与动机	ops_vs_latency_share_linked_bars__dfx2022
+2209.10797	dfx2022	8		单栏	矢量文件	Excel	Figures/Design_Choice.pdf	简单柱状图, 分组柱状图	权衡与设计空间, 面积与资源	
+2209.10797	dfx2022	13		单栏	矢量文件	Excel	Figures/FPGA_layout.pdf	版图与照片, 表格	物理实现与实测	fpga_layout_resource_table__dfx2022
+2209.10797	dfx2022	14		通栏	矢量文件	Excel	Figures/Latency.pdf	分组柱状图	性能对比, 与已有工作对比	latency_log_bars_value_labels__dfx2022
+2209.10797	dfx2022	15		单栏	矢量文件	Excel	Figures/Breakdown2.pdf	饼图	构成分解	latency_breakdown_pie__dfx2022
+2209.10797	dfx2022	16		单栏	矢量文件	Excel	Figures/Throughput_Energy.pdf	柱线组合图	性能对比, 能耗与能效, 与已有工作对比	
+2209.10797	dfx2022	17		单栏	矢量文件	Excel	Figures/Gops.pdf	分组柱状图	性能对比, 与已有工作对比	gflops_log_bars__dfx2022
+2209.10797	dfx2022	18		单栏	矢量文件	Excel	Figures/Scalability.pdf	简单柱状图	随参数的趋势	scalability_bars_step_ratios__dfx2022
+2407.17879	hgpipe2024	1		单栏	矢量文件	draw.io	figs/roofline.pdf	Roofline 图	负载特征与动机, 性能对比	roofline_hand_drawn__hgpipe2024
+2407.17879	hgpipe2024	10	b	单栏	矢量文件	Matplotlib	figs/GeLU_fusion.pdf	折线图	算法过程	
+2407.17879	hgpipe2024	10	c	单栏	矢量文件	Matplotlib	figs/joint_calibration.pdf	直方图, 折线图	算法过程	
+2407.17879	hgpipe2024	10	d	单栏	矢量文件	Matplotlib	figs/segmented_table_error.pdf	折线图	误差分析	lut_error_curves_direct_labels__hgpipe2024
+2407.17879	hgpipe2024	11		单栏	矢量文件	Matplotlib	figs/ablation_study_curve.pdf	柱线组合图	消融, 精度与质量, 面积与资源	ablation_dsp_bars_accuracy_lines__hgpipe2024
+2407.17879	hgpipe2024	12		单栏	矢量文件	draw.io	figs/timing_trace.pdf	时间线	运行时行为	pipeline_timing_trace__hgpipe2024
+2012.02973	mempool2021	5		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	折线图	性能对比, 随参数的趋势	network_throughput_latency_curves__mempool2021
+2012.02973	mempool2021	6		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	折线图	性能对比, 敏感性分析	
+2012.02973	mempool2021	7		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	分组柱状图	性能对比	relative_performance_paired_shades__mempool2021
+2012.02973	mempool2021	8	b	单栏	位图		fig/tile_annotated.png	版图与照片	物理实现与实测	
+2012.02973	mempool2021	9	a	单栏	位图		fig/cluster_top1.png	版图与照片	物理实现与实测	
+2012.02973	mempool2021	9	b	单栏	位图		fig/cluster_toph.png	版图与照片	物理实现与实测	
+2012.02973	mempool2021	10		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	堆叠柱状图	构成分解, 能耗与能效	instruction_energy_horizontal_stack__mempool2021
+2507.11709	doubleduty2025	5		单栏	矢量文件	Matplotlib	images/VTR_validation.pdf	分组柱状图	模型与工具验证, 面积与资源	cad_validation_sequential_bars__doubleduty2025
+2507.11709	doubleduty2025	6		单栏	矢量文件	Matplotlib	images/results_base_vs_5lut.pdf	分组柱状图	面积与资源, 性能对比	
+2507.11709	doubleduty2025	7		单栏	矢量文件	Matplotlib	images/5lut_vs_6lut.pdf	分组柱状图	面积与资源, 权衡与设计空间	area_delay_adp_three_panels__doubleduty2025
+2507.11709	doubleduty2025	8		单栏	矢量文件	Matplotlib	images/rcu_kratos.pdf	直方图	物理实现与实测, 负载特征与动机	channel_utilization_histogram_pair__doubleduty2025
+2507.11709	doubleduty2025	9		单栏	矢量文件	Matplotlib	images/artificial_stress_test_results.pdf	折线图	面积与资源, 随参数的趋势	
+2502.03763	sst2025	5	a	单栏	矢量文件	Matplotlib	04_Evaluation/wirelength_SST_vs_GIO_int8.pdf	折线图	随参数的趋势, 物理实现与实测	
+2502.03763	sst2025	5	b	单栏	矢量文件	Matplotlib	04_Evaluation/wirelength_SST_vs_GIO_bf16.pdf	折线图	随参数的趋势, 物理实现与实测	
+2502.03763	sst2025	6	a	单栏	矢量文件	Matplotlib	04_Evaluation/freq_SST_vs_GIO_vs_DSP_int8.pdf	折线图	性能对比, 随参数的趋势	frequency_broken_axis_lines__sst2025
+2502.03763	sst2025	6	b	单栏	矢量文件	Matplotlib	04_Evaluation/freq_SST_vs_GIO_vs_DSP_bf16.pdf	折线图	性能对比, 随参数的趋势	
+2502.03763	sst2025	7	a	单栏	矢量文件	Matplotlib	04_Evaluation/area_SST_vs_GIO_vs_DSP_int8.pdf	折线图	面积与资源, 随参数的趋势	
+2502.03763	sst2025	7	b	单栏	矢量文件	Matplotlib	04_Evaluation/area_SST_vs_GIO_vs_DSP_bf16.pdf	折线图	面积与资源, 随参数的趋势	
+2502.03763	sst2025	8		单栏	位图		04_Evaluation/SST_GEMM_3x3_int8.png	版图与照片	物理实现与实测	
+2502.03763	sst2025	9	a	单栏	矢量文件	Matplotlib	04_Evaluation/compute_utilization_SST_vs_AIE_ML.pdf	分组柱状图	性能对比, 与已有工作对比	
+2502.03763	sst2025	9	b	单栏	矢量文件	Matplotlib	04_Evaluation/compression_ratio_SST_vs_AIE_ML.pdf	分组柱状图	性能对比, 与已有工作对比	compression_ratio_bars_gap_labels__sst2025
+2304.03974	bramac2023	7		单栏	矢量文件	Inkscape	Figures/adders.pdf	折线图, 分组柱状图	面积与资源, 性能对比	adder_delay_lines_area_power_bars__bramac2023
+2304.03974	bramac2023	8		单栏	矢量文件	Inkscape	Figures/area_delay_breakdown.pdf	饼图	构成分解	area_delay_breakdown_grayscale_pies__bramac2023
+2304.03974	bramac2023	9		通栏	矢量文件	Inkscape	Figures/peak_mac_throughput.pdf	堆叠柱状图	性能对比, 构成分解, 与已有工作对比	throughput_hatched_stack_panels__bramac2023
+2304.03974	bramac2023	10		单栏	矢量文件	Inkscape	Figures/bram_utilization.pdf	分组柱状图	面积与资源, 与已有工作对比	
+2304.03974	bramac2023	11		单栏	矢量文件	Inkscape	Figures/gemv_speedup.pdf	热力图	性能对比, 随参数的趋势	speedup_heatmap_grid__bramac2023
+2304.03974	bramac2023	13		通栏	矢量文件	Inkscape	Figures/dla_bramac_perf.pdf	分组柱状图	性能对比, 面积与资源	
+2311.02758	m4bram2023	1		单栏	矢量文件	Inkscape	Figures/fig1_dsp_packing.pdf	折线图	负载特征与动机	
+2311.02758	m4bram2023	9		通栏	矢量文件	Inkscape	Figures/fig11_m4bram_mixed_activation_performance.pdf	柱线组合图	性能对比, 精度与质量	speedup_bars_accuracy_line_threshold__m4bram2023
+2311.02758	m4bram2023	10		通栏	矢量文件	Inkscape	Figures/fig10_m4bram_vs_bramac.pdf	分组柱状图	性能对比, 与已有工作对比	speedup_hatched_bars_two_level_axis__m4bram2023
+2311.02758	m4bram2023	11		单栏	矢量文件	Inkscape	Figures/fig11_ablation.pdf	分组柱状图	消融, 性能对比	
+2311.02758	m4bram2023	12		单栏	矢量文件	Inkscape	Figures/fig12_m4bram_vs_dsp.pdf	分组柱状图	性能对比	
+2301.04767	radsim2022	4		单栏	矢量文件	Inkscape	Figures/telemetry.pdf	柱线组合图, 堆叠面积图	运行时行为, 构成分解	latency_telemetry_stacked_area__radsim2022
+2301.04767	radsim2022	6		单栏	矢量文件	Inkscape	Figures/systemc-rtl.pdf	分组柱状图	模型与工具验证	
+2301.04767	radsim2022	7		单栏	矢量文件	Inkscape	Figures/rad2_results.pdf	分组柱状图	性能对比	
+2301.04767	radsim2022	8		单栏	矢量文件	Inkscape	Figures/results-vc-horizontal.pdf	折线图	敏感性分析	
+2603.01629	terapool2026	3		单栏	矢量文件	draw.io	figures/routing_overflow.pdf	版图与照片, 热力图	物理实现与实测	routing_congestion_maps__terapool2026
+2603.01629	terapool2026	9		单栏	矢量文件	LaTeX（TikZ / pgfplots）	figures/dram_performance.pdf	柱线组合图	性能对比	transfer_time_bars_bandwidth_markers__terapool2026
+2603.01629	terapool2026	10		通栏	矢量文件	macOS 导出（Quartz）	figures/physical_layout.pdf	版图与照片	物理实现与实测	hierarchical_layout_zoom__terapool2026
+2603.01629	terapool2026	11		单栏	矢量文件	macOS 导出（Quartz）	figures/eda_runtime.pdf	堆叠柱状图	构成分解, 物理实现与实测	eda_runtime_stack_total_labels__terapool2026
+2603.01629	terapool2026	12		单栏	矢量文件	macOS 导出（Quartz）	figures/area_breakdown.pdf	层次分解图	构成分解, 面积与资源	hierarchical_area_breakdown_bars__terapool2026
+2603.01629	terapool2026	13		通栏	矢量文件	macOS 导出（Quartz）	figures/instruction_energy_edp.pdf	柱线组合图, 堆叠柱状图	构成分解, 能耗与能效	instruction_energy_stack_edp_markers__terapool2026
+2603.01629	terapool2026	14		单栏	矢量文件	macOS 导出（Quartz）	figures/IPC_double_buffer.pdf	百分比堆叠柱, 表格	构成分解, 性能对比	stall_fraction_table_bars__terapool2026
+2604.17692	accelcim2026	2	a	单栏	矢量文件	Matplotlib	fig/macro_mac_units_vs_tops_per_power.pdf	箱线图	负载特征与动机	efficiency_boxplots_by_capacity__accelcim2026
+2604.17692	accelcim2026	2	b	单栏	矢量文件	Matplotlib	fig/macro_mac_units_vs_freq.pdf	箱线图	负载特征与动机	
+2604.17692	accelcim2026	3	a	单栏	矢量文件	Matplotlib	fig/hist_cws_delta_tops_per_power.pdf	直方图	负载特征与动机	efficiency_drop_histogram__accelcim2026
+2604.17692	accelcim2026	3	b	单栏	矢量文件	Matplotlib	fig/hist_cws_delta_tops_per_area.pdf	直方图	负载特征与动机	
+2604.17692	accelcim2026	8	a	单栏	矢量文件	Matplotlib	fig/pareto_perf_power_segmented.pdf	Pareto 前沿图	权衡与设计空间	pareto_fronts_segmented_loglog__accelcim2026
+2604.17692	accelcim2026	8	b	单栏	矢量文件	Matplotlib	fig/pareto_perf_area_segmented.pdf	Pareto 前沿图	权衡与设计空间	
+2604.17692	accelcim2026	9		单栏	矢量文件	Matplotlib	fig/ws_comparison1.pdf	散点图	权衡与设计空间	
+2604.17692	accelcim2026	10	a	单栏	矢量文件	Matplotlib	fig/perf_power_comparison.pdf	折线图	构成分解, 随参数的趋势	
+2604.17692	accelcim2026	10	b	单栏	矢量文件	Matplotlib	fig/perf_area_comparison.pdf	折线图	构成分解, 随参数的趋势	
+2604.17692	accelcim2026	11	a	单栏	矢量文件	Matplotlib	fig/macro_selection_scatter_efficiency_ws.pdf	散点图	权衡与设计空间	efficiency_scatter_colorbar__accelcim2026
+2604.17692	accelcim2026	11	b	单栏	矢量文件	Matplotlib	fig/macro_selection_scatter_efficiency_os.pdf	散点图	权衡与设计空间	
+2604.17692	accelcim2026	11	c	单栏	矢量文件	Matplotlib	fig/macro_selection_scatter_efficiency_bc_ws.pdf	散点图	权衡与设计空间	
+2604.17692	accelcim2026	11	d	单栏	矢量文件	Matplotlib	fig/macro_selection_scatter_efficiency_bc_os.pdf	散点图	权衡与设计空间	
+2604.17692	accelcim2026	12	a	单栏	矢量文件	Matplotlib	fig/power_efficiency_vs_pc.pdf	折线图	敏感性分析	efficiency_eight_lines_color_dash__accelcim2026
+2604.17692	accelcim2026	12	b	单栏	矢量文件	Matplotlib	fig/area_efficiency_vs_pc.pdf	折线图	敏感性分析	
+2603.02737	ouroboros2026	1		单栏	矢量文件	Matplotlib	figure/data/motivation.pdf	柱线组合图, 堆叠柱状图	负载特征与动机, 能耗与能效, 构成分解	energy_stack_lines_regime_marks__ouroboros2026
+2603.02737	ouroboros2026	11		单栏	矢量文件	Inkscape	figure/data/row_active.pdf	简单柱状图	敏感性分析	throughput_bars_cause_annotations__ouroboros2026
+2603.02737	ouroboros2026	13		通栏	矢量文件	Matplotlib	figure/data/performance.pdf	分组柱状图	性能对比, 与已有工作对比	throughput_bars_five_systems__ouroboros2026
+2603.02737	ouroboros2026	14		通栏	矢量文件	Matplotlib	figure/data/energy_efficiency.pdf	堆叠柱状图	能耗与能效, 构成分解, 与已有工作对比	
+2603.02737	ouroboros2026	15		通栏	矢量文件	Inkscape	figure/data/ablation.pdf	简单柱状图	消融	ablation_mirrored_bars__ouroboros2026
+2603.02737	ouroboros2026	16		单栏	矢量文件	Matplotlib	figure/data/encoder.pdf	分组柱状图	性能对比, 能耗与能效	
+2603.02737	ouroboros2026	17		单栏	矢量文件	Inkscape	figure/data/threshold.pdf	折线图	敏感性分析	dual_axis_lines_colored_axes__ouroboros2026
+2603.02737	ouroboros2026	18		单栏	矢量文件	Matplotlib	figure/data/mapping.pdf	分组柱状图	性能对比	
+2603.02737	ouroboros2026	19		单栏	矢量文件	Matplotlib	figure/data/ScalabilityP.pdf	分组柱状图	随参数的趋势, 性能对比	
+2603.02737	ouroboros2026	20		单栏	矢量文件	Matplotlib	figure/data/ScalabilityE.pdf	堆叠柱状图	随参数的趋势, 能耗与能效, 构成分解	
+2603.02737	ouroboros2026	21		通栏	矢量文件	Matplotlib	figure/data/cim_core_copy.pdf	柱线组合图	能耗与能效, 敏感性分析	
+2508.02536	regate2025	2		通栏	矢量文件	Matplotlib	figures/energy_efficiency_NoPG.pdf	分组柱状图	负载特征与动机, 能耗与能效	energy_efficiency_color_hatch_log_panels__regate2025
+2508.02536	regate2025	3		通栏	矢量文件	Matplotlib	figures/breakdown_energy_NoPG.pdf	百分比堆叠柱	构成分解, 能耗与能效, 负载特征与动机	energy_breakdown_static_dynamic_stack__regate2025
+2508.02536	regate2025	4		单栏	矢量文件	Matplotlib	figures/sa_temporal_utilization.pdf	分组柱状图	负载特征与动机	utilization_bars_value_labels__regate2025
+2508.02536	regate2025	5		单栏	矢量文件	Matplotlib	figures/sa_spatial_utilization.pdf	分组柱状图	负载特征与动机	
+2508.02536	regate2025	6		单栏	矢量文件	Matplotlib	figures/vu_temporal_utilization.pdf	分组柱状图	负载特征与动机	
+2508.02536	regate2025	7		通栏	矢量文件	Matplotlib	figures/max_vmem_size_demand_distribution.pdf	累积分布图	负载特征与动机	sram_demand_cdf_panels__regate2025
+2508.02536	regate2025	8		单栏	矢量文件	Matplotlib	figures/ici_temporal_utilization.pdf	分组柱状图	负载特征与动机	
+2508.02536	regate2025	9		单栏	矢量文件	Matplotlib	figures/hbm_temporal_utilization.pdf	分组柱状图	负载特征与动机	
+2508.02536	regate2025	16		单栏	矢量文件	Matplotlib	figures/simulator_validation_e2e.pdf	散点图	模型与工具验证	simulator_validation_scatter__regate2025
+2508.02536	regate2025	17		通栏	矢量文件	Matplotlib	figures/eval_energy_breakdown.pdf	堆叠柱状图	能耗与能效, 构成分解	energy_savings_stack_total_labels__regate2025
+2508.02536	regate2025	18		通栏	矢量文件	Matplotlib	figures/eval_power_breakdown.pdf	柱线组合图	能耗与能效, 构成分解	
+2508.02536	regate2025	19		通栏	矢量文件	Matplotlib	figures/eval_perf_impact.pdf	分组柱状图	性能对比	
+2508.02536	regate2025	20		单栏	矢量文件	Matplotlib	figures/eval_num_setpm.pdf	折线图	负载特征与动机	
+2508.02536	regate2025	21		单栏	矢量文件	Matplotlib	figures/eval_sens_Vth.pdf	折线图	敏感性分析	
+2508.02536	regate2025	22		单栏	矢量文件	Matplotlib	figures/eval_sens_pg_delay.pdf	折线图	敏感性分析	
+2508.02536	regate2025	23		单栏	矢量文件	Matplotlib	figures/eval_sens_npu_gen.pdf	折线图	敏感性分析	
+2508.02536	regate2025	24		单栏	矢量文件	Matplotlib	figures/eval_carbon.pdf	分组柱状图	能耗与能效	
+2508.02536	regate2025	25		通栏	矢量文件	Matplotlib	figures/carbon_efficiency_lca.pdf	堆叠柱状图	权衡与设计空间, 能耗与能效	carbon_vs_lifespan_highlight_optimum__regate2025
+2312.16436	gemini2024	5		单栏	矢量文件	PowerPoint	figures/overall.pdf	柱线组合图	能耗与能效, 性能对比, 与已有工作对比	
+2312.16436	gemini2024	6		单栏	矢量文件	PowerPoint	figures/dse_rebuttal.pdf	散点图	权衡与设计空间	
+2312.16436	gemini2024	7		单栏	矢量文件	PowerPoint	figures/case_study.pdf	堆叠柱状图, 简单柱状图	权衡与设计空间, 构成分解	
+2312.16436	gemini2024	8		单栏	矢量文件	PowerPoint	figures/SCMS.pdf	分组柱状图	权衡与设计空间, 与已有工作对比	clipped_bars_brace_groups__gemini2024
+2312.16436	gemini2024	9		单栏	矢量文件	PowerPoint	figures/NoC.pdf	热力图	负载特征与动机, 性能对比	network_traffic_heat_on_topology__gemini2024
+2107.07983	s2ta2022	1		单栏	矢量文件	macOS 导出（Quartz）	figs/sa-energy-pie.pdf	百分比堆叠柱	构成分解, 负载特征与动机	energy_breakdown_single_bar__s2ta2022
+2107.07983	s2ta2022	3		单栏	矢量文件	macOS 导出（Quartz）	figs/array-energy-area.pdf	柱线组合图	构成分解, 面积与资源, 能耗与能效	
+2107.07983	s2ta2022	9	a	通栏	矢量文件	macOS 导出（Quartz）	figs/speedup-zvcg.pdf	柱线组合图	能耗与能效, 性能对比, 随参数的趋势	energy_bars_speedup_line_takeaway__s2ta2022
+2107.07983	s2ta2022	9	b	通栏	位图		figs/ppa-speedup-smt.png	柱线组合图	能耗与能效, 性能对比	
+2107.07983	s2ta2022	9	c	通栏	矢量文件	macOS 导出（Quartz）	figs/speedup-s2ta-w.pdf	柱线组合图	能耗与能效, 性能对比, 随参数的趋势	
+2107.07983	s2ta2022	9	d	通栏	矢量文件	macOS 导出（Quartz）	figs/speedup-s2ta-aw.pdf	柱线组合图	能耗与能效, 性能对比, 随参数的趋势	
+2107.07983	s2ta2022	10		单栏	矢量文件	macOS 导出（Quartz）	figs/design-breakdown.pdf	柱线组合图, 堆叠柱状图	构成分解, 能耗与能效, 性能对比	energy_stack_speedup_line__s2ta2022
+2107.07983	s2ta2022	11		单栏	位图		figs/5-models-energy-latency.png	分组柱状图	能耗与能效, 性能对比, 与已有工作对比	
+2107.07983	s2ta2022	12		单栏	矢量文件	macOS 导出（Quartz）	figs/alexnet-energy.pdf	分组柱状图	能耗与能效, 与已有工作对比	per_layer_energy_annotated_bars__s2ta2022
+2408.06935	ufomac2024	1		单栏	矢量文件	PowerPoint	fig/mul_delays.pdf	折线图	负载特征与动机	
+2408.06935	ufomac2024	4		单栏	矢量文件	Matplotlib	fig/ct_delay_distribution.pdf	直方图	负载特征与动机	delay_histogram_density_curve__ufomac2024
+2408.06935	ufomac2024	10		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	Pareto 前沿图	权衡与设计空间, 与已有工作对比	
+2408.06935	ufomac2024	11		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	Pareto 前沿图	权衡与设计空间, 与已有工作对比	
+2408.06935	ufomac2024	12		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	Pareto 前沿图	权衡与设计空间, 与已有工作对比	
+2408.06935	ufomac2024	13		单栏	矢量文件	Matplotlib	fig/ILP_runtime.pdf	分组柱状图	算法过程	
+2404.00639	rlmul2025	6		单栏	矢量文件	Matplotlib	fig/power_area.pdf	箱线图	负载特征与动机, 模型与工具验证	
+2404.00639	rlmul2025	7		单栏	矢量文件	Matplotlib	fig/stage_relation.pdf	箱线图	负载特征与动机	
+2404.00639	rlmul2025	8		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	Pareto 前沿图	权衡与设计空间, 与已有工作对比	area_delay_pareto_small_multiples__rlmul2025
+2404.00639	rlmul2025	9		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	Pareto 前沿图	权衡与设计空间, 与已有工作对比	
+2404.00639	rlmul2025	10		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	分组柱状图	算法过程, 与已有工作对比	
+2404.00639	rlmul2025	11		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	Pareto 前沿图	权衡与设计空间, 与已有工作对比	
+2404.00639	rlmul2025	12		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	分组柱状图	算法过程, 与已有工作对比	
+2404.00639	rlmul2025	13		单栏	矢量文件	Matplotlib	fig/ppa_with_time.pdf	折线图	算法过程	optimization_trajectories_mean_band__rlmul2025
+2602.19268	corvet2026	11		单栏	矢量文件	LaTeX（TikZ / pgfplots）	Accuracy.pdf	分组柱状图	精度与质量	
+2602.19268	corvet2026	13		单栏	矢量文件	LaTeX（TikZ / pgfplots）	VGG-16_perf.pdf	柱线组合图	性能对比, 能耗与能效	
+2202.08814	matcha2022	1		单栏	矢量文件	未记录	mat_kernel_break.pdf	百分比堆叠柱	构成分解, 负载特征与动机	latency_breakdown_grayscale_stack__matcha2022
+2202.08814	matcha2022	8		单栏	矢量文件	未记录	mat_noise_study.pdf	折线图	误差分析	
+2202.08814	matcha2022	9		单栏	矢量文件	未记录	mat_result_latency2.pdf	分组柱状图	性能对比, 与已有工作对比	latency_grayscale_log_bars__matcha2022
+2202.08814	matcha2022	10		单栏	矢量文件	未记录	mat_result_through2.pdf	分组柱状图	性能对比, 与已有工作对比	
+2202.08814	matcha2022	11		单栏	矢量文件	未记录	mat_result_power2.pdf	分组柱状图	能耗与能效, 与已有工作对比	
+2410.04367	imagine2024	1		单栏	矢量文件	Inkscape	std-scaling.pdf	折线图	随参数的趋势, 负载特征与动机	
+2410.04367	imagine2024	4		单栏	矢量文件	Inkscape	device-scale.pdf	分组柱状图	面积与资源, 随参数的趋势	
+2410.04367	imagine2024	6		通栏	矢量文件	Inkscape	gemv-latency.pdf	折线图	性能对比, 与已有工作对比, 随参数的趋势	
+2002.06998	rapidlayout2020	5		单栏	矢量文件	Matplotlib	img/block80.pdf	版图与照片	物理实现与实测	floorplan_visualization__rapidlayout2020
+2002.06998	rapidlayout2020	6	b	单栏	位图		img/rapidlayout-placed.png	版图与照片	物理实现与实测	
+2002.06998	rapidlayout2020	7	a	通栏	矢量文件	Matplotlib	img/objective-runtime.pdf	散点图	算法过程, 权衡与设计空间	placement_methods_scatter__rapidlayout2020
+2002.06998	rapidlayout2020	7	b	通栏	矢量文件	Matplotlib	img/convergence.pdf	折线图	算法过程	convergence_curves_bands__rapidlayout2020
+2002.06998	rapidlayout2020	8		单栏	矢量文件	Matplotlib	img/Annealing-Tuning.pdf	折线图	算法过程	
+2002.06998	rapidlayout2020	9		单栏	矢量文件	Matplotlib	img/frequency_depth.pdf	折线图	性能对比, 敏感性分析	frequency_vs_pipeline_depth_bands__rapidlayout2020
+2002.06998	rapidlayout2020	10		单栏	矢量文件	Matplotlib	img/transfer.pdf	简单柱状图, 箱线图	算法过程	
+2411.11852	lutmul2025	1		单栏	矢量文件	Matplotlib	figures/roofline_model.pdf	Roofline 图	负载特征与动机, 性能对比	
+2411.11852	lutmul2025	2		单栏	矢量文件	macOS 导出（Quartz）	figures/accuracy_resource.pdf	柱线组合图	权衡与设计空间, 精度与质量, 面积与资源	
+2411.11852	lutmul2025	6		单栏	矢量文件	macOS 导出（Quartz）	figures/lut_usage.pdf	饼图	构成分解, 面积与资源	
+2208.04854	mixedprec2022	3		单栏	矢量文件	Inkscape	img/DSP_energy_stratixiv.pdf	折线图	能耗与能效, 随参数的趋势	
+2208.04854	mixedprec2022	6		单栏	矢量文件	Inkscape	img/bitPsPlut_WQ_dataflow_combined_bf.pdf	折线图	权衡与设计空间, 性能对比	
+2208.04854	mixedprec2022	7		单栏	矢量文件	其他	img/norm_DSPandMAC_arrow.pdf	分组柱状图	能耗与能效	dual_axis_bars_colored_axes__mixedprec2022
+2208.04854	mixedprec2022	8		单栏	矢量文件	Matplotlib	img/BRAMvsPE.pdf	折线图	权衡与设计空间, 面积与资源	
+2208.04854	mixedprec2022	9		单栏	矢量文件	Inkscape	img/fpsgopsacc_leg.pdf	散点图	权衡与设计空间, 精度与质量, 性能对比	
+2206.14550	salo2022	7	a	单栏	矢量文件	Matplotlib	figure/speedup.pdf	分组柱状图	性能对比	speedup_seaborn_bars__salo2022
+2206.14550	salo2022	7	b	单栏	矢量文件	Matplotlib	figure/power.pdf	分组柱状图	能耗与能效, 与已有工作对比	
+2211.05109	vitality2023	1		单栏	矢量文件	macOS 导出（Quartz）	figures/mha.pdf	百分比堆叠柱	构成分解, 负载特征与动机	runtime_breakdown_three_devices__vitality2023
+2211.05109	vitality2023	3		单栏	矢量文件	Chromium 导出（draw.io 桌面版等）	figures/distribution.pdf	直方图	负载特征与动机, 算法过程	attention_distribution_by_layer__vitality2023
+2211.05109	vitality2023	10		单栏	矢量文件	Matplotlib	figures/accuracy_plot-2.pdf	分组柱状图	精度与质量, 与已有工作对比	
+2211.05109	vitality2023	11		单栏	矢量文件	Matplotlib	figures/End_Speedup.pdf	分组柱状图	性能对比, 与已有工作对比	
+2211.05109	vitality2023	12		单栏	矢量文件	Matplotlib	figures/Energy.pdf	分组柱状图	能耗与能效, 与已有工作对比	
+2211.05109	vitality2023	13		单栏	矢量文件	Chromium 导出（draw.io 桌面版等）	figures/ablation_plot_annotated-2.pdf	简单柱状图	消融, 精度与质量	ablation_bars_gain_arrows__vitality2023
+2211.05109	vitality2023	14		单栏	矢量文件	Matplotlib	figures/Non-zeros.pdf	折线图	算法过程	
+2211.05109	vitality2023	15		单栏	矢量文件	Chromium 导出（draw.io 桌面版等）	figures/threshold_plot_annotate-2.pdf	折线图	敏感性分析, 精度与质量	
+2408.01254	trim2025	6		单栏	矢量文件	Inkscape	Figures/Mem_Acc_DS_fig.pdf	柱线组合图	随参数的趋势, 负载特征与动机	
+2408.01254	trim2025	7		单栏	矢量文件	Inkscape	Figures/Mem_Acc_TrIM_RS_fig.pdf	折线图	性能对比, 与已有工作对比	memory_access_broken_axis_band__trim2025
+2408.01254	trim2025	8		单栏	矢量文件	Inkscape	Figures/Throughput_DS_fig.pdf	柱线组合图	随参数的趋势, 性能对比	
+2408.01254	trim2025	9		单栏	矢量文件	Inkscape	Figures/Registers_DS_fig.pdf	柱线组合图	随参数的趋势, 面积与资源	
+2408.01254	trim2025	10		单栏	矢量文件	Inkscape	Figures/Enhanced_Dataflows_Comp_fig.pdf	分组柱状图	面积与资源, 与已有工作对比	
+2509.13694	streamtensor2025	9	a	通栏	矢量文件	未记录	figures/efficiency_qwen.pdf	分组柱状图	能耗与能效, 与已有工作对比	energy_efficiency_sheets_style_bars__streamtensor2025
+2509.13694	streamtensor2025	9	b	通栏	矢量文件	未记录	figures/efficiency_llama.pdf	分组柱状图	能耗与能效, 与已有工作对比	
+2509.13694	streamtensor2025	9	c	通栏	矢量文件	未记录	figures/efficiency_gemma.pdf	分组柱状图	能耗与能效, 与已有工作对比	
+2509.13694	streamtensor2025	10	a	通栏	矢量文件	未记录	figures/memory_reduction.pdf	分组柱状图	消融, 面积与资源	
+2509.13694	streamtensor2025	10	b	通栏	矢量文件	未记录	figures/overall_time.pdf	堆叠柱状图	构成分解, 算法过程	
+2509.13694	streamtensor2025	10	c	通栏	矢量文件	未记录	figures/compile_time.pdf	堆叠柱状图	构成分解, 算法过程	compile_time_stack_inside_labels__streamtensor2025
+2311.03379	hida2024	1		通栏	矢量文件	Matplotlib	figures/plot.pdf	Pareto 前沿图, 散点图	权衡与设计空间	design_space_pareto_infeasible_region__hida2024
+2311.03379	hida2024	9		单栏	矢量文件	Google 文档 / 幻灯片	figures/memory_compare.pdf	分组柱状图	面积与资源, 与已有工作对比	memory_bars_gap_arrows__hida2024
+2311.03379	hida2024	10		单栏	矢量文件	Google 文档 / 幻灯片	figures/parallel_tile_ablation.pdf	三维柱状图	消融, 敏感性分析	ablation_3d_bars__hida2024
+2311.03379	hida2024	11		单栏	矢量文件	Google 文档 / 幻灯片	figures/optimization_ablation.pdf	三维柱状图	消融	
+2403.14047	vitprune2024	9		单栏	矢量文件	其他	figures/cmp_latency.pdf	分组柱状图	性能对比, 与已有工作对比	latency_matlab_bars__vitprune2024
+2403.14047	vitprune2024	10		单栏	矢量文件	其他	figures/cmp_throughput.pdf	分组柱状图	性能对比, 与已有工作对比	
+2405.17025	swat2022	1		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	百分比堆叠柱	构成分解, 负载特征与动机	
+2405.17025	swat2022	3		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	折线图	性能对比, 负载特征与动机	
+2405.17025	swat2022	8		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	分组柱状图	性能对比, 与已有工作对比	
+2405.17025	swat2022	9		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	折线图	能耗与能效, 与已有工作对比	
+2506.20810	finngl2025	3		单栏	矢量文件	Matplotlib	figures/Multithreshold-Graph.pdf	折线图	算法过程, 误差分析	tanh_step_approximation__finngl2025
+2212.11438	aocstream2023	1		单栏	矢量文件	LaTeX（TikZ / pgfplots）	figures/fig_resource.pdf	折线图	负载特征与动机, 面积与资源	memory_vs_image_size_bw_lines__aocstream2023
+2212.11438	aocstream2023	2		单栏	矢量文件	LaTeX（TikZ / pgfplots）	figures/fig_res_effdet.pdf	折线图	负载特征与动机, 面积与资源	
+2212.11438	aocstream2023	5		单栏	矢量文件	LaTeX（TikZ / pgfplots）	figures/fig_buf.pdf	折线图	负载特征与动机, 面积与资源	
+2212.11438	aocstream2023	6		单栏	矢量文件	LaTeX（TikZ / pgfplots）	figures/fig_accuracy.pdf	折线图	精度与质量	
+2602.11357	gemmchip2026	4		单栏	矢量文件	draw.io	img/gemm_chip_figure-f4_shared_memory.pdf	堆叠柱状图	面积与资源, 负载特征与动机	
+2602.11357	gemmchip2026	5		单栏	矢量文件	draw.io	img/gemm_chip_figure-die_photo.pdf	版图与照片, 表格	物理实现与实测	chip_micrograph_spec_table__gemmchip2026
+2602.11357	gemmchip2026	6		单栏	矢量文件	Inkscape	img/system_perf.pdf	分组柱状图, 堆叠柱状图	性能对比, 负载特征与动机	
+2602.11357	gemmchip2026	7		单栏	矢量文件	Inkscape	img/merged_shmoo_efficiency_gemm_only.pdf	Shmoo 图, 折线图, 简单柱状图	物理实现与实测, 能耗与能效	shmoo_and_measured_efficiency__gemmchip2026
+2301.10852	flexagon2023	1		单栏	矢量文件	cairo	Figures/plot_motivation_dataflows.pdf	点阵图	负载特征与动机	best_dataflow_per_layer_dots__flexagon2023
+2301.10852	flexagon2023	12		单栏	矢量文件	cairo	Figures/Number_Cycles_Models_CPU.pdf	分组柱状图	性能对比, 与已有工作对比	speedup_facet_bars__flexagon2023
+2301.10852	flexagon2023	13		单栏	矢量文件	cairo	Figures/Number_Cycles_Layers.pdf	堆叠柱状图	性能对比, 构成分解	
+2301.10852	flexagon2023	14		单栏	矢量文件	cairo	Figures/Memory_Traffic_Layers.pdf	堆叠柱状图	负载特征与动机, 构成分解	
+2301.10852	flexagon2023	15		单栏	矢量文件	cairo	Figures/Missrate_Layers.pdf	分组柱状图	负载特征与动机	
+2301.10852	flexagon2023	16		单栏	矢量文件	cairo	Figures/Offchip_Traffic_Layers.pdf	分组柱状图	负载特征与动机	
+2301.10852	flexagon2023	17		单栏	矢量文件	Inkscape	Figures/Naive_Design_Result.pdf	堆叠柱状图	面积与资源	
+2301.10852	flexagon2023	18		单栏	矢量文件	cairo	Figures/Perfarea_models.pdf	分组柱状图	性能对比, 面积与资源	
+2103.04808	topkspmv2021	5		单栏	矢量文件	Matplotlib	img/exec_time_2021_03_07.pdf	分组柱状图, 堆叠柱状图	性能对比, 与已有工作对比	speedup_hatched_errorbar_panels__topkspmv2021
+2103.04808	topkspmv2021	6		单栏	矢量文件	Matplotlib	img/roofline_cpu_gpu_2020_03_07.pdf	Roofline 图	性能对比, 负载特征与动机	roofline_bandwidth_lines__topkspmv2021
+2103.04808	topkspmv2021	7		单栏	矢量文件	Matplotlib	img/errors_2021_03_07.pdf	折线图	精度与质量	accuracy_metric_dataset_grid__topkspmv2021
+2504.00592	neuralutassemble2025	5		通栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	柱线组合图, 箱线图	消融, 面积与资源, 精度与质量	area_bars_accuracy_boxplots__neuralutassemble2025
+2505.10909	phi2025	1		单栏	矢量文件	OmniGraffle	figure/intro.pdf	散点图	负载特征与动机	
+2505.10909	phi2025	7		单栏	矢量文件	PowerPoint	figure/combine.pdf	柱线组合图, 折线图	权衡与设计空间, 敏感性分析	
+2505.10909	phi2025	8		通栏	矢量文件	PowerPoint	figure/speed_energy.pdf	分组柱状图, 堆叠柱状图	性能对比, 能耗与能效, 与已有工作对比	
+2505.10909	phi2025	9	a	单栏	矢量文件	Matplotlib	figure/tSNE_vgg16_cifar100_train_test_before.pdf	散点图	算法过程	
+2505.10909	phi2025	9	b	单栏	矢量文件	Matplotlib	figure/tSNE_vgg16_cifar100_test_before.pdf	散点图	算法过程	
+2505.10909	phi2025	9	c	单栏	矢量文件	Matplotlib	figure/tSNE_vgg16_cifar100_test_after.pdf	散点图	算法过程	
+2505.10909	phi2025	10		单栏	矢量文件	PowerPoint	figure/finetune_sparsity.pdf	分组柱状图	消融	
+2505.10909	phi2025	11		单栏	矢量文件	PowerPoint	figure/accuracy.pdf	分组柱状图	精度与质量	
+2505.10909	phi2025	12		单栏	矢量文件	PowerPoint	figure/combine_traffic.pdf	分组柱状图	负载特征与动机, 性能对比	
+2610.34824	sparta2027	1		单栏	矢量文件	Matplotlib	figs/motivation_model.pdf	柱线组合图, 百分比堆叠柱	负载特征与动机	storage_bars_traffic_share__sparta2027
+2610.34824	sparta2027	3		单栏	矢量文件	Matplotlib	figs/motivation_traffic_breakdown.pdf	小提琴图, 热力图	负载特征与动机	sparsity_violins_attention_heatmap__sparta2027
+2610.34824	sparta2027	11		单栏	矢量文件	Matplotlib	figs/model_quality_kp_grid_two_families.pdf	折线图	精度与质量, 敏感性分析	perplexity_grid_small_multiples__sparta2027
+2610.34824	sparta2027	12		单栏	矢量文件	Matplotlib	figs/hyperparam_tradeoff.pdf	范围与误差线图	权衡与设计空间, 敏感性分析	quality_efficiency_errorbar_points__sparta2027
+2610.34824	sparta2027	13		单栏	矢量文件	Matplotlib	figs/compute_traffic_breakdown.pdf	堆叠柱状图	构成分解, 性能对比, 与已有工作对比	traffic_ops_stack_ratio_labels__sparta2027
+2610.34824	sparta2027	14		单栏	矢量文件	Matplotlib	figs/comparison_with_cpu_gpu.pdf	分组柱状图	性能对比, 能耗与能效, 与已有工作对比	
+2610.34824	sparta2027	15		单栏	矢量文件	Matplotlib	figs/stage_breakdown.pdf	柱线组合图	构成分解, 随参数的趋势	
+2610.34824	sparta2027	16		单栏	矢量文件	Matplotlib	figs/stage_timeline.pdf	分组柱状图, 时间线	性能对比, 运行时行为	speedup_bars_stage_timeline__sparta2027
+2610.34824	sparta2027	17		单栏	矢量文件	Matplotlib	figs/hbm_granularity.pdf	堆叠柱状图, 折线图	负载特征与动机, 敏感性分析	
+2610.34824	sparta2027	18		单栏	矢量文件	Matplotlib	figs/area_power_breakdown.pdf	饼图	构成分解, 面积与资源	area_power_breakdown_labeled_pies__sparta2027
+2610.34824	sparta2027	19		单栏	矢量文件	Matplotlib	figs/fabric_dse.pdf	柱线组合图	敏感性分析, 权衡与设计空间	throughput_line_over_cost_bars__sparta2027
+2610.34824	sparta2027	20		单栏	矢量文件	Matplotlib	figs/selection_dse.pdf	柱线组合图	敏感性分析, 权衡与设计空间	
+2610.34824	sparta2027	21		单栏	矢量文件	Matplotlib	figs/hardware_ablation_ladder_mcbp_style.pdf	分组柱状图	消融	ablation_ladder_sequential_blues__sparta2027
+2610.34824	sparta2027	22		单栏	矢量文件	Matplotlib	figs/sota_iso_resource_provisional.pdf	柱线组合图	性能对比, 能耗与能效, 与已有工作对比	
+2007.13595	sparsetrain2020	8		单栏	矢量文件	Matplotlib	fig-evaluate-performance.pdf	柱线组合图	性能对比	latency_bars_speedup_line__sparsetrain2020
+2007.13595	sparsetrain2020	9		单栏	矢量文件	Matplotlib	fig-evaluate-energy.pdf	柱线组合图	能耗与能效, 构成分解	
+2310.00192	tailors2023	1		单栏	矢量文件	cairo	fig1.pdf	直方图	负载特征与动机	occupancy_long_tail_histogram__tailors2023
+2310.00192	tailors2023	7		通栏	矢量文件	Matplotlib	fig7.pdf	分组柱状图	性能对比	speedup_log_bars_many_workloads__tailors2023
+2310.00192	tailors2023	8		通栏	矢量文件	Matplotlib	fig8.pdf	分组柱状图	能耗与能效, 与已有工作对比	
+2310.00192	tailors2023	9	a	单栏	矢量文件	Matplotlib	fig9.pdf	百分比堆叠柱	构成分解, 负载特征与动机	
+2310.00192	tailors2023	9	b	单栏	矢量文件	Matplotlib	fig10.pdf	散点图	负载特征与动机	
+2310.00192	tailors2023	10		单栏	矢量文件	Matplotlib	fig11.pdf	散点图	敏感性分析	
+2310.00192	tailors2023	11		单栏	矢量文件	Matplotlib	fig12.pdf	散点图	模型与工具验证	prediction_scatter_labeled_outliers__tailors2023
+2310.00192	tailors2023	12		单栏	矢量文件	Matplotlib	fig13.pdf	散点图	模型与工具验证	
+2310.00192	tailors2023	13		通栏	矢量文件	cairo	fig14-final.pdf	折线图, 累积分布图	模型与工具验证, 负载特征与动机	occupancy_distribution_zoom_inset__tailors2023
+2208.14610	sam2023	11		单栏	矢量文件	OmniGraffle	figures/eval-fusion.pdf	分组柱状图	性能对比	
+2208.14610	sam2023	12		单栏	矢量文件	OmniGraffle	figures/eval-reorder.pdf	简单柱状图	性能对比	
+2208.14610	sam2023	13		通栏	矢量文件	OmniGraffle	figures/eval-accel.pdf	折线图	性能对比, 随参数的趋势	cycles_loglog_lines_shared_legend__sam2023
+2208.14610	sam2023	14		单栏	矢量文件	OmniGraffle	figures/eval-stream-breakdown.pdf	百分比堆叠柱	构成分解, 负载特征与动机	
+2208.14610	sam2023	15		单栏	矢量文件	Matplotlib	figures/sam-extensor-study.pdf	折线图	模型与工具验证, 随参数的趋势	
+2412.18579	reducedlut2025	3		单栏	源码内绘制	LaTeX（TikZ / pgfplots）	-	散点图	权衡与设计空间, 精度与质量, 面积与资源	accuracy_luts_dual_axis_points__reducedlut2025
+2208.06118	nmsparse2022	12	a	通栏	矢量文件	Matplotlib	figs/TVLSI-6-res-mnli.pdf	折线图	精度与质量, 与已有工作对比	
+2208.06118	nmsparse2022	12	b	通栏	矢量文件	Matplotlib	figs/TVLSI-6-res-qnli.pdf	折线图	精度与质量, 与已有工作对比	
+2208.06118	nmsparse2022	12	c	通栏	矢量文件	Matplotlib	figs/TVLSI-6-res-qqp.pdf	折线图	精度与质量, 与已有工作对比	
+2208.06118	nmsparse2022	12	d	通栏	矢量文件	Matplotlib	figs/TVLSI-6-res-mrpc.pdf	折线图	精度与质量, 与已有工作对比	
+2208.06118	nmsparse2022	13	a	单栏	矢量文件	Matplotlib	figs/r1_TVLSI-6-res-compression-bw4.pdf	分组柱状图	面积与资源, 与已有工作对比	
+2208.06118	nmsparse2022	13	b	单栏	矢量文件	Matplotlib	figs/r1_TVLSI-6-res-compression-bw8.pdf	分组柱状图	面积与资源, 与已有工作对比	
+2208.06118	nmsparse2022	13	c	单栏	矢量文件	Matplotlib	figs/r1_TVLSI-6-res-compression-bw16.pdf	分组柱状图	面积与资源, 与已有工作对比	
+2208.06118	nmsparse2022	13	d	单栏	矢量文件	Matplotlib	figs/r1_TVLSI-6-res-compression-bw32.pdf	分组柱状图	面积与资源, 与已有工作对比	
+2208.06118	nmsparse2022	14	a	单栏	矢量文件	Matplotlib	figs/r1_TVLSI-6-res-2x2_array_area_report_LUT.pdf	分组柱状图	面积与资源	
+2208.06118	nmsparse2022	14	b	单栏	矢量文件	Matplotlib	figs/r1_TVLSI-6-res-2x2_array_area_report_FF.pdf	分组柱状图	面积与资源	
+2208.06118	nmsparse2022	15	a	单栏	矢量文件	Matplotlib	figs/r1_TVLSI-6-res-time_comsumption_edge.pdf	分组柱状图	性能对比, 与已有工作对比	
+2208.06118	nmsparse2022	15	b	单栏	矢量文件	Matplotlib	figs/r1_TVLSI-6-res-time_comsumption_cloud.pdf	分组柱状图	性能对比, 与已有工作对比	
+2208.06118	nmsparse2022	16		单栏	矢量文件	Matplotlib	figs/r1_TVLSI-6-res-op_rt_breakdown.pdf	柱线组合图	性能对比, 构成分解	speedup_bars_ops_line_colored_axis__nmsparse2022
+2403.07953	tasd2025	6		单栏	矢量文件	Matplotlib	figures/resnet50_layer_sparsity.pdf	箱线图, 折线图	负载特征与动机	layer_sparsity_boxplots_line__tasd2025
+2403.07953	tasd2025	12		通栏	矢量文件	Matplotlib	figures/sparseloop_results.pdf	分组柱状图	能耗与能效, 性能对比, 与已有工作对比	edp_paired_color_bars__tasd2025
+2403.07953	tasd2025	13		单栏	矢量文件	Matplotlib	figures/overall_energy_latency_edp.pdf	分组柱状图	能耗与能效, 性能对比, 与已有工作对比	
+2403.07953	tasd2025	14	a	单栏	矢量文件	Matplotlib	figures/resnet50-95-networkwise-w.pdf	折线图	精度与质量, 敏感性分析	
+2403.07953	tasd2025	14	b	单栏	矢量文件	Matplotlib	figures/resnet50-95-networkwise-a.pdf	折线图	精度与质量, 敏感性分析	
+2403.07953	tasd2025	15		单栏	位图		mlsys2025style/figures/energy_breakdown_update.png	百分比堆叠柱, 简单柱状图	构成分解, 能耗与能效	
+2403.07953	tasd2025	16		单栏	矢量文件	Matplotlib	figures/sparse-resnet34-rtx3080-tasd-w.pdf	折线图	权衡与设计空间, 精度与质量, 性能对比	accuracy_speedup_dual_axis_lines__tasd2025
+2403.07953	tasd2025	17		单栏	矢量文件	Matplotlib	figures/normal_result.pdf	散点图	负载特征与动机	
+2403.07953	tasd2025	18		单栏	矢量文件	Matplotlib	figures/matmul_error.pdf	折线图	误差分析	
+2403.07953	tasd2025	19		单栏	矢量文件	Matplotlib	figures/vegeta-comparison.pdf	分组柱状图	能耗与能效, 性能对比, 与已有工作对比	
+2403.07953	tasd2025	20		单栏	矢量文件	Matplotlib	figures/tasd-merged.pdf	简单柱状图	性能对比	

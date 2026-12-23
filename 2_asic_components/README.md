@@ -131,7 +131,7 @@
 
 <p align="center"><a href="svg/cim_macro_array_layouts__accelcim2026.svg"><img src="svg/cim_macro_array_layouts__accelcim2026.svg" width="560" alt="宏阵列生成器产生的版图示例"></a></p>
 
-> **宏阵列生成器产生的版图示例** — Chenhao Xue et al., *AccelCIM: Systematic Dataflow Exploration for SRAM Compute-in-Memory Accelerator*, **DAC 2026**，原图 Fig. 6 · [arXiv:2604.17692](https://arxiv.org/abs/2604.17692) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **宏阵列生成器产生的版图示例** — Chenhao Xue et al., *AccelCIM: Systematic Dataflow Exploration for SRAM Compute-in-Memory Accelerator*, **DAC 2026**，原图 Fig. 7 · [arXiv:2604.17692](https://arxiv.org/abs/2604.17692) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：宏阵列生成器产出的版图示例：(a) 单个存内计算宏，(b) 多个宏拼成的阵列。  
 > 用色：<img src="palette/cim_macro_array_layouts__accelcim2026.svg" height="28" alt="palette">
 

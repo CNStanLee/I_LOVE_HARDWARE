@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Source : Lei Jiang, Qian Lou, Nrushad Joshi, "MATCHA: A Fast and Energy-Efficient Accelerator for Fully Homomorphic Encryption over the Torus", DAC 2022.
-           arXiv:2202.08814 (https://arxiv.org/abs/2202.08814), Fig. 3, file "mat_pipeline_hardware2.pdf".
+           arXiv:2202.08814 (https://arxiv.org/abs/2202.08814), Fig. 6, file "mat_pipeline_hardware2.pdf".
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
   Changes: converted from the authors' original PDF figure to SVG with pdftocairo; no other modification.
   Collected for study in the I_LOVE_HARDWARE figure library.

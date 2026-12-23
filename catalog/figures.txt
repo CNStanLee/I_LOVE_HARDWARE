@@ -1,10 +1,11 @@
 # 层 | slug | arXiv编号 | 源文件[#页] | 原图号 | 中文标题
+# 原图号已用 arXiv 上编译好的 PDF 核对（tools/inventory_figs.pl）；写 src 的是图文件在源码包里、但 arXiv 版正文没有用到的图。
 1 | fpga_baseline_logic_block__kratos2024 | 2407.06033 | figures/fpga_arch.pdf | 4 | 基线 FPGA 逻辑块结构（VTR 架构探索用）
-1 | bram_top_level_cim__comefa2022 | 2203.12521 | figures_bagus/Top_Level_Diagram.pdf | 4 | FPGA BRAM 顶层逻辑结构（存内计算新增模块高亮）
-1 | bram_cim_pe_dual_port__comefa2022 | 2203.12521 | figures_bagus/processing_element.pdf | 5 | BRAM 存内计算处理单元（CoMeFa-D）
-1 | bram_cim_pe_area__comefa2022 | 2203.12521 | figures_bagus/comefa_processing_element.pdf | 6 | BRAM 存内计算处理单元（CoMeFa-A）
-1 | bram_cim_rw_cycle__comefa2022 | 2203.12521 | figures_bagus/read_write_cycle_in_comefa.pdf | 7 | 单周期内的读-算-写时序
-1 | fpga_column_layouts__koios2021 | 2106.07087 | figures/arch_exploration_layouts4-crop.pdf | 5 | FPGA 列式版图（LB / DSP / BRAM 列排布）
+1 | bram_top_level_cim__comefa2022 | 2203.12521 | figures_bagus/Top_Level_Diagram.pdf | 1 | FPGA BRAM 顶层逻辑结构（存内计算新增模块高亮）
+1 | bram_cim_pe_dual_port__comefa2022 | 2203.12521 | figures_bagus/processing_element.pdf | 2 | BRAM 存内计算处理单元（CoMeFa-D）
+1 | bram_cim_pe_area__comefa2022 | 2203.12521 | figures_bagus/comefa_processing_element.pdf | 3 | BRAM 存内计算处理单元（CoMeFa-A）
+1 | bram_cim_rw_cycle__comefa2022 | 2203.12521 | figures_bagus/read_write_cycle_in_comefa.pdf | 4 | 单周期内的读-算-写时序
+1 | fpga_column_layouts__koios2021 | 2106.07087 | figures/arch_exploration_layouts4-crop.pdf | 4 | FPGA 列式版图（LB / DSP / BRAM 列排布）
 2 | butterfly_interconnect__mempool2021 | 2012.02973 | fig/bfly.pdf | 1 | 16x16 radix-4 蝶形互连拓扑
 2 | manycore_tile__mempool2021 | 2012.02973 | fig/tile.pdf | 2 | 众核 tile 结构（核 + SRAM + 本地互连）
 2 | manycore_cluster_hier__mempool2021 | 2012.02973 | fig/cluster.pdf | 3b | 层次化集群互连结构
@@ -22,7 +23,7 @@
 4 | vit_accel_overview__hgpipe2024 | 2407.17879 | figs/overview.pdf | 4 | 全流水 ViT 加速器总览
 4 | mha_dataflow__hgpipe2024 | 2407.17879 | figs/attention_module.pdf | 5 | 多头注意力模块的数据流设计
 4 | pipeline_coarse_vs_fine__hgpipe2024 | 2407.17879 | figs/pipeline_diff.pdf | 2a | 粗粒度与细粒度流水对比
-4 | hybrid_grained_hw_view__hgpipe2024 | 2407.17879 | figs/hybrid-grained-hardware-view.pdf | 8 | 混合粒度流水的硬件视图
+4 | hybrid_grained_hw_view__hgpipe2024 | 2407.17879 | figs/hybrid-grained-hardware-view.pdf | 7 | 混合粒度流水的硬件视图
 5 | unrolled_dnn_overview__kratos2024 | 2407.06033 | figures/unrolled_dnn.pdf | 1 | 全展开 DNN 示意与面积增长
 5 | unrolling_factor_dataflow__kratos2024 | 2407.06033 | figures/unroll_factor.pdf | 2 | 不同输入展开因子下的数据流
 5 | gemm_adder_tree_vs_systolic__kratos2024 | 2407.06033 | figures/unroll_hardware.pdf | 3 | GEMM 硬件实现：乘加树 vs. 权重驻留脉动阵列
@@ -49,7 +50,7 @@
 1 | bram_dummy_array_circuit__bramac2023 | 2304.03974 | Figures/fig3_dummy_array_circuit.pdf | 3 | BRAMAC 电路模块：双端口 dummy 阵列等
 1 | bram_mac_pipeline__bramac2023 | 2304.03974 | Figures/fig5_dummy_array_pipeline.pdf | 5 | 4-bit MAC2 的流水时序
 1 | bram_cim_dataflow_compare__m4bram2023 | 2311.02758 | Figures/fig2_top_level_dataflow.pdf | 2 | 三种 BRAM 存内计算方案的顶层数据流对比
-1 | bram_m20k_m4bram_top__m4bram2023 | 2311.02758 | Figures/fig4_m4bram_architecture.pdf | 4 | 基于 M20K 改造的 M4BRAM 顶层结构
+1 | bram_m20k_m4bram_top__m4bram2023 | 2311.02758 | Figures/fig4_m4bram_architecture.pdf | 3 | 基于 M20K 改造的 M4BRAM 顶层结构
 1 | rad_fpga_noc_accel__radsim2022 | 2301.04767 | Figures/rad-2d.pdf | 1 | RAD 器件示例：FPGA 织构 + 硬核加速块 + 片上网络
 3 | multiplier_cascade_wallace_dadda__doubleduty2025 | 2507.11709 | images/trees.pdf | 1 | 4-bit 乘法器的 Cascade / Wallace / Dadda 压缩结构
 3 | unrolled_multiplier_reduction__doubleduty2025 | 2507.11709 | images/parmys-strength.pdf | 4 | 6x6 展开乘法及其压缩级
@@ -64,37 +65,37 @@
 2 | cluster_top_with_layout__terapool2026 | 2603.01629 | figures/cluster_top.pdf | 6 | 集群级框图与版图视图
 2 | axi_hbml_system__terapool2026 | 2603.01629 | figures/system_hbml.pdf | 7 | 系统级高带宽存储链路（层次化 AXI + DMA）
 2 | cim_design_hierarchy__accelcim2026 | 2604.17692 | fig/CIM.drawio.pdf | 1 | SRAM 存内计算加速器的设计层次
-2 | cim_macro_array_layouts__accelcim2026 | 2604.17692 | fig/layout.drawio.pdf | 6 | 宏阵列生成器产生的版图示例
+2 | cim_macro_array_layouts__accelcim2026 | 2604.17692 | fig/layout.drawio.pdf | 7 | 宏阵列生成器产生的版图示例
 2 | wafer_scale_cim_hierarchy__ouroboros2026 | 2603.02737 | figure/overall_architecture.pdf | 2 | 晶圆级 SRAM CIM 的层次化结构
 2 | cim_crossbar_microarch__ouroboros2026 | 2603.02737 | figure/CIM_macro.pdf | 10 | CIM crossbar 微结构
 2 | npu_chip_arch__regate2025 | 2508.02536 | figures/npu_power_gating-npu-arch.drawio.pdf | 1 | NPU 芯片结构
 2 | power_gated_pe__regate2025 | 2508.02536 | figures/power_gating_PE.pdf | 11 | 带电源门控的 PE 结构（NMOS Gated-Vdd）
 2 | power_gating_row_col_ctrl__regate2025 | 2508.02536 | figures/SA_row_col_PG_control.pdf | 12 | 脉动阵列按行/列的电源门控控制逻辑
 2 | chiplet_hardware_template__gemini2024 | 2312.16436 | figures/Hardwartemplate_0.3.pdf | 2 | 可扩展 chiplet 加速器硬件模板
-4 | accel_arch_operand_reuse__s2ta2022 | 2107.07983 | figs/npu_arch.pdf | 2 | 常见加速器结构对比（点积 / 脉动阵列 / 张量 PE）
-4 | s2ta_accelerator_overview__s2ta2022 | 2107.07983 | figs/acc-and-tpes.pdf | 9 | S2TA 加速器与 TPE 阵列总览
+4 | accel_arch_operand_reuse__s2ta2022 | 2107.07983 | figs/npu_arch.pdf | src | 常见加速器结构对比（点积 / 脉动阵列 / 张量 PE）
+4 | s2ta_accelerator_overview__s2ta2022 | 2107.07983 | figs/acc-and-tpes.pdf | 7 | S2TA 加速器与 TPE 阵列总览
 4 | pipeline_stage_partition__ouroboros2026 | 2603.02737 | figure/pipe_stage.pdf | 4 | Transformer 块的流水级划分
 4 | pg_systolic_dataflow__regate2025 | 2508.02536 | figures/PG_SA_dataflow.pdf | 13 | 电源门控脉动阵列的数据流
-5 | sparse_datapaths_unrolled__s2ta2022 | 2107.07983 | figs/dbb_weight_and_activation.pdf | 3 | 空间展开的稠密 / 稀疏数据通路对比
-5 | sparse_gemm_structures__s2ta2022 | 2107.07983 | figs/sparse-gemm.pdf | 4 | 稀疏 GEMM 硬件结构及其重排开销
-5 | dbb_block_compression__s2ta2022 | 2107.07983 | figs/fig5.pdf | 7 | 4/8 密度约束块（DBB）压缩示例
-5 | parallel_sparse_mac__s2ta2022 | 2107.07983 | figs/dbb-overview.pdf | 8 | 并行稀疏 MAC 硬件（稠密 / 零值门控 / DBB）
-5 | time_unrolled_sparse_block__s2ta2022 | 2107.07983 | figs/dbb-variable.pdf | 10 | 时间展开的可变 NNZ 结构化稀疏块处理
-5 | dynamic_activation_pruning__s2ta2022 | 2107.07983 | figs/dap-fig2.pdf | 12 | 硬件动态激活剪枝阵列（级联最大池化）
+5 | sparse_datapaths_unrolled__s2ta2022 | 2107.07983 | figs/dbb_weight_and_activation.pdf | src | 空间展开的稠密 / 稀疏数据通路对比
+5 | sparse_gemm_structures__s2ta2022 | 2107.07983 | figs/sparse-gemm.pdf | 2 | 稀疏 GEMM 硬件结构及其重排开销
+5 | dbb_block_compression__s2ta2022 | 2107.07983 | figs/fig5.pdf | 5 | 4/8 密度约束块（DBB）压缩示例
+5 | parallel_sparse_mac__s2ta2022 | 2107.07983 | figs/dbb-overview.pdf | 6 | 并行稀疏 MAC 硬件（稠密 / 零值门控 / DBB）
+5 | time_unrolled_sparse_block__s2ta2022 | 2107.07983 | figs/dbb-variable.pdf | src | 时间展开的可变 NNZ 结构化稀疏块处理
+5 | dynamic_activation_pruning__s2ta2022 | 2107.07983 | figs/dap-fig2.pdf | 8 | 硬件动态激活剪枝阵列（级联最大池化）
 3 | multiplier_arch_ppg_ct_cpa__ufomac2024 | 2408.06935 | fig/multiplier_arch_short.pdf | 2 | 乘法器结构：部分积生成 + 压缩树 + 进位传播加法器
 3 | fused_mac_arch__ufomac2024 | 2408.06935 | fig/MAC_arch.pdf | 3 | 融合 MAC 结构
 3 | compressor_interconnect_order__ufomac2024 | 2408.06935 | fig/interconnection.pdf | 6 | 压缩树一列内的互连顺序
-3 | prefix_adder_transforms__ufomac2024 | 2408.06935 | fig/depth_fanout.pdf | 8 | 前缀加法器的两种优化变换（深度 / 扇出）
-3 | multiplier_arch__rlmul2025 | 2404.00639 | fig/Multiplier.pdf | 2 | 乘法器结构
-3 | compressor_tree_representation__rlmul2025 | 2404.00639 | fig/2d-and-3d-rep.pdf | 4 | 压缩树的矩阵 / 张量表示
-3 | mac_architectures__rlmul2025 | 2404.00639 | fig/mac/mac_new.pdf | 5 | MAC 结构（分离式与融合式）
+3 | prefix_adder_transforms__ufomac2024 | 2408.06935 | fig/depth_fanout.pdf | 9 | 前缀加法器的两种优化变换（深度 / 扇出）
+3 | multiplier_arch__rlmul2025 | 2404.00639 | fig/Multiplier.pdf | 1 | 乘法器结构
+3 | compressor_tree_representation__rlmul2025 | 2404.00639 | fig/2d-and-3d-rep.pdf | 3 | 压缩树的矩阵 / 张量表示
+3 | mac_architectures__rlmul2025 | 2404.00639 | fig/mac/mac_new.pdf | 4 | MAC 结构（分离式与融合式）
 3 | cordic_iterative_mac__corvet2026 | 2602.19268 | iterative_cordic_mac.pdf | 5 | 迭代式 CORDIC MAC（迭代深度可运行时配置）
 3 | cordic_vector_engine__corvet2026 | 2602.19268 | vector_engine.pdf | 1 | 基于 CORDIC 的向量引擎框图
-3 | fhe_ntt_pipeline__matcha2022 | 2202.08814 | mat_pipeline_hardware2.pdf | 3 | 同态加密加速器的流水硬件
-3 | fhe_accel_arch__matcha2022 | 2202.08814 | mat_overall_arch.pdf | 4 | 加速器总体结构（存储控制 / 地址生成 / 蝶形单元）
-3 | pim_gemv_tile_arch__imagine2024 | 2410.04367 | sys-tile-arch.pdf | 3 | BRAM 存内 GEMV 引擎的系统与 tile 结构
-3 | pim_gemv_controller__imagine2024 | 2410.04367 | control-pim-arch.pdf | 4 | GEMV 控制器与 PIM 单元结构
-3 | hardblock_floorplan__imagine2024 | 2410.04367 | floorplan.pdf | 6 | 通过 floorplan 避免跨越硬核
+3 | fhe_ntt_pipeline__matcha2022 | 2202.08814 | mat_pipeline_hardware2.pdf | 6 | 同态加密加速器的流水硬件
+3 | fhe_accel_arch__matcha2022 | 2202.08814 | mat_overall_arch.pdf | 7 | 加速器总体结构（存储控制 / 地址生成 / 蝶形单元）
+3 | pim_gemv_tile_arch__imagine2024 | 2410.04367 | sys-tile-arch.pdf | 2 | BRAM 存内 GEMV 引擎的系统与 tile 结构
+3 | pim_gemv_controller__imagine2024 | 2410.04367 | control-pim-arch.pdf | 3 | GEMV 控制器与 PIM 单元结构
+3 | hardblock_floorplan__imagine2024 | 2410.04367 | floorplan.pdf | 5 | 通过 floorplan 避免跨越硬核
 3 | systolic_conv_block_cascade__rapidlayout2020 | 2002.06998 | img/array.pdf | 1 | FPGA 优化脉动阵列的卷积单元（URAM / BRAM / DSP 级联）
 3 | hardblock_floorplan_block__rapidlayout2020 | 2002.06998 | img/block1.pdf | 4 | 单个卷积块的硬核布局可视化
 3 | lut_multiplication__lutmul2025 | 2411.11852 | figures/lutmul.drawio.pdf | 5 | 用查找表实现乘法
@@ -121,13 +122,13 @@
 4 | stream_line_buffer_arch__aocstream2023 | 2212.11438 | figures/architecture.pdf | 3 | 基于流的行缓冲（line buffer）结构
 4 | gemm_chip_arch__gemmchip2026 | 2602.11357 | img/gemm_chip_figure-f2_chip_arch_new.pdf | 2 | 16 nm DNN 加速芯片结构总览
 4 | spatial_array_2d_vs_3d__gemmchip2026 | 2602.11357 | img/gemm_chip_figure-f1_intro.pdf | 1 | 2D 空间阵列 vs. 共享存储的 3D 空间阵列
-5 | spmspm_dataflows__flexagon2023 | 2301.10852 | Figures/dataflows.pdf | 3 | 矩阵乘的三种数据流：内积 / 外积 / Gustavson
-5 | spgemm_accel_overview__flexagon2023 | 2301.10852 | Figures/High_Level_Overview.pdf | 4 | 多数据流 SpMSpM 加速器总览
-5 | merger_reduction_network__flexagon2023 | 2301.10852 | Figures/Unified_RN.pdf | 5 | 合并-归约网络（MRN）拓扑与节点微结构
-5 | spmspm_inner_product_example__flexagon2023 | 2301.10852 | Figures/Inner_product.pdf | 6 | 内积数据流运行示例
-5 | spmspm_outer_product_example__flexagon2023 | 2301.10852 | Figures/outer_product.pdf | 7 | 外积数据流运行示例
-5 | spmspm_gustavson_example__flexagon2023 | 2301.10852 | Figures/Gustavsons.pdf | 8 | Gustavson（逐行）数据流运行示例
-5 | sparse_memory_structures__flexagon2023 | 2301.10852 | Figures/L1_Memory_Hierarchy.pdf | 10 | 稀疏加速器的片上存储结构
+5 | spmspm_dataflows__flexagon2023 | 2301.10852 | Figures/dataflows.pdf | 2 | 矩阵乘的三种数据流：内积 / 外积 / Gustavson
+5 | spgemm_accel_overview__flexagon2023 | 2301.10852 | Figures/High_Level_Overview.pdf | 3 | 多数据流 SpMSpM 加速器总览
+5 | merger_reduction_network__flexagon2023 | 2301.10852 | Figures/Unified_RN.pdf | 4 | 合并-归约网络（MRN）拓扑与节点微结构
+5 | spmspm_inner_product_example__flexagon2023 | 2301.10852 | Figures/Inner_product.pdf | 5 | 内积数据流运行示例
+5 | spmspm_outer_product_example__flexagon2023 | 2301.10852 | Figures/outer_product.pdf | 6 | 外积数据流运行示例
+5 | spmspm_gustavson_example__flexagon2023 | 2301.10852 | Figures/Gustavsons.pdf | 7 | Gustavson（逐行）数据流运行示例
+5 | sparse_memory_structures__flexagon2023 | 2301.10852 | Figures/L1_Memory_Hierarchy.pdf | 9 | 稀疏加速器的片上存储结构
 5 | topk_spmv_multicore__topkspmv2021 | 2103.04808 | img/topk_architecture.pdf | 4 | 多核 Top-K SpMV 框图（HBM + BS-CSR）
 5 | llut_tree__neuralutassemble2025 | 2504.00592 | Assemble_1.pdf | 1 | 单个 L-LUT 与 L-LUT 树
 5 | llut_tree_configs__neuralutassemble2025 | 2504.00592 | Assemble_2.pdf | 2 | 16 输入树的两种组装配置
@@ -136,9 +137,9 @@
 5 | reconfigurable_adder_tree__phi2025 | 2505.10909 | figure/reconfig.pdf | 6 | 可重构加法树
 5 | ternary_spmm_bitserial_dataflow__sparta2027 | 2610.34824 | figs/unified_compute_model.pdf | 7 | 三值 SpMM/SpMV 与位串行注意力的统一数据流
 5 | sparse_ternary_llm_arch__sparta2027 | 2610.34824 | figs/architecture_overview.pdf | 8 | 稀疏三值 LLM 加速器结构总览
-5 | sparse_training_arch__sparsetrain2020 | 2007.13595 | fig-architecture-overview.pdf | 6a | 稀疏训练加速器总体结构
-5 | sparse_training_ppu__sparsetrain2020 | 2007.13595 | fig-architecture-ppu.pdf | 6b | 后处理单元（PPU）
-5 | sparse_training_pe__sparsetrain2020 | 2007.13595 | fig-architecture-pe.pdf | 6c | 处理单元（PE）
+5 | sparse_training_arch__sparsetrain2020 | 2007.13595 | fig-architecture-overview.pdf | 7a | 稀疏训练加速器总体结构
+5 | sparse_training_ppu__sparsetrain2020 | 2007.13595 | fig-architecture-ppu.pdf | 7b | 后处理单元（PPU）
+5 | sparse_training_pe__sparsetrain2020 | 2007.13595 | fig-architecture-pe.pdf | 7c | 处理单元（PE）
 5 | sparse_buffer_hierarchy__tailors2023 | 2310.00192 | fig4-final.pdf | 4 | 稀疏张量加速器的存储层次与缓冲溢出
 5 | sparse_tiling_overview__tailors2023 | 2310.00192 | fig6-final.pdf | 6 | 稀疏张量分块（tiling）概览
 5 | fibertree_matrix__sam2023 | 2208.14610 | figures/data-model-matrix.pdf | 1a | 稀疏矩阵示例
@@ -156,3 +157,141 @@
 5 | sparsity_exploit_flows__tasd2025 | 2403.07953 | figures/tasd-high-level-fig.pdf | 1 | 利用 DNN 稀疏性的几种流程
 5 | structured_decomposition_example__tasd2025 | 2403.07953 | figures/tasd-example.pdf | 4 | 把非结构化稀疏分解为结构化稀疏之和
 5 | pe_array_tasd_dataflow__tasd2025 | 2403.07953 | figures/tasd-flow.pdf | 10 | PE 阵列与分解单元间的数据流
+
+# ================= 第 6 层：结果图（数据图）=================
+# 图号已经用 arXiv 上编译好的 PDF 核对过（tools/inventory_figs.pl）。
+# 源文件写成 @paper.pdf#p=页&crop=x,y,w,h 的，是用 pgfplots 直接画在 LaTeX 源码里的图，从论文 PDF 的页面上裁出。
+# ---- 和别人比（分组柱状图） ----
+6 | speedup_bars_baseline_geomean__comefa2022 | 2203.12521 | figures_bagus/speedups2.pdf | 9 | 各基准上的加速比（分组柱 + 基线 + 几何平均）
+6 | latency_log_bars_value_labels__dfx2022 | 2209.10797 | Figures/Latency.pdf | 14 | 与 GPU 的延迟对比（对数柱，逐柱标数值）
+6 | gflops_log_bars__dfx2022 | 2209.10797 | Figures/Gops.pdf | 17 | GPU / TPU / FPGA 的 GFLOPS 对比（对数柱）
+6 | speedup_log_bars_many_workloads__tailors2023 | 2310.00192 | fig7.pdf | 7 | 22 个负载上的加速比（对数柱，Matplotlib 默认配色）
+6 | speedup_hatched_bars_two_level_axis__m4bram2023 | 2311.02758 | Figures/fig10_m4bram_vs_bramac.pdf | 10 | 各模型各位宽的加速比（纹理柱 + 两级横轴）
+6 | throughput_bars_five_systems__ouroboros2026 | 2603.02737 | figure/data/performance.pdf | 13 | 五个系统的归一化吞吐（淡色分组柱）
+6 | edp_paired_color_bars__tasd2025 | 2403.07953 | figures/sparseloop_results.pdf | 12 | 归一化能量延迟积对比（配对配色 + 截断柱）
+6 | clipped_bars_brace_groups__gemini2024 | 2312.16436 | figures/SCMS.pdf | 8 | 四种构建方案的能耗、延迟与成本（截断柱 + 花括号分组）
+6 | speedup_facet_bars__flexagon2023 | 2301.10852 | Figures/Number_Cycles_Models_CPU.pdf | 12 | 八个模型上的加速比（分面柱状图）
+6 | speedup_hatched_errorbar_panels__topkspmv2021 | 2103.04808 | img/exec_time_2021_03_07.pdf | 5 | FPGA 与 GPU 相对 CPU 的加速比（纹理柱 + 误差线）
+6 | latency_grayscale_log_bars__matcha2022 | 2202.08814 | mat_result_latency2.pdf | 9 | 延迟对比（纯灰度对数柱）
+6 | speedup_seaborn_bars__salo2022 | 2206.14550 | figure/speedup.pdf | 7a | 相对 CPU / GPU 的加速比（seaborn 默认风格）
+6 | energy_efficiency_sheets_style_bars__streamtensor2025 | 2509.13694 | figures/efficiency_qwen.pdf | 9a | 与 GPU 的能效对比（Google 表格默认风格）
+6 | latency_matlab_bars__vitprune2024 | 2403.14047 | figures/cmp_latency.pdf | 9 | CPU / GPU / FPGA 的延迟对比（MATLAB 默认配色）
+6 | compression_ratio_bars_gap_labels__sst2025 | 2502.03763 | 04_Evaluation/compression_ratio_SST_vs_AIE_ML.pdf | 9b | 压缩率对比（柱间标差距 + 竖线分区）
+6 | cad_validation_sequential_bars__doubleduty2025 | 2507.11709 | images/VTR_validation.pdf | 5 | 加法器综合算法的验证（同色深浅 + 灰色参照）
+6 | area_delay_adp_three_panels__doubleduty2025 | 2507.11709 | images/5lut_vs_6lut.pdf | 7 | 两种逻辑块结构的面积、延迟与 ADP（三面板）
+6 | relative_performance_paired_shades__mempool2021 | 2012.02973 | @paper.pdf#p=5&crop=42,71,251,137 | 7 | 各互连拓扑的相对性能（深浅配对色）
+6 | packing_density_horizontal_bars__sommer2022 | 2203.11028 | @paper.pdf#p=6&crop=327,56,221,98 | 9 | 各打包方案的打包密度（横向条形图）
+6 | memory_bars_gap_arrows__hida2024 | 2311.03379 | figures/memory_compare.pdf | 9 | 存储占用对比（2 的幂刻度 + 差距箭头）
+6 | energy_efficiency_color_hatch_log_panels__regate2025 | 2508.02536 | figures/energy_efficiency_NoPG.pdf | 2 | 各代 NPU 的能效（颜色与纹理双重编码，对数面板）
+6 | utilization_bars_value_labels__regate2025 | 2508.02536 | figures/sa_temporal_utilization.pdf | 4 | 脉动阵列的时间利用率（柱顶标数值）
+6 | per_layer_energy_annotated_bars__s2ta2022 | 2107.07983 | figs/alexnet-energy.pdf | 12 | AlexNet 逐层能耗对比（图内红字说明原因）
+6 | arch_density_sequential_bars__koios2021 | 2106.07087 | figures/case_study.pdf | 5 | 硬核列密度对频率和线长的影响（有序类别用同色深浅）
+6 | alm_vs_precision_small_multiples__kratos2024 | 2407.06033 | figures/precision_vs_alm.pdf | 6 | ALM 用量随位宽和稀疏度的变化（2×4 小多图）
+6 | ablation_3d_bars__hida2024 | 2311.03379 | figures/parallel_tile_ablation.pdf | 10 | 并行因子与分块大小的消融（三维柱状图）
+# ---- 柱 + 线（双轴组合图） ----
+6 | adp_bars_accuracy_line_highlight_ours__treelut2025 | 2501.01511 | figures/comparison_plot_mnist_blue.pdf | 8a | 面积延迟积与精度对比（柱 + 线，本文方法着色）
+6 | latency_bars_speedup_line__sparsetrain2020 | 2007.13595 | fig-evaluate-performance.pdf | 8 | 训练延迟与加速比（柱 + 线）
+6 | precision_sweep_bars_lines_outside_legend__comefa2022 | 2203.12521 | figures_bagus/accum_precision_sweep.pdf | 12 | 位宽扫描：时间柱 + 周期数线（图例在图外）
+6 | speedup_bars_accuracy_line_threshold__m4bram2023 | 2311.02758 | Figures/fig11_m4bram_mixed_activation_performance.pdf | 9 | 加速比与精度（纹理柱 + 精度线 + 门槛线）
+6 | energy_bars_speedup_line_takeaway__s2ta2022 | 2107.07983 | figs/speedup-zvcg.pdf | 9a | 能耗与加速比随稀疏度的变化（结论写在图里）
+6 | energy_stack_speedup_line__s2ta2022 | 2107.07983 | figs/design-breakdown.pdf | 10 | 各方案的能耗构成与加速比（堆叠柱 + 线）
+6 | speedup_bars_ops_line_colored_axis__nmsparse2022 | 2208.06118 | figs/r1_TVLSI-6-res-op_rt_breakdown.pdf | 16 | 加速比与运算量（柱 + 虚线，右轴染色）
+6 | transfer_time_bars_bandwidth_markers__terapool2026 | 2603.01629 | figures/dram_performance.pdf | 9 | 数据传输时间与带宽利用率（柱 + 带误差线的标记）
+6 | instruction_energy_stack_edp_markers__terapool2026 | 2603.01629 | figures/instruction_energy_edp.pdf | 13 | 逐指令能耗分解与 EDP（堆叠柱 + 菱形标记）
+6 | adder_delay_lines_area_power_bars__bramac2023 | 2304.03974 | Figures/adders.pdf | 7 | 三种加法器的延迟、面积与功耗（折线 + 双轴纹理柱）
+6 | dual_axis_bars_colored_axes__mixedprec2022 | 2208.04854 | img/norm_DSPandMAC_arrow.pdf | 7 | 两种归一化能效（双轴柱状图，轴与柱同色）
+6 | dual_axis_lines_colored_axes__ouroboros2026 | 2603.02737 | figure/data/threshold.pdf | 17 | 吞吐与能耗随阈值的变化（双轴折线，轴与线同色）
+6 | accuracy_speedup_dual_axis_lines__tasd2025 | 2403.07953 | figures/sparse-resnet34-rtx3080-tasd-w.pdf | 16 | 精度与性能提升（双轴折线，图例注明左右轴）
+6 | area_bars_accuracy_boxplots__neuralutassemble2025 | 2504.00592 | @paper.pdf#p=8&crop=92,51,427,159 | 5 | 面积与精度的消融（柱 + 箱线图，双轴染色）
+6 | accuracy_luts_dual_axis_points__reducedlut2025 | 2412.18579 | @paper.pdf#p=6&crop=323,84,231,520 | 3 | 精度与 LUT 数随压缩力度的变化（双轴点图 + 基线）
+6 | throughput_line_over_cost_bars__sparta2027 | 2610.34824 | figs/fabric_dse.pdf | 19 | 参数敏感性：吞吐折线 + 灰色代价柱
+6 | energy_stack_lines_regime_marks__ouroboros2026 | 2603.02737 | figure/data/motivation.pdf | 1 | 能耗随模型规模的增长（堆叠柱 + 折线 + 区间标注）
+6 | storage_bars_traffic_share__sparta2027 | 2610.34824 | figs/motivation_model.pdf | 1 | 模型存储量与访存占比（柱 + 标记；100% 堆叠柱）
+# ---- 构成与分解 ----
+6 | ops_vs_latency_share_linked_bars__dfx2022 | 2209.10797 | Figures/Breakdown.pdf | 4 | 运算量占比与延迟占比（两条 100% 横条 + 连线）
+6 | energy_breakdown_single_bar__s2ta2022 | 2107.07983 | figs/sa-energy-pie.pdf | 1 | 能耗分解（一根 100% 横条）
+6 | runtime_breakdown_three_devices__vitality2023 | 2211.05109 | figures/mha.pdf | 1 | 三种设备上的运行时间分解（100% 横条）
+6 | latency_breakdown_grayscale_stack__matcha2022 | 2202.08814 | mat_kernel_break.pdf | 1 | 延迟分解（灰度 100% 堆叠柱）
+6 | energy_breakdown_static_dynamic_stack__regate2025 | 2508.02536 | figures/breakdown_energy_NoPG.pdf | 3 | 能耗分解：静态与动态（100% 堆叠柱，13 种成分）
+6 | latency_breakdown_pie__dfx2022 | 2209.10797 | Figures/Breakdown2.pdf | 15 | 延迟分解（饼图）
+6 | area_delay_breakdown_grayscale_pies__bramac2023 | 2304.03974 | Figures/area_delay_breakdown.pdf | 8 | 面积与延迟分解（灰度饼图）
+6 | area_power_breakdown_labeled_pies__sparta2027 | 2610.34824 | figs/area_power_breakdown.pdf | 18 | 面积与功耗分解（扇区内直接标注的饼图）
+6 | hierarchical_area_breakdown_bars__terapool2026 | 2603.01629 | figures/area_breakdown.pdf | 12 | 层次化面积分解（逐级展开的横条）
+6 | instruction_energy_horizontal_stack__mempool2021 | 2012.02973 | @paper.pdf#p=6&crop=46,388,238,65 | 10 | 逐指令能耗分解（横向堆叠条）
+6 | stall_fraction_table_bars__terapool2026 | 2603.01629 | figures/IPC_double_buffer.pdf | 14 | 指令与停顿占比（表格 + 横条）
+6 | throughput_hatched_stack_panels__bramac2023 | 2304.03974 | Figures/peak_mac_throughput.pdf | 9 | 峰值吞吐按资源分解（纹理堆叠柱，三面板）
+6 | throughput_base_plus_increment_bars__comefa2022 | 2203.12521 | figures_bagus/throughput_comefa.pdf | 8 | 峰值吞吐：基础部分 + 各方案增量（叠放柱）
+6 | eda_runtime_stack_total_labels__terapool2026 | 2603.01629 | figures/eda_runtime.pdf | 11 | EDA 运行时间分解（堆叠柱 + 总量倍数）
+6 | compile_time_stack_inside_labels__streamtensor2025 | 2509.13694 | figures/compile_time.pdf | 10c | 编译时间分解（堆叠柱，段内标数值）
+6 | energy_savings_stack_total_labels__regate2025 | 2508.02536 | figures/eval_energy_breakdown.pdf | 17 | 节能量按部件分解（堆叠柱 + 总量标注）
+6 | traffic_ops_stack_ratio_labels__sparta2027 | 2610.34824 | figs/compute_traffic_breakdown.pdf | 13 | 访存量与运算量的削减（堆叠柱 + 倍数标注）
+6 | latency_grayscale_stack_axis_arrow__dfx2022 | 2209.10797 | Figures/Motiv2.pdf | 3 | 延迟随输入 / 输出长度的变化（灰度堆叠柱）
+6 | carbon_vs_lifespan_highlight_optimum__regate2025 | 2508.02536 | figures/carbon_efficiency_lca.pdf | 25 | 碳排放随器件寿命的变化（堆叠柱，最优点标红）
+# ---- 趋势、可扩展性、敏感性 ----
+6 | adp_vs_lut_size_lines__kratos2024 | 2407.06033 | figures/lutsize_ADP.pdf | 8 | ADP 随 LUT 大小的变化（颜色 × 线型编码）
+6 | efficiency_eight_lines_color_dash__accelcim2026 | 2604.17692 | fig/power_efficiency_vs_pc.pdf | 12a | 能效随 bank 数的变化（八条线，颜色 + 虚实）
+6 | memory_vs_image_size_bw_lines__aocstream2023 | 2212.11438 | figures/fig_resource.pdf | 1 | 存储量随图像尺寸的变化（黑白折线）
+6 | cycles_loglog_lines_shared_legend__sam2023 | 2208.14610 | figures/eval-accel.pdf | 13 | 各优化手段的周期数（双对数折线，共用图例）
+6 | perplexity_grid_small_multiples__sparta2027 | 2610.34824 | figs/model_quality_kp_grid_two_families.pdf | 11 | 困惑度随 Top-k / Top-p 的变化（2×3 小多图）
+6 | accuracy_metric_dataset_grid__topkspmv2021 | 2103.04808 | img/errors_2021_03_07.pdf | 7 | 三种精度指标 × 四个数据集（3×4 网格）
+6 | frequency_broken_axis_lines__sst2025 | 2502.03763 | 04_Evaluation/freq_SST_vs_GIO_vs_DSP_int8.pdf | 6a | 频率随阵列规模的变化（断轴折线图）
+6 | memory_access_broken_axis_band__trim2025 | 2408.01254 | Figures/Mem_Acc_TrIM_RS_fig.pdf | 7 | 访存次数对比（断轴 + 范围带 + 差距箭头）
+6 | network_throughput_latency_curves__mempool2021 | 2012.02973 | @paper.pdf#p=4&crop=41,514,249,140 | 5 | 互连网络的吞吐与延迟曲线
+6 | accuracy_vs_layers_annotated_lines__polylut2023 | 2309.02334 | @paper.pdf#p=6&crop=316,239,244,148 | 6 | 精度随层数的变化（带说明框的折线图）
+6 | frequency_vs_pipeline_depth_bands__rapidlayout2020 | 2002.06998 | img/frequency_depth.pdf | 9 | 频率随流水深度的变化（折线 + 范围带 + 目标线）
+6 | occupancy_distribution_zoom_inset__tailors2023 | 2310.00192 | fig14-final.pdf | 13 | 块占用率的分布与累积分布（局部放大）
+6 | scalability_bars_step_ratios__dfx2022 | 2209.10797 | Figures/Scalability.pdf | 18 | 多 FPGA 可扩展性（柱 + 逐步倍数）
+6 | throughput_bars_cause_annotations__ouroboros2026 | 2603.02737 | figure/data/row_active.pdf | 11 | 吞吐随行激活比例的变化（图内标注原因）
+6 | lut_error_curves_direct_labels__hgpipe2024 | 2407.17879 | figs/segmented_table_error.pdf | 10d | 查找表误差曲线（同色文字代替图例）
+6 | tanh_step_approximation__finngl2025 | 2506.20810 | figures/Multithreshold-Graph.pdf | 3 | 多阈值阶梯函数逼近 tanh
+# ---- 权衡与设计空间 ----
+6 | design_space_pareto_infeasible_region__hida2024 | 2311.03379 | figures/plot.pdf | 1 | 设计空间穷举：散点 + Pareto 前沿 + 不可行区
+6 | pareto_fronts_segmented_loglog__accelcim2026 | 2604.17692 | fig/pareto_perf_power_segmented.pdf | 8a | 各数据流的 Pareto 前沿（双对数，横轴分段）
+6 | error_vs_luts_pareto_steps__polylut2023 | 2309.02334 | @paper.pdf#p=7&crop=316,390,244,148 | 8 | 错误率与资源的 Pareto 前沿（阶梯线）
+6 | error_vs_latency_pareto_labeled__neuralut2024 | 2403.00849 | @paper.pdf#p=7&crop=43,49,254,152 | 6 | 错误率与延迟的 Pareto 前沿（逐点标注）
+6 | area_delay_pareto_small_multiples__rlmul2025 | 2404.00639 | @paper.pdf#p=14&crop=47,86,406,90 | 8 | 乘法器面积-延迟 Pareto 前沿（四面板）
+6 | efficiency_scatter_colorbar__accelcim2026 | 2604.17692 | fig/macro_selection_scatter_efficiency_ws.pdf | 11a | 候选设计的能效与面积效率（散点 + 色条）
+6 | placement_methods_scatter__rapidlayout2020 | 2002.06998 | img/objective-runtime.pdf | 7a | 各布局算法的质量、时间与频率（散点）
+6 | quality_efficiency_errorbar_points__sparta2027 | 2610.34824 | figs/hyperparam_tradeoff.pdf | 12 | 质量与效率的权衡（带误差线的点 + 上下两条横轴）
+6 | runtime_scatter_trendline__koios2021 | 2106.07087 | figures/runtime.pdf | 1 | CAD 运行时间与电路规模（散点 + 趋势线）
+6 | prediction_scatter_labeled_outliers__tailors2023 | 2310.00192 | fig12.pdf | 11 | 预测效果散点图（标出离群负载）
+6 | simulator_validation_scatter__regate2025 | 2508.02536 | figures/simulator_validation_e2e.pdf | 16 | 模拟器验证（模拟值对实测值的散点）
+6 | roofline_bandwidth_lines__topkspmv2021 | 2103.04808 | img/roofline_cpu_gpu_2020_03_07.pdf | 6 | Roofline 模型（按数据绘制，带宽线沿线标注）
+6 | roofline_hand_drawn__hgpipe2024 | 2407.17879 | figs/roofline.pdf | 1 | Roofline 模型（手绘示意）
+# ---- 分布与不确定性 ----
+6 | efficiency_drop_histogram__accelcim2026 | 2604.17692 | fig/hist_cws_delta_tops_per_power.pdf | 3a | 能效下降幅度的分布（直方图）
+6 | delay_histogram_density_curve__ufomac2024 | 2408.06935 | fig/ct_delay_distribution.pdf | 4 | 关键路径延迟的分布（直方图 + 密度曲线）
+6 | occupancy_long_tail_histogram__tailors2023 | 2310.00192 | fig1.pdf | 1 | 块占用率的长尾分布（断轴 + 百分位标注）
+6 | channel_utilization_histogram_pair__doubleduty2025 | 2507.11709 | images/rcu_kratos.pdf | 8 | 布线通道利用率分布对比（并排直方柱 + 断轴）
+6 | attention_distribution_by_layer__vitality2023 | 2211.05109 | figures/distribution.pdf | 3 | 各层注意力值的分布（同色深浅表示层号）
+6 | sram_demand_cdf_panels__regate2025 | 2508.02536 | figures/max_vmem_size_demand_distribution.pdf | 7 | SRAM 需求的累积分布（阶梯 CDF）
+6 | efficiency_boxplots_by_capacity__accelcim2026 | 2604.17692 | fig/macro_mac_units_vs_tops_per_power.pdf | 2a | 不同容量下能效的分布（箱线图）
+6 | layer_sparsity_boxplots_line__tasd2025 | 2403.07953 | figures/resnet50_layer_sparsity.pdf | 6 | 逐层稀疏度（箱线图 + 折线）
+6 | alm_vs_sparsity_boxplots_trend__kratos2024 | 2407.06033 | figures/alm_quartus.pdf | 5 | ALM 用量随稀疏度的变化（箱线图 + 理想趋势线）
+6 | accuracy_boxplots_ablation__neuralut2024 | 2403.00849 | @paper.pdf#p=6&crop=311,223,248,211 | 5 | 有无跳连的精度分布（箱线图）
+6 | sparsity_violins_attention_heatmap__sparta2027 | 2610.34824 | figs/motivation_traffic_breakdown.pdf | 3 | 权重稀疏度（小提琴图）与注意力集中度（热力图）
+6 | fmax_range_plot__kratos2024 | 2407.06033 | figures/freq_quartus.pdf | 7 | 最高频率的范围（范围图）
+6 | benchmark_metric_ranges__koios2021 | 2106.07087 | figures/ranges_avg.pdf | 3 | 两套基准的指标范围与平均值（六个窄面板）
+6 | optimization_trajectories_mean_band__rlmul2025 | 2404.00639 | fig/ppa_with_time.pdf | 13 | 优化轨迹（均值线 + 标准差带）
+6 | convergence_curves_bands__rapidlayout2020 | 2002.06998 | img/convergence.pdf | 7b | 收敛曲线（线型区分算法 + 范围带）
+# ---- 二维数据 ----
+6 | speedup_heatmap_grid__bramac2023 | 2304.03974 | Figures/gemv_speedup.pdf | 11 | 加速比随矩阵尺寸的变化（2×3 热力图）
+6 | network_traffic_heat_on_topology__gemini2024 | 2312.16436 | figures/NoC.pdf | 9 | 片上网络流量热图（画在拓扑上）
+6 | best_dataflow_per_layer_dots__flexagon2023 | 2301.10852 | Figures/plot_motivation_dataflows.pdf | 1 | 每一层最优的数据流（点阵图）
+6 | decision_surface_contours__polylut2023 | 2309.02334 | poly.pdf | 3b | 神经元输出的等高线图（分段多项式）
+# ---- 消融 ----
+6 | ablation_ladder_sequential_blues__sparta2027 | 2610.34824 | figs/hardware_ablation_ladder_mcbp_style.pdf | 21 | 累加式延迟消融（同色由深到浅）
+6 | ablation_bars_gain_arrows__vitality2023 | 2211.05109 | figures/ablation_plot_annotated-2.pdf | 13 | 训练方案消融（柱 + 增益箭头）
+6 | ablation_dsp_bars_accuracy_lines__hgpipe2024 | 2407.17879 | figs/ablation_study_curve.pdf | 11 | 逐步优化的 DSP 用量与精度（横向柱 + 折线）
+6 | ablation_mirrored_bars__ouroboros2026 | 2603.02737 | figure/data/ablation.pdf | 15 | 逐项消融：能耗与吞吐（对称横向柱）
+# ---- 时间与过程 ----
+6 | pipeline_timing_trace__hgpipe2024 | 2407.17879 | figs/timing_trace.pdf | 12 | 流水线各模块的实测时序
+6 | speedup_bars_stage_timeline__sparta2027 | 2610.34824 | figs/stage_timeline.pdf | 16 | 注意力加速比与阶段时间线
+6 | latency_telemetry_stacked_area__radsim2022 | 2301.04767 | Figures/telemetry.pdf | 4 | 片上网络延迟遥测（柱线图 + 堆叠面积图）
+# ---- 物理实现与实测 ----
+6 | fpga_layout_resource_table__dfx2022 | 2209.10797 | Figures/FPGA_layout.pdf | 13 | FPGA 布局图与资源占用表
+6 | floorplan_visualization__rapidlayout2020 | 2002.06998 | img/block80.pdf | 5 | 重复区域的布局可视化
+6 | hierarchical_layout_zoom__terapool2026 | 2603.01629 | figures/physical_layout.pdf | 10 | 逐级放大的布局布线版图
+6 | routing_congestion_maps__terapool2026 | 2603.01629 | figures/routing_overflow.pdf | 3 | 不同规模下的布线拥塞图
+6 | chip_micrograph_spec_table__gemmchip2026 | 2602.11357 | img/gemm_chip_figure-die_photo.pdf | 5 | 芯片显微照片与规格表
+6 | shmoo_and_measured_efficiency__gemmchip2026 | 2602.11357 | img/merged_shmoo_efficiency_gemm_only.pdf | 7 | Shmoo 图与实测能效

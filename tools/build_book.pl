@@ -1,5 +1,5 @@
 #!/usr/bin/perl
-# 把五层说明、画法与配色总结、索引清单编成 PDF 图册。有两个版式：
+# 把六层说明、画法与配色总结、索引清单编成 PDF 图册。有两个版式：
 #   A4 打印版（默认）   book/I_LOVE_HARDWARE_book_A4.pdf   210×297 mm，图文混排，适合打印
 #   手机版（--phone）   book/I_LOVE_HARDWARE_book.pdf      90×160 mm，宽图用横版页
 # 用法: perl tools/build_book.pl [--phone | --all]        （需先运行 perl tools/build.pl）
@@ -34,7 +34,9 @@ my @TIER = (
     [3, '3_fpga_arithmetic', 'FPGA 运算结构'],
     [4, '4_nn_accelerators', '神经网络加速器结构'],
     [5, '5_sparse_unrolled', '稀疏运算引擎与全展开图'],
+    [6, '6_result_figures',  '结果图：实验数据怎么画'],
 );
+my $STYLE_CH = @TIER + 1;    # “画法与配色总结”（STYLE.md）排在各层之后
 my %DIR = map { $_->[0] => $_->[1] } @TIER;
 
 # ---------- 读入图和零件图的数据 ----------
@@ -77,6 +79,7 @@ my (%fignum, %notes);
 for my $t (@TIER) {
     my ($n, $dir) = @$t;
     $notes{$n} = slurp("$root/$dir/notes.md");
+    $notes{$n} =~ s{^\{\{stats:([\w-]+)\}\}[ \t]*$}{ -e "$root/catalog/stats/$1.md" ? slurp("$root/catalog/stats/$1.md") =~ s/\s+\z//r : "（缺统计表 $1，先运行 perl tools/build.pl）" }gem;
     my $k = 0;
     while ($notes{$n} =~ /\{\{fig:([\w.-]+?)(?:\|\d+)?\}\}/g) {
         my $s = $1; next unless $F{$s} && $F{$s}{tier} == $n && !$fignum{$s};
@@ -108,7 +111,7 @@ sub link_html {
     if    ($u =~ m{svg/([\w.-]+)\.svg$})                 { $t = "fig-$1" if $F{$1} }
     elsif ($u =~ /^#(.+)$/)                               { $t = "$pfx--$1" }
     elsif ($u =~ m{(\d)_\w+/README\.md(?:#(.+))?$})      { $t = "ch$1" . (defined $2 ? "--$2" : '') }
-    elsif ($u =~ m{STYLE\.md(?:#(.+))?$})                { $t = 'ch6' . (defined $1 ? "--$1" : '') }
+    elsif ($u =~ m{STYLE\.md(?:#(.+))?$})                { $t = "ch$STYLE_CH" . (defined $1 ? "--$1" : '') }
     elsif ($u =~ m{INDEX_ONLY\.md(?:#(.+))?$})           { $t = 'idx' . (defined $1 ? "--$1" : '') }
     elsif ($u =~ m{SOURCES\.md})                          { $t = 'src' }
     return $text unless defined $t;                       # 书里没有的文件（README、PALETTES）→ 纯文字
@@ -141,7 +144,7 @@ sub swatches {
     my ($f, $max) = @_;
     my @c = split ' ', $f->{chromatic}; my $more = @c > $max ? @c - $max : 0; @c = @c[0 .. $max - 1] if $more;
     my @n = grep { !/^#(000000|FFFFFF)$/ } split ' ', $f->{neutral}; @n = @n[0 .. 2] if @n > 3;
-    return '纯黑白灰' unless @c || @n;
+    return ($f->{raster} ? '颜色在图里内嵌的位图上，没有提取' : '纯黑白灰') unless @c || ($f->{raster} ? 0 : @n);
     return join('', map { qq{<span class="sw"><i style="background:$_"></i>$_</span>} } @c, @n) . ($more ? qq{<span class="sw">等 +$more</span>} : '');
 }
 sub is_wide { my ($slug, $tier) = @_; return 0 if $A4; my $f = $F{$slug} or return 0; return $f->{tier} == $tier && $f->{height} > 0 && $f->{width} / $f->{height} >= 2.6 }
@@ -151,8 +154,9 @@ sub fig_size {    # A4 版：由 notes.md 里写的显示宽度和图的宽高�
     my $big  = ($hint || 0) >= 700;    # 内容很密的图：排满版心
     my $hmax = $ref ? 56 : $big ? 104 : 82;
     my $side = 0.64 * $TW;
-    my $w    = $big || $asp >= 2.6 ? $TW : ($hint || 600) * 0.22;
-    $w = $side if !$big && $asp < 1.9 && $w > $side;    # 不太宽的图一律图左文右，说明不另占纵向空间
+    my $col  = $f->{tier} == 6 && !$big;    # 结果图按它在论文里的版面排：单栏图（宽度写 700 以下）排在左边，通栏图排满版心
+    my $w    = $big || ($asp >= 2.6 && !$col) ? $TW : ($hint || 600) * 0.22;
+    $w = $side if !$big && ($asp < 1.9 || $col) && $w > $side;    # 不太宽的图一律图左文右，说明不另占纵向空间
     $w = $hmax * $asp if $w > $hmax * $asp;
     $w = 40 if $w < 40;
     return ($w, $w <= $side ? 'side' : 'stack');
@@ -185,7 +189,10 @@ sub fig_html {
     return qq{<figure class="fig$cls" id="fig-$slug"$figstyle><img src="$src" alt="$alt"$imgstyle><figcaption>}
          . qq{<div class="c1"><p class="ft">图 $fignum{$slug}　$alt</p>}
          . ($f->{explain} ne '' ? '<p class="exp">' . inline($f->{explain}, '') . '</p>' : '')
-         . qq{</div><div class="c2"><p class="src">出处：} . esc($f->{authors}) . '，<i>' . esc($f->{title}) . '</i>，<b>' . esc($f->{venue}) . "</b>，原图 Fig.&nbsp;" . esc($f->{figno})
+         . (($f->{chart} // '') ne '' ? '<p class="kind"><b>图型</b> ' . esc($f->{chart}) . '　<b>用途</b> ' . esc($f->{use})
+              . (($f->{tool} // '') ne '' && $f->{tool} ne '未记录' ? '　<b>工具</b> ' . esc($f->{tool}) : '') . '</p>' : '')
+         . qq{</div><div class="c2"><p class="src">出处：} . esc($f->{authors}) . '，<i>' . esc($f->{title}) . '</i>，<b>' . esc($f->{venue}) . '</b>，'
+         . ($f->{figno} eq 'src' ? '源码包内的图（arXiv 版正文未使用）' : "原图 Fig.&nbsp;" . esc($f->{figno}))
          . qq{ · <a href="https://arxiv.org/abs/$f->{arxiv}">arXiv:$f->{arxiv}</a> · $lic} . ($RASTER{$slug} ? " · 本书中此图为高分辨率位图" : $f->{raster} ? " · 含位图" : "") . '</p>'
          . '<p class="pal">' . swatches($f, 12) . '</p>'
          . "</div></figcaption></figure>\n";
@@ -248,7 +255,7 @@ sub md2html {
             my $id = "$pfx--$slug"; $ids{$id} = 1;
             my $mk = '';
             if ($lv == 2) { push @toc, [2, $id, $t]; $mk = qq{<span class="mk">[[T$#toc]]</span>} if $marker_on; }
-            $html .= "<h$lv id=\"$id\">" . inline($t, $pfx) . "$mk</h$lv>\n"; next;
+            $html .= "<h$lv id=\"$id\">$mk" . inline($t, $pfx) . "</h$lv>\n"; next;    # 页码定位标记放在标题最前面：标题折行时放在末尾的标记可能落到页面外
         }
         if ($l =~ /^\s*\|/) {    # 表格
             $flush_p->(); $close_l->();
@@ -303,17 +310,17 @@ sub papers_html {
 # ---------- 组装整本书 ----------
 my $CSS = <<'CSS';
 @page { size: 90mm 160mm; margin: 9mm 6mm 11mm 6mm;
-        @bottom-center { content: counter(page); font: 7pt "Microsoft YaHei", sans-serif; color: #888; } }
+        @bottom-center { content: counter(page); font: 7pt "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; color: #888; } }
 @page wide { size: 160mm 90mm; margin: 6mm 7mm 9mm 7mm;
-        @bottom-center { content: counter(page); font: 7pt "Microsoft YaHei", sans-serif; color: #888; } }
+        @bottom-center { content: counter(page); font: 7pt "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; color: #888; } }
 @page cover { size: 90mm 160mm; margin: 0; @bottom-center { content: none; } }
-html { font: 10pt/1.62 "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif; color: #1a1a1a; }
+html { font: 10pt/1.62 "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; color: #1a1a1a; }
 body { margin: 0; orphans: 2; widows: 2; }
 a { color: #2E5C9A; text-decoration: none; }
 p { margin: 5pt 0; text-align: left; }
 b { font-weight: 700; }
-code { font: 0.86em Consolas, "Courier New", monospace; background: #F2F2F2; border-radius: 2pt; padding: 0 1.5pt; overflow-wrap: anywhere; }
-pre { font: 7pt/1.4 Consolas, monospace; background: #F5F5F5; padding: 5pt; white-space: pre-wrap; overflow-wrap: anywhere; }
+code { font: 0.86em Consolas, "DejaVu Sans Mono", "Courier New", monospace; background: #F2F2F2; border-radius: 2pt; padding: 0 1.5pt; overflow-wrap: anywhere; }
+pre { font: 7pt/1.4 Consolas, "DejaVu Sans Mono", monospace; background: #F5F5F5; padding: 5pt; white-space: pre-wrap; overflow-wrap: anywhere; }
 ul { margin: 4pt 0; padding-left: 1.25em; } ol { margin: 4pt 0; padding-left: 1.75em; }
 p:has(.hx) { text-align: left; } li { margin: 2.5pt 0; } li > ul, li > ol { margin: 2pt 0; }
 h1 { font-size: 17pt; line-height: 1.3; margin: 0 0 10pt; break-before: page; }
@@ -337,8 +344,9 @@ figcaption p { margin: 2.5pt 0; text-align: left; }
 .ft { font-size: 9pt; font-weight: 700; margin-top: 5pt !important; }
 .ft .see { font-weight: 400; color: #666; }
 .exp { font-size: 9pt; line-height: 1.55; }
+.kind { font-size: 7.4pt; line-height: 1.45; color: #2E5C9A; } .kind b { font-weight: 700; color: #6C8EBF; }
 .src { font-size: 6.6pt; line-height: 1.4; color: #555; }
-.pal { font: 5.6pt/1.5 Consolas, monospace; color: #555; }
+.pal { font: 5.6pt/1.5 Consolas, "DejaVu Sans Mono", monospace; color: #555; }
 .sw { display: inline-flex; align-items: center; margin-right: 3.5pt; white-space: nowrap; }
 .sw i { display: inline-block; width: 7pt; height: 7pt; border: 0.3pt solid #999; margin-right: 1.3pt; }
 .hx { white-space: nowrap; } .hx i { display: inline-block; width: 0.8em; height: 0.8em; border: 0.3pt solid #888; margin-right: 1.5pt; vertical-align: -0.08em; }
@@ -367,9 +375,9 @@ CSS
 # A4 版在上面的基础上改写：页面、字号、图的排法（图左文右 / 图上文下）、表格、封面、两栏目录
 my $CSS_A4 = <<'CSS';
 @page { size: 210mm 297mm; margin: 17mm 17mm 16mm 17mm;
-        @top-left  { content: "硬件结构图册"; font: 8pt "Microsoft YaHei", sans-serif; color: #999; vertical-align: bottom; padding-bottom: 4mm; }
-        @top-right { content: ""; font: 8pt "Microsoft YaHei", sans-serif; color: #999; vertical-align: bottom; padding-bottom: 4mm; }
-        @bottom-center { content: counter(page); font: 8.5pt "Microsoft YaHei", sans-serif; color: #777; } }
+        @top-left  { content: "硬件结构图册"; font: 8pt "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; color: #999; vertical-align: bottom; padding-bottom: 4mm; }
+        @top-right { content: ""; font: 8pt "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; color: #999; vertical-align: bottom; padding-bottom: 4mm; }
+        @bottom-center { content: counter(page); font: 8.5pt "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; color: #777; } }
 @page cover { size: 210mm 297mm; margin: 0; @top-left { content: none; } @top-right { content: none; } @bottom-center { content: none; } }
 html { font-size: 10.5pt; line-height: 1.68; }
 p { margin: 6pt 0; } li { margin: 3pt 0; }
@@ -392,6 +400,7 @@ figure.ref > img { margin: 0 auto; max-height: none; }
 figure.ref .ft { text-align: center; }
 .ft { font-size: 10pt; line-height: 1.5; }
 .exp { font-size: 9.5pt; line-height: 1.6; }
+.kind { font-size: 8pt; }
 .src { font-size: 7.4pt; line-height: 1.45; }
 .pal { font-size: 6.4pt; }
 .sw i { width: 7.5pt; height: 7.5pt; }
@@ -429,7 +438,7 @@ sub build_html {
         $ids{$id} = 1; push @toc, [1, $id, ($no ? "$no　" : '') . $title];
         my $mk = $marker_on ? qq{<span class="mk">[[T$#toc]]</span>} : '';
         $css .= qq{\@page $id { \@top-right { content: "$no　$title"; } }\n} if $A4;    # 页眉右侧写当前章名
-        return ($A4 ? qq{<section class="sec-$id" style="page:$id">} : '<section>') . qq{<h1 id="$id">} . ($no ? qq{<span class="no">$no</span>} : '') . esc($title) . "$mk</h1>\n";
+        return ($A4 ? qq{<section class="sec-$id" style="page:$id">} : '<section>') . qq{<h1 id="$id">$mk} . ($no ? qq{<span class="no">$no</span>} : '') . esc($title) . "</h1>\n";
     };
     for my $t (@TIER) {
         my ($n, $dir, $name) = @$t;
@@ -437,7 +446,7 @@ sub build_html {
         my $head = $chapter->("ch$n", "第 $n 章", $name);
         $body .= $head . md2html($md, "ch$n", tier => $n) . "</section>\n";
     }
-    $body .= $chapter->('ch6', '第 6 章', '画法与配色总结') . md2html(slurp("$root/STYLE.md"), 'ch6') . "</section>\n";
+    $body .= $chapter->("ch$STYLE_CH", "第 $STYLE_CH 章", '结构图的画法与配色总结') . md2html(slurp("$root/STYLE.md"), "ch$STYLE_CH") . "</section>\n";
     $body .= $chapter->('idx', '附录 A', '值得学但未收录的经典图') . md2html(slurp("$root/INDEX_ONLY.md") =~ s/\n---\s*\n+## 这份清单怎么来的.*\z/\n/sr, "idx", cards => !$A4) . "</section>\n";
     my ($ph, $np) = papers_html();
     $body .= $chapter->('src', '附录 B', '论文与许可一览')
@@ -461,8 +470,8 @@ sub build_html {
 <div class="cover">
   <div class="bar"><i style="background:#6C8EBF"></i><i style="background:#82B366"></i><i style="background:#D79B00"></i><i style="background:#D6B656"></i><i style="background:#B85450"></i><i style="background:#9673A6"></i></div>
   <div class="t1">硬件结构图册</div>
-  <div class="t2">顶刊顶会论文里的<br>FPGA、ASIC 与加速器结构图<br>知识要点 · 画法 · 配色</div>
-  <div class="t3">$nfig 张论文原图 · $np 篇论文 · 5 个层次<br>FPGA 组件 / ASIC 组件 / FPGA 运算结构<br>神经网络加速器 / 稀疏引擎与全展开图</div>
+  <div class="t2">顶刊顶会论文里的<br>FPGA、ASIC 与加速器结构图，以及结果图<br>知识要点 · 画法 · 配色</div>
+  <div class="t3">$nfig 张论文原图 · $np 篇论文 · 6 个层次<br>FPGA 组件 / ASIC 组件 / FPGA 运算结构<br>神经网络加速器 / 稀疏引擎与全展开图 / 结果图</div>
   <div class="t4">I_LOVE_HARDWARE · $edition<br>书中的图均为原论文作者所作，按各自的 Creative Commons 许可收录，出处见每张图的说明和附录 B。</div>
 </div>
 HTML
@@ -470,7 +479,7 @@ HTML
 <h3>打印和阅读</h3>
 <ul>
 <li>页面是 A4 纵向，四周已经留了 16–17 mm 页边距，打印时缩放选“实际大小”（100%）。</li>
-<li><b>建议彩色打印</b>：这些图里颜色有固定的含义（第 6 章专门讲），黑白打印会丢掉这层信息。</li>
+<li><b>建议彩色打印</b>：这些图里颜色有固定的含义（第 6 章的 6.13 节和第 7 章专门讲），黑白打印会丢掉这层信息。</li>
 <li>不太宽的图排在左边，说明在右边；宽图排满版心，说明在图下分两栏。图都是矢量的，印出来小字也清楚。</li>
 <li>页眉右侧是当前的章名，页脚是页码，目录里给的就是这个页码。</li>
 <li>看电子版时，蓝色文字可以点击跳转；阅读器的“大纲 / 书签”里也有完整的章节目录。</li>
@@ -488,7 +497,7 @@ HTML
     my $preface = <<"HTML";
 <section><h1 id="preface">怎么读这本图册</h1>
 <h3>这是什么</h3>
-<p>这本图册把 FPGA、ASIC 和各类加速器里常见的资源与结构，按“顶刊顶会论文里是怎么画的”整理成五章，第 6 章归纳这些图的画法和配色。全书 $nfig 张图<b>都是论文作者的原图</b>：从 arXiv 的论文源码包里取出矢量图，只做了格式转换，没有重画，也没有修改。</p>
+<p>这本图册把 FPGA、ASIC 和各类加速器里常见的资源与结构，按“顶刊顶会论文里是怎么画的”整理成五章；第 6 章换一个角度，收的是同一批论文里的<b>结果图</b>：实验数据是用什么图型、什么配色画出来的；第 $STYLE_CH 章归纳结构图的画法和配色。全书 $nfig 张图<b>都是论文作者的原图</b>：从 arXiv 的论文源码包里取出矢量图，只做了格式转换，没有重画，也没有修改。（第 6 章里有 11 张图是作者用 pgfplots 直接画在论文源码里的，没有单独的图文件，是从论文 PDF 的页面上原样裁出来的。）</p>
 <p>第 1 章开头的<a href="#ch1--10-先认识零件fpga-里有哪些资源">“先认识零件”</a>一节先把 LUT、触发器、进位链、BRAM、DSP 这些零件逐个认一遍，再看后面的整图。那一节表格里的零件小图是从书中的原图上裁下来的局部，同样没有重画或改动，每张小图下面注明了裁自哪张图。</p>
 <h3>每张图${where}有什么</h3>
 <ul>
@@ -496,6 +505,7 @@ HTML
 <li><b>讲解</b>：这张图画的是什么，看的时候注意哪里。重点图在正文里另有“画法要点”。</li>
 <li><b>出处</b>：作者、论文题目、会议或期刊、论文里的原图号、arXiv 链接、许可。</li>
 <li><b>用色</b>：这张图实际用到的颜色和十六进制色值，可以直接抄去用。</li>
+<li><b>图型、用途、工具</b>（只有第 6 章的结果图有）：这张图属于哪种图型、用来说明什么、是用什么软件导出的。</li>
 </ul>
 $howto<h3>关于来源和许可</h3>
 <p>只收录了 Creative Commons 许可的论文，每张图沿用原论文的许可。标了“禁止改画”的图（ND 许可）只能原样使用，所以零件小图只从允许演绎的图里裁，ND 的图一律整张放。引用时请引用原论文。很多经典论文的图因为许可不允许再分发而没有收录，它们的出处和图号列在<a href="#idx">附录 A</a>。</p>
@@ -519,15 +529,19 @@ my ($browser) = grep { -e $_ } (
     '/c/Program Files (x86)/Google/Chrome/Application/chrome.exe',
     '/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
     '/c/Program Files/Microsoft/Edge/Application/msedge.exe',
+    '/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium', '/usr/bin/chromium-browser', '/usr/bin/microsoft-edge',
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
 );
 die "找不到 Chrome 或 Edge\n" unless $browser;
-sub winpath { my ($flag, $p) = @_; my $w = `cygpath $flag "$p"`; chomp $w; $w }
+my $WIN = $browser =~ m{^/c/};    # Git Bash on Windows：浏览器要 Windows 写法的路径
+sub winpath { my ($flag, $p) = @_; return $p unless $WIN; my $w = `cygpath $flag "$p"`; chomp $w; $w }
 sub print_pdf {
     my ($html, $html_file, $pdf_file) = @_;
     open my $h, '>:encoding(UTF-8)', $html_file or die $!; print $h $html; close $h;
     unlink $pdf_file;
-    (my $url = 'file:///' . winpath('-m', $html_file)) =~ s/ /%20/g;
-    system($browser, '--headless=new', '--disable-gpu', '--no-pdf-header-footer', '--generate-pdf-document-outline',
+    (my $url = ($WIN ? 'file:///' : 'file://') . winpath('-m', $html_file)) =~ s/ /%20/g;
+    system($browser, '--headless=new', '--disable-gpu', '--no-pdf-header-footer', '--generate-pdf-document-outline', ($WIN ? () : ('--no-sandbox')),
+           '--disable-background-networking', '--disable-component-update', '--disable-sync', '--no-first-run', '--log-level=3',    # 只是把本地 HTML 打印成 PDF，不需要联网
            '--user-data-dir=' . winpath('-w', "$root/.cache/book_profile"),
            '--print-to-pdf=' . winpath('-w', $pdf_file), $url) == 0 or die "浏览器打印失败\n";
     die "没有生成 PDF\n" unless -s $pdf_file;

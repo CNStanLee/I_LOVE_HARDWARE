@@ -112,7 +112,7 @@
 
 <p align="center"><a href="svg/prefix_adder_transforms__ufomac2024.svg"><img src="svg/prefix_adder_transforms__ufomac2024.svg" width="600" alt="前缀加法器的两种优化变换（深度 / 扇出）"></a></p>
 
-> **前缀加法器的两种优化变换（深度 / 扇出）** — Dongsheng Zuo et al., *UFO-MAC: A Unified Framework for Optimization of High-Performance Multipliers and Multiply-Accumulators*, **ICCAD 2024**，原图 Fig. 8 · [arXiv:2408.06935](https://arxiv.org/abs/2408.06935) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0)  
+> **前缀加法器的两种优化变换（深度 / 扇出）** — Dongsheng Zuo et al., *UFO-MAC: A Unified Framework for Optimization of High-Performance Multipliers and Multiply-Accumulators*, **ICCAD 2024**，原图 Fig. 9 · [arXiv:2408.06935](https://arxiv.org/abs/2408.06935) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0)  
 > **讲解**：前缀网络上的两种优化变换：一种用来降低深度，另一种用来降低扇出。  
 > 用色：<img src="palette/prefix_adder_transforms__ufomac2024.svg" height="28" alt="palette">
 
@@ -133,21 +133,21 @@
 
 <p align="center"><a href="svg/multiplier_arch__rlmul2025.svg"><img src="svg/multiplier_arch__rlmul2025.svg" width="520" alt="乘法器结构"></a></p>
 
-> **乘法器结构** — Dongsheng Zuo et al., *RL-MUL 2.0: Multiplier Design Optimization with Parallel Deep Reinforcement Learning and Space Reduction*, **ACM TODAES 2025**，原图 Fig. 2 · [arXiv:2404.00639](https://arxiv.org/abs/2404.00639) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0)  
+> **乘法器结构** — Dongsheng Zuo et al., *RL-MUL 2.0: Multiplier Design Optimization with Parallel Deep Reinforcement Learning and Space Reduction*, **ACM TODAES 2025**，原图 Fig. 1 · [arXiv:2404.00639](https://arxiv.org/abs/2404.00639) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0)  
 > **讲解**：另一篇论文画的乘法器结构：左边是部分积生成、压缩树、最终加法器三步流程，右边配了对应的点图。  
 > 用色：<img src="palette/multiplier_arch__rlmul2025.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/compressor_tree_representation__rlmul2025.svg"><img src="svg/compressor_tree_representation__rlmul2025.svg" width="600" alt="压缩树的矩阵 / 张量表示"></a></p>
 
-> **压缩树的矩阵 / 张量表示** — Dongsheng Zuo et al., *RL-MUL 2.0: Multiplier Design Optimization with Parallel Deep Reinforcement Learning and Space Reduction*, **ACM TODAES 2025**，原图 Fig. 4 · [arXiv:2404.00639](https://arxiv.org/abs/2404.00639) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0)  
+> **压缩树的矩阵 / 张量表示** — Dongsheng Zuo et al., *RL-MUL 2.0: Multiplier Design Optimization with Parallel Deep Reinforcement Learning and Space Reduction*, **ACM TODAES 2025**，原图 Fig. 3 · [arXiv:2404.00639](https://arxiv.org/abs/2404.00639) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0)  
 > **讲解**：压缩树的两种数字化表示：矩阵表示记录每一列用了几个压缩器，张量表示再加上“第几级”这一维；右边是对应的点图。  
 > 用色：<img src="palette/compressor_tree_representation__rlmul2025.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/mac_architectures__rlmul2025.svg"><img src="svg/mac_architectures__rlmul2025.svg" width="640" alt="MAC 结构（分离式与融合式）"></a></p>
 
-> **MAC 结构（分离式与融合式）** — Dongsheng Zuo et al., *RL-MUL 2.0: Multiplier Design Optimization with Parallel Deep Reinforcement Learning and Space Reduction*, **ACM TODAES 2025**，原图 Fig. 5 · [arXiv:2404.00639](https://arxiv.org/abs/2404.00639) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0)  
+> **MAC 结构（分离式与融合式）** — Dongsheng Zuo et al., *RL-MUL 2.0: Multiplier Design Optimization with Parallel Deep Reinforcement Learning and Space Reduction*, **ACM TODAES 2025**，原图 Fig. 4 · [arXiv:2404.00639](https://arxiv.org/abs/2404.00639) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0)  
 > **讲解**：几种 MAC 结构的对比：累加器接在乘法器之后，或者把累加并进压缩树。  
 > 用色：<img src="palette/mac_architectures__rlmul2025.svg" height="28" alt="palette">
 
@@ -300,7 +300,7 @@
 
 <p align="center"><a href="svg/hardblock_floorplan__imagine2024.svg"><img src="svg/hardblock_floorplan__imagine2024.svg" width="640" alt="通过 floorplan 避免跨越硬核"></a></p>
 
-> **通过 floorplan 避免跨越硬核** — MD Arafat Kabir et al., *IMAGine: An In-Memory Accelerated GEMV Engine Overlay*, **FPL 2024**，原图 Fig. 6 · [arXiv:2410.04367](https://arxiv.org/abs/2410.04367) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
+> **通过 floorplan 避免跨越硬核** — MD Arafat Kabir et al., *IMAGine: An In-Memory Accelerated GEMV Engine Overlay*, **FPL 2024**，原图 Fig. 5 · [arXiv:2410.04367](https://arxiv.org/abs/2410.04367) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
 > **讲解**：用 floorplan 约束避免逻辑跨越不相关的硬核：(a) 约束前的布局和连线，(b) 加上的 floorplan，(c) 最终设计的布局和连线。这张图是工具截图，属于位图。  
 > 用色：<img src="palette/hardblock_floorplan__imagine2024.svg" height="28" alt="palette">
 
@@ -313,14 +313,14 @@
 
 <p align="center"><a href="svg/pim_gemv_tile_arch__imagine2024.svg"><img src="svg/pim_gemv_tile_arch__imagine2024.svg" width="640" alt="BRAM 存内 GEMV 引擎的系统与 tile 结构"></a></p>
 
-> **BRAM 存内 GEMV 引擎的系统与 tile 结构** — MD Arafat Kabir et al., *IMAGine: An In-Memory Accelerated GEMV Engine Overlay*, **FPL 2024**，原图 Fig. 3 · [arXiv:2410.04367](https://arxiv.org/abs/2410.04367) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
+> **BRAM 存内 GEMV 引擎的系统与 tile 结构** — MD Arafat Kabir et al., *IMAGine: An In-Memory Accelerated GEMV Engine Overlay*, **FPL 2024**，原图 Fig. 2 · [arXiv:2410.04367](https://arxiv.org/abs/2410.04367) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
 > **讲解**：BRAM 存内的矩阵-向量乘引擎：(a) 数据和指令怎样流过整个引擎，(b) 在一个 tile 内部怎样流动。  
 > 用色：<img src="palette/pim_gemv_tile_arch__imagine2024.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/pim_gemv_controller__imagine2024.svg"><img src="svg/pim_gemv_controller__imagine2024.svg" width="640" alt="GEMV 控制器与 PIM 单元结构"></a></p>
 
-> **GEMV 控制器与 PIM 单元结构** — MD Arafat Kabir et al., *IMAGine: An In-Memory Accelerated GEMV Engine Overlay*, **FPL 2024**，原图 Fig. 4 · [arXiv:2410.04367](https://arxiv.org/abs/2410.04367) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
+> **GEMV 控制器与 PIM 单元结构** — MD Arafat Kabir et al., *IMAGine: An In-Memory Accelerated GEMV Engine Overlay*, **FPL 2024**，原图 Fig. 3 · [arXiv:2410.04367](https://arxiv.org/abs/2410.04367) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
 > **讲解**：(a) 矩阵-向量乘控制器的结构，(b) 改造后的存内计算单元。  
 > 用色：<img src="palette/pim_gemv_controller__imagine2024.svg" height="28" alt="palette">
 
@@ -329,14 +329,14 @@
 
 <p align="center"><a href="svg/fhe_ntt_pipeline__matcha2022.svg"><img src="svg/fhe_ntt_pipeline__matcha2022.svg" width="640" alt="同态加密加速器的流水硬件"></a></p>
 
-> **同态加密加速器的流水硬件** — Lei Jiang, Qian Lou, Nrushad Joshi, *MATCHA: A Fast and Energy-Efficient Accelerator for Fully Homomorphic Encryption over the Torus*, **DAC 2022**，原图 Fig. 3 · [arXiv:2202.08814](https://arxiv.org/abs/2202.08814) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **同态加密加速器的流水硬件** — Lei Jiang, Qian Lou, Nrushad Joshi, *MATCHA: A Fast and Energy-Efficient Accelerator for Fully Homomorphic Encryption over the Torus*, **DAC 2022**，原图 Fig. 6 · [arXiv:2202.08814](https://arxiv.org/abs/2202.08814) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：同态加密加速器里自举运算的流水安排：(a) 计算流程，(b) 流水各级分别在做什么。  
 > 用色：纯黑白灰
 
 
 <p align="center"><a href="svg/fhe_accel_arch__matcha2022.svg"><img src="svg/fhe_accel_arch__matcha2022.svg" width="640" alt="加速器总体结构（存储控制 / 地址生成 / 蝶形单元）"></a></p>
 
-> **加速器总体结构（存储控制 / 地址生成 / 蝶形单元）** — Lei Jiang, Qian Lou, Nrushad Joshi, *MATCHA: A Fast and Energy-Efficient Accelerator for Fully Homomorphic Encryption over the Torus*, **DAC 2022**，原图 Fig. 4 · [arXiv:2202.08814](https://arxiv.org/abs/2202.08814) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **加速器总体结构（存储控制 / 地址生成 / 蝶形单元）** — Lei Jiang, Qian Lou, Nrushad Joshi, *MATCHA: A Fast and Energy-Efficient Accelerator for Fully Homomorphic Encryption over the Torus*, **DAC 2022**，原图 Fig. 7 · [arXiv:2202.08814](https://arxiv.org/abs/2202.08814) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：加速器的总体结构和内部的两种运算核。图中缩写：mem. ctrl 存储控制，addr gen. 地址生成，twid 旋转因子，butt. 蝶形单元，shift. 移位器。  
 > 用色：纯黑白灰
 

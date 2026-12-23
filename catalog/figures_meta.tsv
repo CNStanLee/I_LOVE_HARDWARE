@@ -1,0 +1,282 @@
+arxiv	file	slug	pages	width_pt	height_pt	creator	producer	tool	fonts	type3	images
+2407.06033	figures/fpga_arch.pdf	fpga_baseline_logic_block__kratos2024	1	275.667	212.476	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	Arial-BoldItalicMT;Bahnschrift;BookAntiqua-BoldItalic;Calibri;TimesNewRomanPS-BoldItalicMT	0	0
+2203.12521	figures_bagus/Top_Level_Diagram.pdf	bram_top_level_cim__comefa2022	1	539.348	448.751	CorelDRAW 2020	Corel PDF Engine Version 22.0.0.412	CorelDRAW	ArialMT;Cmb10;Courier-Bold	0	0
+2203.12521	figures_bagus/processing_element.pdf	bram_cim_pe_dual_port__comefa2022	1	552.615	413.6	CorelDRAW 2021	Corel PDF Engine Version 23.5.0.506	CorelDRAW	ArialMT;Cmb10	0	0
+2203.12521	figures_bagus/comefa_processing_element.pdf	bram_cim_pe_area__comefa2022	1	556.624	482.543	CorelDRAW 2021	Corel PDF Engine Version 23.5.0.506	CorelDRAW	ArialMT;Cmb10	0	0
+2203.12521	figures_bagus/read_write_cycle_in_comefa.pdf	bram_cim_rw_cycle__comefa2022	1	704.487	479.338	CorelDRAW 2021	Corel PDF Engine Version 23.5.0.506	CorelDRAW	Cmb10	0	0
+2106.07087	figures/arch_exploration_layouts4-crop.pdf	fpga_column_layouts__koios2021	1	306	141	TeX	MiKTeX pdfTeX-1.40.20	LaTeX（TikZ / pgfplots）	CIDFont+F1	0	0
+2012.02973	fig/bfly.pdf	butterfly_interconnect__mempool2021	1	153.557	51.0233	Inkscape 1.0 (https://inkscape.org)	cairo 1.16.0 (https://cairographics.org)	Inkscape	MyriadPro-BoldCond;MyriadPro-Cond	0	0
+2012.02973	fig/tile.pdf	manycore_tile__mempool2021	1	342.108	174.571	Inkscape 1.0 (https://inkscape.org)	cairo 1.16.0 (https://cairographics.org)	Inkscape	MyriadPro-BoldCond;MyriadPro-Cond;MyriadPro-Regular	0	0
+2012.02973	fig/cluster.pdf	manycore_cluster_hier__mempool2021	1	108.75	108.75	Inkscape 1.0 (https://inkscape.org)	cairo 1.16.0 (https://cairographics.org)	Inkscape	MyriadPro-BoldCond;MyriadPro-Cond	0	0
+2203.11028	pictures/DSP48E2.pdf	dsp48e2_dataflow__sommer2022	1	2692.5	1670.25	Inkscape 1.0.2 (https://inkscape.org)	cairo 1.16.0 (https://cairographics.org)	Inkscape	DejaVuMathTeXGyre-Regular	0	0
+2203.11028	pictures/INT4-packing.pdf	dsp_int4_packing__sommer2022	1	2215.5	519.75	Inkscape 1.0.2 (https://inkscape.org)	cairo 1.16.0 (https://cairographics.org)	Inkscape	ArialMT;DejaVuMathTeXGyre-Regular	0	0
+2203.11028	pictures/INT4-packing_corrected.pdf	dsp_packing_rounding_fix__sommer2022	1	2153.25	430.5	Inkscape 1.0.2 (https://inkscape.org)	cairo 1.16.0 (https://cairographics.org)	Inkscape	ArialMT;DejaVuMathTeXGyre-Regular	0	0
+2203.11028	pictures/addition_packing_guardbit.pdf	dsp_addition_packing_guardbit__sommer2022	1	1531.5	743.25	Inkscape 1.0.2 (https://inkscape.org)	cairo 1.16.0 (https://cairographics.org)	Inkscape	Calibri;Calibri-Bold	0	0
+2507.04535	plt/decompose-example.pdf	cmvm_decompose_graph__da4ml2025	1	847	446	Inkscape 1.4.2 (https://inkscape.org)	cairo 1.18.4 (https://cairographics.org)	Inkscape		0	0
+2507.04535	plt/h264.pdf	cmvm_cse_example__da4ml2025	1	495	218	Inkscape 1.4.2 (https://inkscape.org)	cairo 1.18.4 (https://cairographics.org)	Inkscape	DejaVuSansMono;SourceSansPro-Regular	0	0
+2507.04535	plt/comb.pdf	cmvm_adder_graph__da4ml2025	1	1829	538	Inkscape 1.4.2 (https://inkscape.org)	cairo 1.18.4 (https://cairographics.org)	Inkscape	LatinModernMath-Regular	0	0
+2209.10797	Figures/Architecture.pdf	dfx_appliance_arch__dfx2022	1	979.481	296.372	Microsoft® Visio® 2019	Microsoft® Visio® 2019	Visio	Calibri-Bold;Calibri-Italic;Consolas-Bold	0	42
+2209.10797	Figures/Core.pdf	dfx_core_microarch__dfx2022	1	523.529	590.813	Microsoft® Visio® 2019	Microsoft® Visio® 2019	Visio	Calibri;Calibri-Bold	0	16
+2209.10797	Figures/Micro_Arch.pdf	dfx_processing_units__dfx2022	1	467.011	391.464	Microsoft® Visio® 2019	Microsoft® Visio® 2019	Visio	Calibri;Calibri-Bold;Calibri-BoldItalic;MalgunGothicBold;TimesNewRomanPSMT	0	12
+2209.10797	Figures/Dataflow.pdf	dfx_mvm_tiling__dfx2022	1	742.409	306.304	Microsoft® Visio® 2019	Microsoft® Visio® 2019	Visio	Calibri;Calibri-Bold;Calibri-Italic;Consolas-Bold	0	0
+2407.17879	figs/overview.pdf	vit_accel_overview__hgpipe2024	1	270	180	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT	0	0
+2407.17879	figs/attention_module.pdf	mha_dataflow__hgpipe2024	1	628.08	180	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT;CourierNewPS-BoldMT	0	0
+2407.17879	figs/pipeline_diff.pdf	pipeline_coarse_vs_fine__hgpipe2024	1	501.12	196.08	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT;MicrosoftYaHei	0	0
+2407.17879	figs/hybrid-grained-hardware-view.pdf	hybrid_grained_hw_view__hgpipe2024	1	432	149.04	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT;MicrosoftYaHei	0	0
+2407.06033	figures/unrolled_dnn.pdf	unrolled_dnn_overview__kratos2024	1	315.567	72.5669	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	Arial-BoldMT;Arial-ItalicMT;BookAntiqua-BoldItalic;BookAntiqua-Italic;Calibri;Calibri-Bold;TimesNewRomanPS-BoldItalicMT;TimesNewRomanPS-BoldMT	0	0
+2407.06033	figures/unroll_factor.pdf	unrolling_factor_dataflow__kratos2024	1	171.087	106.647	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	Arial-BoldItalicMT;Arial-BoldMT;Arial-ItalicMT;ArialMT	0	0
+2407.06033	figures/unroll_hardware.pdf	gemm_adder_tree_vs_systolic__kratos2024	1	152.267	58.9709	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	ArialMT;Bahnschrift;BookAntiqua-BoldItalic;BookAntiqua-Italic	0	0
+2309.02334	lutnet.pdf	llut_lutnet__polylut2023	1	280.099	262.343	Chromium	macOS Version 12.6 (Build 21G115) Quartz PDFContext, AppendMode 1.1	Chromium 导出（draw.io 桌面版等）	TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	0
+2309.02334	logicnets.pdf	llut_logicnets__polylut2023	1	222.611	255.225	Chromium	macOS Version 12.6 (Build 21G115) Quartz PDFContext, AppendMode 1.1	Chromium 导出（draw.io 桌面版等）	TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	0
+2309.02334	polylut.pdf	llut_polylut__polylut2023	1	307.766	277.62	Chromium	macOS Version 12.6 (Build 21G115) Quartz PDFContext, AppendMode 1.1	Chromium 导出（draw.io 桌面版等）	TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	0
+2309.02334	network.pdf	lut_network_3layer__polylut2023	1	375.12	119.04	Chromium	Skia/PDF m112	Chromium 导出（draw.io 桌面版等）	TimesNewRomanPSMT	0	0
+2309.02334	flow.pdf	toolflow__polylut2023	1	283.92	313.92	Chromium	Skia/PDF m112	Chromium 导出（draw.io 桌面版等）	TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	4
+2403.00849	neuralut.pdf	llut_neuralut__neuralut2024	1	372.75	278.25	Canva	Canva	Canva	TimesNRMTPro-Bold;TimesNRMTPro-SemiBold	0	0
+2403.00849	flow.pdf	subnetwork_arch__neuralut2024	1	606.75	561.75	Canva	Canva	Canva	TimesNRMTPro-Bold	0	0
+2403.00849	toolflow.pdf	toolflow__neuralut2024	1	588	154.08	Chromium	Skia/PDF m121	Chromium 导出（draw.io 桌面版等）	TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	2
+2501.01511	figures/binary.pdf	treelut_binary_arch__treelut2025	1	397.92	197.04	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	TimesNewRomanPS-BoldMT;TimesNewRomanPS-ItalicMT;TimesNewRomanPSMT	0	0
+2501.01511	figures/multi.pdf	treelut_multiclass_arch__treelut2025	1	416.88	455.04	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	TimesNewRomanPS-BoldItalicMT;TimesNewRomanPS-BoldMT;TimesNewRomanPS-ItalicMT;TimesNewRomanPSMT	0	0
+2501.01511	figures/key.pdf	treelut_key_generator__treelut2025	1	366.96	113.04	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	TimesNewRomanPS-BoldItalicMT;TimesNewRomanPS-ItalicMT;TimesNewRomanPSMT	0	0
+2501.01511	figures/dt.pdf	treelut_decision_tree_arch__treelut2025	1	354	174	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	TimesNewRomanPS-ItalicMT;TimesNewRomanPSMT	0	0
+2507.04535	figures/approach.pdf	cmvm_flow__da4ml2025	1	871	188	Inkscape 1.4.2 (https://inkscape.org)	cairo 1.18.4 (https://cairographics.org)	Inkscape		0	0
+2507.11709	images/baseline.pdf	alm_stratix10_baseline__doubleduty2025	1	636.96	414	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/127.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Tahoma-Bold	0	0
+2507.11709	images/dd5.pdf	alm_double_duty_dd5__doubleduty2025	1	657.12	414	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/127.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Tahoma;Tahoma-Bold	0	0
+2507.11709	images/dd6.pdf	alm_double_duty_dd6__doubleduty2025	1	657.12	414	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/127.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Tahoma;Tahoma-Bold	0	0
+2507.11709	images/crossbar.pdf	addmux_crossbar__doubleduty2025	1	262.08	305.04	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/127.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Tahoma;Tahoma-Bold	0	0
+2502.03763	03_Architecture_Overview/SST_architecture.pdf	sst_slice_arch__sst2025	1	597	551.4	Microsoft® Visio® 2013	Microsoft® Visio® 2013	Visio	Calibri;Calibri-Bold	0	88
+2502.03763	03_Architecture_Overview/SPE_all_sparse_modes.pdf	sst_sparse_element_modes__sst2025	1	2289.6	585.6	Microsoft® Visio® 2013	Microsoft® Visio® 2013	Visio	Calibri;Calibri-Bold	0	834
+2304.03974	Figures/fig1_bramac_architecture.pdf	bram_m20k_cim_top__bramac2023	1	366.026	277.047	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	Arial-BoldMT;ArialMT;Calibri-Bold;TimesNewRomanPS-BoldMT	0	0
+2304.03974	Figures/fig3_dummy_array_circuit.pdf	bram_dummy_array_circuit__bramac2023	1	342.206	264.14	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	Arial-ItalicMT;ArialMT;Calibri;Calibri-Bold	0	0
+2304.03974	Figures/fig5_dummy_array_pipeline.pdf	bram_mac_pipeline__bramac2023	1	535.799	308.367	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	Calibri-Bold;Calibri-BoldItalic;TimesNewRomanPS-BoldMT	0	0
+2311.02758	Figures/fig2_top_level_dataflow.pdf	bram_cim_dataflow_compare__m4bram2023	1	260.518	116.259	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	Arial-BoldItalicMT;Arial-BoldMT;TimesNewRomanPS-BoldMT	0	0
+2311.02758	Figures/fig4_m4bram_architecture.pdf	bram_m20k_m4bram_top__m4bram2023	1	242.396	194.067	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	Arial-BoldMT;Calibri-Bold	0	0
+2301.04767	Figures/rad-2d.pdf	rad_fpga_noc_accel__radsim2022	1	307.087	172.79	Inkscape 1.1 (https://inkscape.org)	cairo 1.16.0 (https://cairographics.org)	Inkscape		0	0
+2507.11709	images/trees.pdf	multiplier_cascade_wallace_dadda__doubleduty2025	1	1013.04	507.12	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Georgia	0	0
+2507.11709	images/parmys-strength.pdf	unrolled_multiplier_reduction__doubleduty2025	1	1102.08	414	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/127.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	ArialMT;SegoeUISymbol;Tahoma;Tahoma-Bold	0	0
+2502.03763	03_Architecture_Overview/GEMM_2D_design.pdf	systolic_gemm_2d__sst2025	1	2602.2	1077.6	Microsoft® Visio® 2013	Microsoft® Visio® 2013	Visio	Calibri;Calibri-Bold	0	1060
+2301.04767	Figures/npu-arch.pdf	npu_overlay_arch__radsim2022	1	323.907	255.229	Inkscape 1.1 (https://inkscape.org)	cairo 1.16.0 (https://cairographics.org)	Inkscape		0	0
+2304.03974	Figures/dla_bramac_architecture.pdf	dla_bramac_arch__bramac2023	1	323.673	265.117	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.6 (https://cairographics.org)	Inkscape		0	0
+2502.03763	03_Architecture_Overview/unstructured_50_percent_sparsity.pdf	sparsity_unstructured_50__sst2025	1	244.2	184.2	Microsoft® Visio® 2013	Microsoft® Visio® 2013	Visio	Calibri;Calibri-BoldItalic	0	64
+2502.03763	03_Architecture_Overview/structured_2_4_sparsity.pdf	sparsity_structured_2_4__sst2025	1	543	190.8	Microsoft® Visio® 2013	Microsoft® Visio® 2013	Visio	Calibri;Calibri-BoldItalic	0	146
+2603.01629	figures/interco_blockdiagram.pdf	tile_log_crossbar_interconnect__terapool2026	1	249.12	132	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Helvetica;Helvetica-Bold	0	0
+2603.01629	figures/cluster_cc_lsu.pdf	core_lsu_block__terapool2026	1	370.08	131.04	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Helvetica-Bold;Helvetica-BoldOblique;Helvetica-Oblique	0	0
+2603.01629	figures/cluster_tile.pdf	tile_block_diagram__terapool2026	1	643.92	312.96	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Helvetica;Helvetica-Bold;Helvetica-BoldOblique;Helvetica-Oblique	0	0
+2603.01629	figures/cluster_top.pdf	cluster_top_with_layout__terapool2026	1	384	323.04	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Helvetica-Bold	0	0
+2603.01629	figures/system_hbml.pdf	axi_hbml_system__terapool2026	1	516	305.04	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Helvetica;Helvetica-Bold;Helvetica-Oblique	0	0
+2604.17692	fig/CIM.drawio.pdf	cim_design_hierarchy__accelcim2026	1	528	249.12	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/127.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldItalicMT;ArialMT;ComicSansMS-Italic;Verdana-Bold	0	0
+2604.17692	fig/layout.drawio.pdf	cim_macro_array_layouts__accelcim2026	1	468.96	233.04	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/127.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT	0	2
+2603.02737	figure/overall_architecture.pdf	wafer_scale_cim_hierarchy__ouroboros2026	1	804.75	328.5	Inkscape 1.3.2 (https://inkscape.org)	cairo 1.18.0 (https://cairographics.org)	Inkscape	CambriaMath;DengXian;MicrosoftYaHei;MicrosoftYaHei-Bold	0	4
+2603.02737	figure/CIM_macro.pdf	cim_crossbar_microarch__ouroboros2026	1	3099	1707	Inkscape 1.4.2 (https://inkscape.org)	cairo 1.18.4 (https://cairographics.org)	Inkscape	MicrosoftYaHei-Bold	0	0
+2508.02536	figures/npu_power_gating-npu-arch.drawio.pdf	npu_chip_arch__regate2025	1	311.04	108.96	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT	0	0
+2508.02536	figures/power_gating_PE.pdf	power_gated_pe__regate2025	1	354.96	177.12	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/127.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	LucidaConsole	0	0
+2508.02536	figures/SA_row_col_PG_control.pdf	power_gating_row_col_ctrl__regate2025	1	432.96	159.12	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/127.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT;LucidaConsole	0	0
+2312.16436	figures/Hardwartemplate_0.3.pdf	chiplet_hardware_template__gemini2024	1	372.987	382.575	Microsoft® PowerPoint® 2016	Microsoft® PowerPoint® 2016	PowerPoint	Calibri	0	6
+2107.07983	figs/npu_arch.pdf	accel_arch_operand_reuse__s2ta2022	1	1654	559		macOS Version 10.15.3 (Build 19D76) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	ArialMT;CambriaMath;GillSansMT	0	0
+2107.07983	figs/acc-and-tpes.pdf	s2ta_accelerator_overview__s2ta2022	1	1908	546		macOS Version 11.2.3 (Build 20D91) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	GillSansMT;GillSansMT-Bold	0	0
+2603.02737	figure/pipe_stage.pdf	pipeline_stage_partition__ouroboros2026	1	2445.75	785.25	Inkscape 1.3.2 (https://inkscape.org)	cairo 1.18.0 (https://cairographics.org)	Inkscape	MicrosoftYaHei-Bold	0	0
+2508.02536	figures/PG_SA_dataflow.pdf	pg_systolic_dataflow__regate2025	1	324.96	144	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/127.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	ArialMT	0	0
+2107.07983	figs/dbb_weight_and_activation.pdf	sparse_datapaths_unrolled__s2ta2022	1	1065	250		macOS Version 10.15.7 (Build 19H2) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	GillSansMT	0	0
+2107.07983	figs/sparse-gemm.pdf	sparse_gemm_structures__s2ta2022	1	517	245		macOS Version 11.2.3 (Build 20D91) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	GillSansMT;GillSansMT-Bold	0	0
+2107.07983	figs/fig5.pdf	dbb_block_compression__s2ta2022	1	457.829	231.958	Preview	macOS Version 11.4 (Build 20F71) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）		0	2
+2107.07983	figs/dbb-overview.pdf	parallel_sparse_mac__s2ta2022	1	1189	247		macOS Version 11.4 (Build 20F71) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	GillSansMT;GillSansMT-Bold	0	0
+2107.07983	figs/dbb-variable.pdf	time_unrolled_sparse_block__s2ta2022	1	538	323		macOS Version 10.15.4 (Build 19E287) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	ArialMT;GillSansMT	0	0
+2107.07983	figs/dap-fig2.pdf	dynamic_activation_pruning__s2ta2022	1	596	224		macOS Version 11.4 (Build 20F71) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	GillSansMT;GillSansMT-Bold	0	0
+2408.06935	fig/multiplier_arch_short.pdf	multiplier_arch_ppg_ct_cpa__ufomac2024	1	359.753	470.58	Microsoft® PowerPoint® 2021	Microsoft® PowerPoint® 2021	PowerPoint	CambriaMath;TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	10
+2408.06935	fig/MAC_arch.pdf	fused_mac_arch__ufomac2024	1	519.321	353.37	Microsoft® PowerPoint® 2021	Microsoft® PowerPoint® 2021	PowerPoint	TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	4
+2408.06935	fig/interconnection.pdf	compressor_interconnect_order__ufomac2024	1	411.928	223.768	Microsoft® PowerPoint® 2021	Microsoft® PowerPoint® 2021	PowerPoint	CambriaMath;TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	0
+2408.06935	fig/depth_fanout.pdf	prefix_adder_transforms__ufomac2024	1	366.255	91.346	Microsoft® PowerPoint® 2021	Microsoft® PowerPoint® 2021	PowerPoint	CambriaMath;TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	10
+2404.00639	fig/Multiplier.pdf	multiplier_arch__rlmul2025	1	576	361.92	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/20.3.0 Chrome/104.0.5112.114 Electron/20.1.3 Safari/537.36	Skia/PDF m104	draw.io	ArialMT;TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	0
+2404.00639	fig/2d-and-3d-rep.pdf	compressor_tree_representation__rlmul2025	1	1777	1131	OmniGraffle 7.21.2	macOS 版本14.2.1（版号23C71） Quartz PDFContext	OmniGraffle	CMBX10;CMEX10;CMR10;CMR7;Courier;HelveticaNeue;TimesNewRomanPSMT	0	1
+2404.00639	fig/mac/mac_new.pdf	mac_architectures__rlmul2025	1	4446	1721	OmniGraffle 7.22.6	macOS 版本14.4.1（版号23E224） Quartz PDFContext	OmniGraffle	CMSY10;Courier;HelveticaNeue;TimesNewRomanPSMT	0	0
+2602.19268	iterative_cordic_mac.pdf	cordic_iterative_mac__corvet2026	1	508.056	409.179	pdfresizer.com	pdfTeX-1.40.26	LaTeX（TikZ / pgfplots）	Arial-BoldMT;Calibri-Bold	0	0
+2602.19268	vector_engine.pdf	cordic_vector_engine__corvet2026	1	685.822	529.093	pdfresizer.com	pdfTeX-1.40.26	LaTeX（TikZ / pgfplots）	Arial-BoldMT	0	0
+2202.08814	mat_pipeline_hardware2.pdf	fhe_ntt_pipeline__matcha2022	1	225.294	79.3559	PScript5.dll Version 5.2.2	Acrobat Distiller 21.0 (Windows)	Windows 打印（Distiller 等）	Calibri;Calibri-Bold;Calibri-Italic	0	0
+2202.08814	mat_overall_arch.pdf	fhe_accel_arch__matcha2022	1	209.454	76.0909	PScript5.dll Version 5.2.2	Acrobat Distiller 21.0 (Windows)	Windows 打印（Distiller 等）	Calibri	0	0
+2410.04367	sys-tile-arch.pdf	pim_gemv_tile_arch__imagine2024	1	538.583	262.052	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	ArialMT	0	0
+2410.04367	control-pim-arch.pdf	pim_gemv_controller__imagine2024	1	538.583	262.053	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	ArialMT	0	0
+2410.04367	floorplan.pdf	hardblock_floorplan__imagine2024	1	538.583	277.59	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	ArialMT	0	3
+2002.06998	img/array.pdf	systolic_conv_block_cascade__rapidlayout2020	1	1943	1083	OmniGraffle 7.12.1	macOS Version 10.15.2 (Build 19C57) Quartz PDFContext	OmniGraffle	HelveticaNeue	0	0
+2002.06998	img/block1.pdf	hardblock_floorplan_block__rapidlayout2020	1	432	216	matplotlib 3.0.2, http://matplotlib.org	matplotlib pdf backend 3.0.2	Matplotlib	DejaVuSerif	1	0
+2411.11852	figures/lutmul.drawio.pdf	lut_multiplication__lutmul2025	1	401.278	325.856	diagrams.net	macOS Version 14.1.2 (Build 23B92) Quartz PDFContext, AppendMode 1.1	draw.io	Helvetica;Helvetica-Bold;TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	0
+2208.04854	img/BitBrick_orig.pdf	mac_pe_bitbrick__mixedprec2022	1	384.455	291.693	Inkscape 1.0.1 (https://inkscape.org)	cairo 1.16.0 (https://cairographics.org)	Inkscape	TimesNewRomanPSMT	0	0
+2208.04854	img/PE_TG.pdf	pe_bitserial_vs_parallel__mixedprec2022	1	383.102	261.741	Inkscape 1.0.1 (https://inkscape.org)	cairo 1.16.0 (https://cairographics.org)	Inkscape	BookAntiqua;Calibri;CambriaMath;TimesNewRomanPS-ItalicMT;TimesNewRomanPSMT	0	0
+2411.11852	figures/hardware_architecture.drawio.pdf	lutmul_accel_arch__lutmul2025	1	420.138	468.391	diagrams.net	macOS 版本14.0（版号23A344） Quartz PDFContext, AppendMode 1.1	draw.io	TimesNewRomanPSMT	0	0
+2208.04854	img/dataflowScheme.pdf	mixed_precision_dataflow__mixedprec2022	1	280.545	90.2939	Inkscape 1.1.2 (https://inkscape.org)	cairo 1.17.4 (https://cairographics.org)	Inkscape	TimesNewRomanPSMT	0	0
+2206.14550	figure/hardware.pdf	spatial_accel_pe__salo2022	1	1472.55	656.107	Microsoft® PowerPoint® 2019	Microsoft® PowerPoint® 2019	PowerPoint	Calibri;Calibri-Bold;CambriaMath	0	0
+2206.14550	figure/stage.pdf	pe_5stage_datapath__salo2022	1	550.479	252	Microsoft® PowerPoint® 2019	Microsoft® PowerPoint® 2019	PowerPoint	Calibri;Calibri-Bold;CambriaMath	0	0
+2211.05109	figures/hardware_overall.pdf	vit_accel_memory_hierarchy__vitality2023	1	754.08	312.96	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）	Arial-BoldItalicMT;Arial-BoldMT;ArialMT;MicrosoftYaHei-Bold	0	0
+2211.05109	figures/intra-layer-pipeline.pdf	intra_layer_pipeline__vitality2023	1	428.88	179.04	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）	Arial-BoldMT	0	0
+2211.05109	figures/is_os.pdf	dataflow_input_vs_output_stationary__vitality2023	1	577.92	335.04	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）	Arial-BoldMT	0	0
+2211.05109	figures/gs_down_forward.pdf	systolic_g_stationary_dataflow__vitality2023	1	919.92	200.88	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）	Arial-BoldMT	0	0
+2408.01254	Figures/Example_WS_fig.pdf	systolic_weight_stationary__trim2025	1	1882.5	1770	Inkscape 1.3.2 (https://inkscape.org)	cairo 1.18.0 (https://cairographics.org)	Inkscape	TimesNewRomanPS-BoldMT;TimesNewRomanPS-ItalicMT;TimesNewRomanPSMT	0	0
+2408.01254	Figures/Example_RS_fig.pdf	systolic_row_stationary__trim2025	1	1690.5	1841.25	Inkscape 1.3.2 (https://inkscape.org)	cairo 1.18.0 (https://cairographics.org)	Inkscape	TimesNewRomanPS-BoldMT;TimesNewRomanPS-ItalicMT;TimesNewRomanPSMT	0	0
+2408.01254	Figures/TrIM_example_fig.pdf	systolic_triangular_input_movement__trim2025	1	2668.5	1830.75	Inkscape 1.3.2 (https://inkscape.org)	cairo 1.18.0 (https://cairographics.org)	Inkscape	TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	0
+2408.01254	Figures/Example_CNN_fig.pdf	conv_layer_example__trim2025	1	1572.75	1707.75	Inkscape 1.3.2 (https://inkscape.org)	cairo 1.18.0 (https://cairographics.org)	Inkscape	TimesNewRomanPS-BoldItalicMT;TimesNewRomanPS-BoldMT;TimesNewRomanPS-ItalicMT;TimesNewRomanPSMT	0	0
+2509.13694	figures/dataflow.pdf	dataflow_accel_pattern__streamtensor2025	1	377	362	Google		Google 文档 / 幻灯片	Arial-BoldItalicMT;Arial-BoldMT;Arial-ItalicMT;ArialMT	0	0
+2311.03379	figures/balance_dataflow.pdf	dataflow_path_balancing__hida2024	1	884	561	Google		Google 文档 / 幻灯片	Arial-BoldItalicMT;Arial-BoldMT;Arial-ItalicMT;ArialMT;Roboto-Bold;Roboto-Regular	0	0
+2403.14047	figures/hardware_overview.pdf	vit_sparse_hw_overview__vitprune2024	1	1340.28	531.155		macOS Version 14.2.1 (Build 23C71) Quartz PDFContext	macOS 导出（Quartz）	Calibri;Calibri-Bold;CambriaMath;TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	20
+2405.17025	figures/arch_design.pdf	swin_accel_microarch__swat2022	1	109.632	37.5055	Inkscape 1.3 (https://inkscape.org)	cairo 1.18.0 (https://cairographics.org)	Inkscape	LiberationMono;LiberationMono-Bold;NotoSans-Regular	0	0
+2405.17025	figures/row_dia_dataflow.pdf	attention_input_stationary__swat2022	1	123	29	Inkscape 1.3.2 (https://inkscape.org)	cairo 1.18.0 (https://cairographics.org)	Inkscape	DejaVuSerif;DejaVuSerif-Bold;DejaVuSerifCondensed;DejaVuSerifCondensed-BoldItalic;DejaVuSerifCondensed-Italic	0	0
+2506.20810	figures/Scan-2.pdf	lstm_scan_operator__finngl2025	1	478.08	224.88	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/127.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT	0	3
+2212.11438	figures/architecture.pdf	stream_line_buffer_arch__aocstream2023	1	424	293	TeX	pdfTeX-1.40.19	LaTeX（TikZ / pgfplots）	TimesNewRomanPSMT	0	0
+2602.11357	img/gemm_chip_figure-f2_chip_arch_new.pdf	gemm_chip_arch__gemmchip2026	1	305.04	226.08	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT	0	0
+2602.11357	img/gemm_chip_figure-f1_intro.pdf	spatial_array_2d_vs_3d__gemmchip2026	1	264	270	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT	0	0
+2301.10852	Figures/dataflows.pdf	spmspm_dataflows__flexagon2023	1	573.12	645.12	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）	Arial-BoldMT;ArialMT	0	0
+2301.10852	Figures/High_Level_Overview.pdf	spgemm_accel_overview__flexagon2023	1	303.12	281.04	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）	ArialMT	0	0
+2301.10852	Figures/Unified_RN.pdf	merger_reduction_network__flexagon2023	1	1530	522	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）	Arial-BoldMT;ArialMT	0	0
+2301.10852	Figures/Inner_product.pdf	spmspm_inner_product_example__flexagon2023	1	738.96	480	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）	Arial-BoldMT;ArialMT;CourierNewPSMT	0	0
+2301.10852	Figures/outer_product.pdf	spmspm_outer_product_example__flexagon2023	1	1018.08	922.08	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）	Arial-BoldMT;ArialMT;CourierNewPSMT	0	0
+2301.10852	Figures/Gustavsons.pdf	spmspm_gustavson_example__flexagon2023	1	781.92	461.04	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）	Arial-BoldMT;ArialMT;CourierNewPSMT	0	0
+2301.10852	Figures/L1_Memory_Hierarchy.pdf	sparse_memory_structures__flexagon2023	1	828.96	342	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）	Arial-BoldMT;ArialMT	0	0
+2103.04808	img/topk_architecture.pdf	topk_spmv_multicore__topkspmv2021	1	237.339	194.709	Adobe Illustrator 24.1 (Windows)	Adobe PDF library 15.00	Illustrator	Consolas	0	0
+2504.00592	Assemble_1.pdf	llut_tree__neuralutassemble2025	1	1391.18	809.172		macOS Version 15.1 (Build 24B83) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	Georgia-Bold;TimesNewRomanPS-BoldMT	0	3
+2504.00592	Assemble_2.pdf	llut_tree_configs__neuralutassemble2025	1	2652.97	988.617		macOS Version 15.1 (Build 24B83) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	TimesNewRomanPS-BoldItalicMT	0	14
+2504.00592	NeuraLUT-Assemble.pdf	lut_network_6layer__neuralutassemble2025	1	2773.7	1637.19		macOS Version 15.3.2 (Build 24D81) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	TimesNewRomanPS-BoldItalicMT	0	0
+2505.10909	figure/overview.pdf	snn_sparse_accel_overview__phi2025	1	710	349	OmniGraffle 7.24	macOS Version 14.5 (Build 23F79) Quartz PDFContext	OmniGraffle	HelveticaNeue	0	0
+2505.10909	figure/reconfig.pdf	reconfigurable_adder_tree__phi2025	1	445	148	OmniGraffle 7.24	macOS Version 14.5 (Build 23F79) Quartz PDFContext	OmniGraffle	HelveticaNeue	0	0
+2610.34824	figs/unified_compute_model.pdf	ternary_spmm_bitserial_dataflow__sparta2027	1	383	259	TeX	pdfTeX-1.40.22	LaTeX（TikZ / pgfplots）	Arial-BoldItalicMT;Arial-BoldMT;Arial-ItalicMT;ArialMT	0	0
+2610.34824	figs/architecture_overview.pdf	sparse_ternary_llm_arch__sparta2027	1	271	185	TeX	pdfTeX-1.40.22	LaTeX（TikZ / pgfplots）	Arial-BoldMT;ArialMT	0	0
+2007.13595	fig-architecture-overview.pdf	sparse_training_arch__sparsetrain2020	1	130	88	Adobe Illustrator CC 23.0 (Windows)	Adobe PDF library 15.00	Illustrator	AdobeSongStd-Light;ArialMT	0	0
+2007.13595	fig-architecture-ppu.pdf	sparse_training_ppu__sparsetrain2020	1	80	127	Adobe Illustrator CC 2017 (Windows)	Adobe PDF library 15.00	Illustrator	ArialMT	0	0
+2007.13595	fig-architecture-pe.pdf	sparse_training_pe__sparsetrain2020	1	169	127	Adobe Illustrator CC 2017 (Windows)	Adobe PDF library 15.00	Illustrator	ArialMT;TimesNewRomanPSMT	0	0
+2310.00192	fig4-final.pdf	sparse_buffer_hierarchy__tailors2023	1	1212.75	711		cairo 1.16.0 (https://cairographics.org)	cairo	ArialMT	0	0
+2310.00192	fig6-final.pdf	sparse_tiling_overview__tailors2023	1	2085	537		cairo 1.16.0 (https://cairographics.org)	cairo	Arial-ItalicMT;ArialMT;Calibri;Calibri-Bold;TimesNewRomanPS-BoldMT	0	0
+2208.14610	figures/data-model-matrix.pdf	fibertree_matrix__sam2023	1	388	474	OmniGraffle 7.19.4	macOS Version 12.1 (Build 21C52) Quartz PDFContext	OmniGraffle	HelveticaNeue;Menlo-Regular	0	0
+2208.14610	figures/data-model-crdtree.pdf	fibertree_coordinate_tree__sam2023	1	943	564	OmniGraffle 7.19.4	macOS Version 12.1 (Build 21C52) Quartz PDFContext	OmniGraffle	HelveticaNeue;Menlo-Regular	0	0
+2208.14610	figures/data-model-memory.pdf	fibertree_memory_layout__sam2023	1	593	517	OmniGraffle 7.19.4	macOS Version 12.1 (Build 21C52) Quartz PDFContext	OmniGraffle	HelveticaNeue	0	0
+2208.14610	figures/data-model-stream.pdf	fibertree_streams__sam2023	1	920	523	OmniGraffle 7.19.4	macOS Version 12.1 (Build 21C52) Quartz PDFContext	OmniGraffle	HelveticaNeue	0	0
+2208.14610	figures/sam-spmm-ikj.pdf	sam_spmm_dataflow_graph__sam2023	1	2683	609	OmniGraffle 7.19.4	macOS Version 12.1 (Build 21C52) Quartz PDFContext	OmniGraffle	CourierNewPS-BoldMT;HelveticaNeue;HelveticaNeue-Bold	0	0
+2208.14610	figures/union.pdf	sparse_union_coiteration__sam2023	1	1550	340	OmniGraffle 7.19.4	macOS Version 12.1 (Build 21C52) Quartz PDFContext	OmniGraffle	CMMI10;CMMI7;CMR10;CMSY10;Courier;HelveticaNeue	0	0
+2208.14610	figures/reducer.pdf	sparse_row_reducer__sam2023	1	963	187	OmniGraffle 7.19.4	macOS Version 12.1 (Build 21C52) Quartz PDFContext	OmniGraffle	CMEX10;CMMI10;CMMI7;CMR10;Courier;HelveticaNeue	0	0
+2412.18579	reducedlut_spaces.pdf	lut_dont_care_decomposition__reducedlut2025	1	348	355.92	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/127.0.0.0 Safari/537.36	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT	0	0
+2208.06118	figs/TVLSI-4-algo-compressed_storage.pdf	nm_sparse_compact_storage__nmsparse2022	1	337.5	226.5	Inkscape 1.1 (https://inkscape.org)	cairo 1.17.4 (https://cairographics.org)	Inkscape	Arial-BoldItalicMT;Arial-ItalicMT;ArialMT;CambriaMath	0	0
+2208.06118	figs/TVLSI-5-hwaccel-arch.pdf	nm_sparse_accel_arch__nmsparse2022	1	1317.75	777.75	Inkscape 1.1 (https://inkscape.org)	cairo 1.17.4 (https://cairographics.org)	Inkscape	Arial-BoldMT;ArialMT	0	0
+2208.06118	figs/TVLSI-5-hwaccel-dmme_microarch.pdf	matmul_engine_hier__nmsparse2022	1	865.5	762.75	Inkscape 1.1 (https://inkscape.org)	cairo 1.17.4 (https://cairographics.org)	Inkscape	Arial-BoldItalicMT;Arial-BoldMT;Arial-ItalicMT;ArialMT	0	0
+2208.06118	figs/TVLSI-5-hwaccel-datapath.pdf	pe_dense_vs_sparse_datapath__nmsparse2022	1	934.5	386.25	Inkscape 1.1 (https://inkscape.org)	cairo 1.17.4 (https://cairographics.org)	Inkscape	Arial-BoldItalicMT;Arial-BoldMT;ArialMT	0	0
+2403.07953	figures/tasd-high-level-fig.pdf	sparsity_exploit_flows__tasd2025	1	1330	660	OmniGraffle 7.21.2	macOS Version 14.3.1 (Build 23D60) Quartz PDFContext	OmniGraffle	AppleSDGothicNeo-Regular;HelveticaNeue;HelveticaNeue-Bold;HelveticaNeue-BoldItalic;HelveticaNeue-Italic	0	0
+2403.07953	figures/tasd-example.pdf	structured_decomposition_example__tasd2025	1	900	520	OmniGraffle 7.21.2	macOS Version 12.5.1 (Build 21G83) Quartz PDFContext	OmniGraffle	Arial-BoldMT;Georgia-Italic;Helvetica;TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	0
+2403.07953	figures/tasd-flow.pdf	pe_array_tasd_dataflow__tasd2025	1	900	460	OmniGraffle 7.21.2	macOS Version 12.5.1 (Build 21G83) Quartz PDFContext	OmniGraffle	AppleSDGothicNeo-Bold;AppleSDGothicNeo-Regular;HelveticaNeue;TimesNewRomanPSMT	0	0
+2203.12521	figures_bagus/speedups2.pdf	speedup_bars_baseline_geomean__comefa2022	1	1625.25	670.008	CorelDRAW 2021	Corel PDF Engine Version 23.5.0.506	CorelDRAW	Cmb10	0	0
+2209.10797	Figures/Latency.pdf	latency_log_bars_value_labels__dfx2022	2	150.585	30.162	Excel용 Acrobat PDFMaker 22	Adobe PDF Library 22.1.149	Excel	Calibri;Calibri-Bold;MalgunGothic	0	0
+2209.10797	Figures/Gops.pdf	gflops_log_bars__dfx2022	1	190.52	78.195	Excel용 Acrobat PDFMaker 22	Adobe PDF Library 22.1.174	Excel	Calibri	0	0
+2310.00192	fig7.pdf	speedup_log_bars_many_workloads__tailors2023	1	720.823	206.833	Matplotlib v3.5.3, https://matplotlib.org	Matplotlib pdf backend v3.5.3	Matplotlib	ArialMT	1	0
+2311.02758	Figures/fig10_m4bram_vs_bramac.pdf	speedup_hatched_bars_two_level_axis__m4bram2023	1	1182.14	246.956	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape	Arial-BoldMT	0	0
+2603.02737	figure/data/performance.pdf	throughput_bars_five_systems__ouroboros2026	1	783.434	230.59	Matplotlib v3.3.4, https://matplotlib.org	Matplotlib pdf backend v3.3.4	Matplotlib	DejaVuSans;DejaVuSans-Oblique	2	0
+2403.07953	figures/sparseloop_results.pdf	edp_paired_color_bars__tasd2025	1	5760	1512	Matplotlib v3.7.1, https://matplotlib.org	Matplotlib pdf backend v3.7.1	Matplotlib	Arial-BoldMT;ArialMT	2	0
+2312.16436	figures/SCMS.pdf	clipped_bars_brace_groups__gemini2024	1	612.819	285.791	Microsoft® PowerPoint® 2016	Microsoft® PowerPoint® 2016	PowerPoint	Calibri,Bold;Calibri,BoldItalic;Calibri-Bold;Helvetica;等线,Bold	0	1
+2301.10852	Figures/Number_Cycles_Models_CPU.pdf	speedup_facet_bars__flexagon2023	1	869.25	351		cairo 1.17.4 (https://cairographics.org)	cairo	DejaVuSans;DejaVuSans-Bold	0	0
+2103.04808	img/exec_time_2021_03_07.pdf	speedup_hatched_errorbar_panels__topkspmv2021	1	432	187.2	Matplotlib v3.3.1, https://matplotlib.org	Matplotlib pdf backend v3.3.1	Matplotlib	LMRomanDemi10-Regular	0	0
+2202.08814	mat_result_latency2.pdf	latency_grayscale_log_bars__matcha2022	1	792	340			未记录	Calibri	0	0
+2206.14550	figure/speedup.pdf	speedup_seaborn_bars__salo2022	1	460.8	345.6	Matplotlib v3.4.3, https://matplotlib.org	Matplotlib pdf backend v3.4.3	Matplotlib	DejaVuSans;DejaVuSans-Bold	2	0
+2509.13694	figures/efficiency_qwen.pdf	energy_efficiency_sheets_style_bars__streamtensor2025	1	319	238			未记录	ArialMT	0	0
+2403.14047	figures/cmp_latency.pdf	latency_matlab_bars__vitprune2024	1	427.134	202.205		Apache FOP Version 2.4.0-SNAPSHOT: PDFDocumentGraphics2D	其他	Helvetica	0	0
+2502.03763	04_Evaluation/compression_ratio_SST_vs_AIE_ML.pdf	compression_ratio_bars_gap_labels__sst2025	1	411.395	330.495	Matplotlib v3.5.2, https://matplotlib.org	Matplotlib pdf backend v3.5.2	Matplotlib	DejaVuSans;DejaVuSans-Bold	2	0
+2507.11709	images/VTR_validation.pdf	cad_validation_sequential_bars__doubleduty2025	1	576	288	Matplotlib v3.9.2, https://matplotlib.org	Matplotlib pdf backend v3.9.2	Matplotlib	DejaVuSans	1	0
+2507.11709	images/5lut_vs_6lut.pdf	area_delay_adp_three_panels__doubleduty2025	1	613.498	259.608	Matplotlib v3.9.2, https://matplotlib.org	Matplotlib pdf backend v3.9.2	Matplotlib	DejaVuSans	1	0
+2012.02973	@paper.pdf	relative_performance_paired_shades__mempool2021	1			TeX		LaTeX（TikZ / pgfplots）		0	0
+2203.11028	@paper.pdf	packing_density_horizontal_bars__sommer2022	1			TeX		LaTeX（TikZ / pgfplots）		0	0
+2311.03379	figures/memory_compare.pdf	memory_bars_gap_arrows__hida2024	1	1498	591	Google		Google 文档 / 幻灯片	Roboto-Bold	0	2
+2508.02536	figures/energy_efficiency_NoPG.pdf	energy_efficiency_color_hatch_log_panels__regate2025	1	2139.1	234.609	Matplotlib v3.9.2, https://matplotlib.org	Matplotlib pdf backend v3.9.2	Matplotlib	DejaVuSerif	0	0
+2508.02536	figures/sa_temporal_utilization.pdf	utilization_bars_value_labels__regate2025	1	843.36	213.115	Matplotlib v3.9.2, https://matplotlib.org	Matplotlib pdf backend v3.9.2	Matplotlib	DejaVuSerif	0	0
+2107.07983	figs/alexnet-energy.pdf	per_layer_energy_annotated_bars__s2ta2022	1	640	360		macOS Version 11.2.3 (Build 20D91) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	Calibri-Bold	0	0
+2106.07087	figures/case_study.pdf	arch_density_sequential_bars__koios2021	1	512.272	261.969		cairo 1.16.0 (https://cairographics.org)	cairo		0	0
+2407.06033	figures/precision_vs_alm.pdf	alm_vs_precision_small_multiples__kratos2024	1	389.114	226.664	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.6 (https://cairographics.org)	Inkscape		0	0
+2311.03379	figures/parallel_tile_ablation.pdf	ablation_3d_bars__hida2024	1	1552	2142	Google		Google 文档 / 幻灯片	Roboto-Bold;Roboto-Regular	0	6
+2501.01511	figures/comparison_plot_mnist_blue.pdf	adp_bars_accuracy_line_highlight_ours__treelut2025	1	864	504	Matplotlib v3.7.0, https://matplotlib.org	Matplotlib pdf backend v3.7.0	Matplotlib	TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	2	0
+2007.13595	fig-evaluate-performance.pdf	latency_bars_speedup_line__sparsetrain2020	1	237.6	140.75	matplotlib 3.0.3, http://matplotlib.org	matplotlib pdf backend 3.0.3	Matplotlib		0	0
+2203.12521	figures_bagus/accum_precision_sweep.pdf	precision_sweep_bars_lines_outside_legend__comefa2022	1	1704.56	478.919	CorelDRAW 2021	Corel PDF Engine Version 23.5.0.506	CorelDRAW	Calibri;Cmb10	0	0
+2311.02758	Figures/fig11_m4bram_mixed_activation_performance.pdf	speedup_bars_accuracy_line_threshold__m4bram2023	1	1213.02	276.045	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.7 (https://cairographics.org)	Inkscape		0	0
+2107.07983	figs/speedup-zvcg.pdf	energy_bars_speedup_line_takeaway__s2ta2022	1	524	360		macOS Version 11.2.3 (Build 20D91) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	Calibri-Bold	0	0
+2107.07983	figs/design-breakdown.pdf	energy_stack_speedup_line__s2ta2022	1	629	311		macOS Version 11.2.3 (Build 20D91) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	Calibri-Bold	0	0
+2208.06118	figs/r1_TVLSI-6-res-op_rt_breakdown.pdf	speedup_bars_ops_line_colored_axis__nmsparse2022	1	720	360	Matplotlib v3.5.2, https://matplotlib.org	Matplotlib pdf backend v3.5.2	Matplotlib	DejaVuMathTeXGyre-Regular	1	0
+2603.01629	figures/dram_performance.pdf	transfer_time_bars_bandwidth_markers__terapool2026	1	355.004	245.002	TeX	pdfTeX-1.40.26	LaTeX（TikZ / pgfplots）	CMMI12;CMR10;CMR12;CMR9	0	0
+2603.01629	figures/instruction_energy_edp.pdf	instruction_energy_stack_edp_markers__terapool2026	1	1051	193		macOS 版本15.4（版号24E248） Quartz PDFContext	macOS 导出（Quartz）	CMR10;CMR12;CMR9;TimesNewRomanPS-BoldMT;TimesNewRomanPSMT	0	0
+2304.03974	Figures/adders.pdf	adder_delay_lines_area_power_bars__bramac2023	1	610.807	267.094	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.6 (https://cairographics.org)	Inkscape		0	0
+2208.04854	img/norm_DSPandMAC_arrow.pdf	dual_axis_bars_colored_axes__mixedprec2022	1	349.012	174.31		Apache FOP Version 2.4.0-SNAPSHOT: PDFDocumentGraphics2D	其他	Times-Roman	0	0
+2603.02737	figure/data/threshold.pdf	dual_axis_lines_colored_axes__ouroboros2026	1	266	154	Inkscape 1.4.2 (https://inkscape.org)	cairo 1.18.4 (https://cairographics.org)	Inkscape	Calibri	0	0
+2403.07953	figures/sparse-resnet34-rtx3080-tasd-w.pdf	accuracy_speedup_dual_axis_lines__tasd2025	1	2160	648	Matplotlib v3.7.1, https://matplotlib.org	Matplotlib pdf backend v3.7.1	Matplotlib	ArialMT	1	0
+2504.00592	@paper.pdf	area_bars_accuracy_boxplots__neuralutassemble2025	1			TeX		LaTeX（TikZ / pgfplots）		0	0
+2412.18579	@paper.pdf	accuracy_luts_dual_axis_points__reducedlut2025	1			TeX		LaTeX（TikZ / pgfplots）		0	0
+2610.34824	figs/fabric_dse.pdf	throughput_line_over_cost_bars__sparta2027	1	218.124	96.8719	6a126b86382eafd7ee5f999e/scripts/plot_fabric_dse.py	Matplotlib pdf backend v3.10.6	Matplotlib	ArialMT	0	0
+2603.02737	figure/data/motivation.pdf	energy_stack_lines_regime_marks__ouroboros2026	1	285.608	155.667	Matplotlib v3.3.4, https://matplotlib.org	Matplotlib pdf backend v3.3.4	Matplotlib	DejaVuSans	1	0
+2610.34824	figs/motivation_model.pdf	storage_bars_traffic_share__sparta2027	1	208.906	95.332	6a126b86382eafd7ee5f999e/scripts/plot_motivation_model.py	Matplotlib pdf backend v3.5.1	Matplotlib	ArialMT	0	0
+2209.10797	Figures/Breakdown.pdf	ops_vs_latency_share_linked_bars__dfx2022	1	231.871	58.901	Excel용 Acrobat PDFMaker 22	Adobe PDF Library 22.1.149	Excel	Calibri	0	0
+2107.07983	figs/sa-energy-pie.pdf	energy_breakdown_single_bar__s2ta2022	1	419	122		macOS Version 11.2.3 (Build 20D91) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	Calibri-Bold	0	0
+2211.05109	figures/mha.pdf	runtime_breakdown_three_devices__vitality2023	1	516.527	203.722		macOS Version 12.6 (Build 21G115) Quartz PDFContext, AppendMode 1.1	macOS 导出（Quartz）	Cambria;Cambria-Bold	0	0
+2202.08814	mat_kernel_break.pdf	latency_breakdown_grayscale_stack__matcha2022	1	792	340			未记录	Calibri	0	0
+2508.02536	figures/breakdown_energy_NoPG.pdf	energy_breakdown_static_dynamic_stack__regate2025	1	1752.4	471.291	Matplotlib v3.9.2, https://matplotlib.org	Matplotlib pdf backend v3.9.2	Matplotlib	DejaVuSerif	0	0
+2209.10797	Figures/Breakdown2.pdf	latency_breakdown_pie__dfx2022	1	122.182	51.491	Excel용 Acrobat PDFMaker 22	Adobe PDF Library 22.1.149	Excel	Calibri	0	10
+2304.03974	Figures/area_delay_breakdown.pdf	area_delay_breakdown_grayscale_pies__bramac2023	1	573.028	212.875	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.6 (https://cairographics.org)	Inkscape		0	0
+2610.34824	figs/area_power_breakdown.pdf	area_power_breakdown_labeled_pies__sparta2027	1	187.319	84.952	Matplotlib v3.5.1, https://matplotlib.org	Matplotlib pdf backend v3.5.1	Matplotlib	Arial-BoldMT;ArialMT	0	0
+2603.01629	figures/area_breakdown.pdf	hierarchical_area_breakdown_bars__terapool2026	1	876	302		macOS 版本15.4（版号24E248） Quartz PDFContext	macOS 导出（Quartz）	Calibri-Bold	0	0
+2012.02973	@paper.pdf	instruction_energy_horizontal_stack__mempool2021	1			TeX		LaTeX（TikZ / pgfplots）		0	0
+2603.01629	figures/IPC_double_buffer.pdf	stall_fraction_table_bars__terapool2026	1	538	491		macOS 版本15.5（版号24F74） Quartz PDFContext	macOS 导出（Quartz）	TimesNewRomanPS-BoldItalicMT	0	4
+2304.03974	Figures/peak_mac_throughput.pdf	throughput_hatched_stack_panels__bramac2023	1	1230.63	268.329	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.6 (https://cairographics.org)	Inkscape		0	0
+2203.12521	figures_bagus/throughput_comefa.pdf	throughput_base_plus_increment_bars__comefa2022	1	1623.41	496.1	CorelDRAW 2021	Corel PDF Engine Version 23.5.0.506	CorelDRAW	Cmb10	0	0
+2603.01629	figures/eda_runtime.pdf	eda_runtime_stack_total_labels__terapool2026	1	555	215		macOS 版本15.5（版号24F74） Quartz PDFContext	macOS 导出（Quartz）	CMMI12;CMR12;CMR8;CMSY10;CMSY8	0	0
+2509.13694	figures/compile_time.pdf	compile_time_stack_inside_labels__streamtensor2025	1	338	288			未记录	ArialMT	0	0
+2508.02536	figures/eval_energy_breakdown.pdf	energy_savings_stack_total_labels__regate2025	1	1408.93	305.776	Matplotlib v3.9.2, https://matplotlib.org	Matplotlib pdf backend v3.9.2	Matplotlib	DejaVuSerif	0	0
+2610.34824	figs/compute_traffic_breakdown.pdf	traffic_ops_stack_ratio_labels__sparta2027	1	241.765	95.0172	6a126b86382eafd7ee5f999e/scripts/plot_compute_traffic_breakdown.py	Matplotlib pdf backend v3.10.6	Matplotlib	Arial-BoldMT;ArialMT	0	0
+2209.10797	Figures/Motiv2.pdf	latency_grayscale_stack_axis_arrow__dfx2022	1	102.763	36	Excel용 Acrobat PDFMaker 22	Adobe PDF Library 22.1.149	Excel	Calibri	0	0
+2508.02536	figures/carbon_efficiency_lca.pdf	carbon_vs_lifespan_highlight_optimum__regate2025	1	1366.65	268.158	Matplotlib v3.9.2, https://matplotlib.org	Matplotlib pdf backend v3.9.2	Matplotlib	DejaVuSerif	0	0
+2407.06033	figures/lutsize_ADP.pdf	adp_vs_lut_size_lines__kratos2024	1	353.189	157.805	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.6 (https://cairographics.org)	Inkscape		0	0
+2604.17692	fig/power_efficiency_vs_pc.pdf	efficiency_eight_lines_color_dash__accelcim2026	1	640.028	422.786	Matplotlib v3.10.6, https://matplotlib.org	Matplotlib pdf backend v3.10.6	Matplotlib	DejaVuSans	1	0
+2212.11438	figures/fig_resource.pdf	memory_vs_image_size_bw_lines__aocstream2023	1	223	224	TeX	pdfTeX-1.40.19	LaTeX（TikZ / pgfplots）	CMR10;CMR12	0	0
+2208.14610	figures/eval-accel.pdf	cycles_loglog_lines_shared_legend__sam2023	1	3189	771	OmniGraffle 7.19.4	macOS Version 12.1 (Build 21C52) Quartz PDFContext	OmniGraffle	HelveticaNeue	0	0
+2610.34824	figs/model_quality_kp_grid_two_families.pdf	perplexity_grid_small_multiples__sparta2027	1	213.328	133.004	6a126b86382eafd7ee5f999e/scripts/plot_model_quality_kp_grid_two_families.py	Matplotlib pdf backend v3.5.1	Matplotlib	Arial-ItalicMT;ArialMT	0	0
+2103.04808	img/errors_2021_03_07.pdf	accuracy_metric_dataset_grid__topkspmv2021	1	460.8	324	Matplotlib v3.3.1, https://matplotlib.org	Matplotlib pdf backend v3.3.1	Matplotlib	Cmmi10;LMRomanDemi10-Regular	1	0
+2502.03763	04_Evaluation/freq_SST_vs_GIO_vs_DSP_int8.pdf	frequency_broken_axis_lines__sst2025	1	445.206	333.192	Matplotlib v3.5.2, https://matplotlib.org	Matplotlib pdf backend v3.5.2	Matplotlib	DejaVuSans	1	0
+2408.01254	Figures/Mem_Acc_TrIM_RS_fig.pdf	memory_access_broken_axis_band__trim2025	1	1583.25	1188.75	Inkscape 1.3.2 (https://inkscape.org)	cairo 1.18.0 (https://cairographics.org)	Inkscape	ArialMT	0	0
+2012.02973	@paper.pdf	network_throughput_latency_curves__mempool2021	1			TeX		LaTeX（TikZ / pgfplots）		0	0
+2309.02334	@paper.pdf	accuracy_vs_layers_annotated_lines__polylut2023	1			TeX		LaTeX（TikZ / pgfplots）		0	0
+2002.06998	img/frequency_depth.pdf	frequency_vs_pipeline_depth_bands__rapidlayout2020	1	576	360	matplotlib 3.0.2, http://matplotlib.org	matplotlib pdf backend 3.0.2	Matplotlib	DejaVuSerif	1	0
+2310.00192	fig14-final.pdf	occupancy_distribution_zoom_inset__tailors2023	1	2364	736.5		cairo 1.16.0 (https://cairographics.org)	cairo	Arial-ItalicMT;ArialMT	0	0
+2209.10797	Figures/Scalability.pdf	scalability_bars_step_ratios__dfx2022	2	32.618	16.854	Excel용 Acrobat PDFMaker 22	Adobe PDF Library 22.1.149	Excel	Calibri;Calibri-Bold;MalgunGothic	0	0
+2603.02737	figure/data/row_active.pdf	throughput_bars_cause_annotations__ouroboros2026	1	1524.75	701.25	Inkscape 1.4.2 (https://inkscape.org)	cairo 1.18.4 (https://cairographics.org)	Inkscape	MicrosoftYaHei	0	0
+2407.17879	figs/segmented_table_error.pdf	lut_error_curves_direct_labels__hgpipe2024	1	720	288	Matplotlib v3.8.3, https://matplotlib.org	Matplotlib pdf backend v3.8.3	Matplotlib	Arial-BoldMT;ArialMT	2	0
+2506.20810	figures/Multithreshold-Graph.pdf	tanh_step_approximation__finngl2025	1	512.112	377.384	Matplotlib v3.9.4, https://matplotlib.org	Matplotlib pdf backend v3.9.4	Matplotlib	DejaVuSans	1	0
+2311.03379	figures/plot.pdf	design_space_pareto_infeasible_region__hida2024	1	416.287	270.301	Matplotlib v3.7.1, https://matplotlib.org	Matplotlib pdf backend v3.7.1	Matplotlib	DejaVuSans	0	0
+2604.17692	fig/pareto_perf_power_segmented.pdf	pareto_fronts_segmented_loglog__accelcim2026	1	1196.76	394.396	Matplotlib v3.10.6, https://matplotlib.org	Matplotlib pdf backend v3.10.6	Matplotlib	DejaVuSans;DejaVuSans-Bold	2	0
+2309.02334	@paper.pdf	error_vs_luts_pareto_steps__polylut2023	1			TeX		LaTeX（TikZ / pgfplots）		0	0
+2403.00849	@paper.pdf	error_vs_latency_pareto_labeled__neuralut2024	1			TeX		LaTeX（TikZ / pgfplots）		0	0
+2404.00639	@paper.pdf	area_delay_pareto_small_multiples__rlmul2025	1			TeX		LaTeX（TikZ / pgfplots）		0	0
+2604.17692	fig/macro_selection_scatter_efficiency_ws.pdf	efficiency_scatter_colorbar__accelcim2026	1	460.8	345.6	Matplotlib v3.10.6, https://matplotlib.org	Matplotlib pdf backend v3.10.6	Matplotlib	DejaVuSans	1	2
+2002.06998	img/objective-runtime.pdf	placement_methods_scatter__rapidlayout2020	1	864	360	matplotlib 2.2.3, http://matplotlib.org	matplotlib pdf backend 2.2.3	Matplotlib	DejaVuSans;DejaVuSerif	2	0
+2610.34824	figs/hyperparam_tradeoff.pdf	quality_efficiency_errorbar_points__sparta2027	1	214.874	108.376	6a126b86382eafd7ee5f999e/scripts/plot_hyperparam_tradeoff.py	Matplotlib pdf backend v3.5.1	Matplotlib	Arial-ItalicMT;ArialMT	0	0
+2106.07087	figures/runtime.pdf	runtime_scatter_trendline__koios2021	1	685.056	215.694		cairo 1.16.0 (https://cairographics.org)	cairo		0	0
+2310.00192	fig12.pdf	prediction_scatter_labeled_outliers__tailors2023	1	399.878	226.429	Matplotlib v3.5.3, https://matplotlib.org	Matplotlib pdf backend v3.5.3	Matplotlib	ArialMT;DejaVuSans;DejaVuSans-Oblique	3	0
+2508.02536	figures/simulator_validation_e2e.pdf	simulator_validation_scatter__regate2025	1	695.49	377.367	Matplotlib v3.9.2, https://matplotlib.org	Matplotlib pdf backend v3.9.2	Matplotlib	DejaVuSerif	0	0
+2103.04808	img/roofline_cpu_gpu_2020_03_07.pdf	roofline_bandwidth_lines__topkspmv2021	1	316.8	131.76	Matplotlib v3.3.1, https://matplotlib.org	Matplotlib pdf backend v3.3.1	Matplotlib	LMRomanDemi10-Regular	0	0
+2407.17879	figs/roofline.pdf	roofline_hand_drawn__hgpipe2024	1	222	143.04	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT;MicrosoftYaHei-Bold	0	0
+2604.17692	fig/hist_cws_delta_tops_per_power.pdf	efficiency_drop_histogram__accelcim2026	1	288	158.4	Matplotlib v3.10.6, https://matplotlib.org	Matplotlib pdf backend v3.10.6	Matplotlib	DejaVuSans	1	0
+2408.06935	fig/ct_delay_distribution.pdf	delay_histogram_density_curve__ufomac2024	1	432	216	Matplotlib v3.5.3, https://matplotlib.org	Matplotlib pdf backend v3.5.3	Matplotlib	TimesNewRomanPSMT	1	0
+2310.00192	fig1.pdf	occupancy_long_tail_histogram__tailors2023	1	1923	1111.5		cairo 1.16.0 (https://cairographics.org)	cairo	Arial-BoldMT;ArialMT	0	0
+2507.11709	images/rcu_kratos.pdf	channel_utilization_histogram_pair__doubleduty2025	1	333.345	187.141	Matplotlib v3.9.2, https://matplotlib.org	Matplotlib pdf backend v3.9.2	Matplotlib	DejaVuSans	1	0
+2211.05109	figures/distribution.pdf	attention_distribution_by_layer__vitality2023	1	509.04	203.04	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）		0	4
+2508.02536	figures/max_vmem_size_demand_distribution.pdf	sram_demand_cdf_panels__regate2025	1	1203.28	267.045	Matplotlib v3.9.2, https://matplotlib.org	Matplotlib pdf backend v3.9.2	Matplotlib	DejaVuSerif	0	0
+2604.17692	fig/macro_mac_units_vs_tops_per_power.pdf	efficiency_boxplots_by_capacity__accelcim2026	1	288	158.4	Matplotlib v3.10.6, https://matplotlib.org	Matplotlib pdf backend v3.10.6	Matplotlib	DejaVuSans	1	0
+2403.07953	figures/resnet50_layer_sparsity.pdf	layer_sparsity_boxplots_line__tasd2025	1	1440	720	Matplotlib v3.7.1, https://matplotlib.org	Matplotlib pdf backend v3.7.1	Matplotlib	ArialMT	1	0
+2407.06033	figures/alm_quartus.pdf	alm_vs_sparsity_boxplots_trend__kratos2024	1	396.567	492.567	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.6 (https://cairographics.org)	Inkscape		0	0
+2403.00849	@paper.pdf	accuracy_boxplots_ablation__neuralut2024	1			TeX		LaTeX（TikZ / pgfplots）		0	0
+2610.34824	figs/motivation_traffic_breakdown.pdf	sparsity_violins_attention_heatmap__sparta2027	1	220.089	101.256	6a126b86382eafd7ee5f999e/scripts/plot_motivation_traffic_breakdown.py	Matplotlib pdf backend v3.5.1	Matplotlib	ArialMT	0	1
+2407.06033	figures/freq_quartus.pdf	fmax_range_plot__kratos2024	1	389.1	147.853	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.6 (https://cairographics.org)	Inkscape		0	0
+2106.07087	figures/ranges_avg.pdf	benchmark_metric_ranges__koios2021	1	1111.86	472.512		cairo 1.16.0 (https://cairographics.org)	cairo	DejaVuSans	0	0
+2404.00639	fig/ppa_with_time.pdf	optimization_trajectories_mean_band__rlmul2025	1	1044	432	Matplotlib v3.5.3, https://matplotlib.org	Matplotlib pdf backend v3.5.3	Matplotlib	TimesNewRomanPSMT	1	0
+2002.06998	img/convergence.pdf	convergence_curves_bands__rapidlayout2020	1	864	360	matplotlib 3.2.1, http://matplotlib.org	matplotlib pdf backend 3.2.1	Matplotlib	DejaVuSans;DejaVuSerif	2	0
+2304.03974	Figures/gemv_speedup.pdf	speedup_heatmap_grid__bramac2023	1	585.567	506.793	Inkscape 1.2.2 (https://inkscape.org)	cairo 1.17.6 (https://cairographics.org)	Inkscape		0	7
+2312.16436	figures/NoC.pdf	network_traffic_heat_on_topology__gemini2024	1	608.966	210.308	Microsoft® PowerPoint® 2016	Microsoft® PowerPoint® 2016	PowerPoint	Calibri,Bold;等线	0	3
+2301.10852	Figures/plot_motivation_dataflows.pdf	best_dataflow_per_layer_dots__flexagon2023	1	417.75	282.75		cairo 1.17.4 (https://cairographics.org)	cairo	DejaVuSans;DejaVuSans-Bold	0	0
+2309.02334	poly.pdf	decision_surface_contours__polylut2023	1	685.92	299.04	Chromium	Skia/PDF m112	Chromium 导出（draw.io 桌面版等）		0	5
+2610.34824	figs/hardware_ablation_ladder_mcbp_style.pdf	ablation_ladder_sequential_blues__sparta2027	1	215.234	86.214	Matplotlib v3.10.6, https://matplotlib.org	Matplotlib pdf backend v3.10.6	Matplotlib	ArialMT	0	0
+2211.05109	figures/ablation_plot_annotated-2.pdf	ablation_bars_gain_arrows__vitality2023	1	376.08	132	Chromium	Skia/PDF m101	Chromium 导出（draw.io 桌面版等）	TimesNewRomanPS-BoldMT	0	0
+2407.17879	figs/ablation_study_curve.pdf	ablation_dsp_bars_accuracy_lines__hgpipe2024	1	496.778	354.328	Matplotlib v3.5.2, https://matplotlib.org	Matplotlib pdf backend v3.5.2	Matplotlib	Arial-BoldMT;ArialMT	2	0
+2603.02737	figure/data/ablation.pdf	ablation_mirrored_bars__ouroboros2026	1	5253	2064	Inkscape 1.4.2 (https://inkscape.org)	cairo 1.18.4 (https://cairographics.org)	Inkscape	DengXian;MicrosoftYaHei	0	0
+2407.17879	figs/timing_trace.pdf	pipeline_timing_trace__hgpipe2024	1	376.08	141.12	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Arial-BoldMT;ArialMT	0	0
+2610.34824	figs/stage_timeline.pdf	speedup_bars_stage_timeline__sparta2027	1	219.27	111.135	Matplotlib v3.10.6, https://matplotlib.org	Matplotlib pdf backend v3.10.6	Matplotlib	Arial-BoldMT;Arial-ItalicMT;ArialMT	0	0
+2301.04767	Figures/telemetry.pdf	latency_telemetry_stacked_area__radsim2022	1	1082.98	633.003	Inkscape 1.1 (https://inkscape.org)	cairo 1.16.0 (https://cairographics.org)	Inkscape	Verdana	0	0
+2209.10797	Figures/FPGA_layout.pdf	fpga_layout_resource_table__dfx2022	1	295.461	127.32	Excel용 Acrobat PDFMaker 22	Adobe PDF Library 22.1.149	Excel	Calibri;Calibri-Bold	0	2
+2002.06998	img/block80.pdf	floorplan_visualization__rapidlayout2020	1	1843.2	720	matplotlib 3.0.2, http://matplotlib.org	matplotlib pdf backend 3.0.2	Matplotlib	DejaVuSerif	1	0
+2603.01629	figures/physical_layout.pdf	hierarchical_layout_zoom__terapool2026	1	847	285		macOS 版本14.6.1（版号23G93） Quartz PDFContext	macOS 导出（Quartz）	Aptos	0	6
+2603.01629	figures/routing_overflow.pdf	routing_congestion_maps__terapool2026	1	2763.12	1547.04	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	Helvetica	0	10
+2602.11357	img/gemm_chip_figure-die_photo.pdf	chip_micrograph_spec_table__gemmchip2026	1	261.12	124.08	diagrams.net	pdf-lib (https://github.com/Hopding/pdf-lib)	draw.io	ArialMT	0	2
+2602.11357	img/merged_shmoo_efficiency_gemm_only.pdf	shmoo_and_measured_efficiency__gemmchip2026	1	345	255	Inkscape 1.4.2 (https://inkscape.org)	cairo 1.18.4 (https://cairographics.org)	Inkscape	ArialMT	0	0

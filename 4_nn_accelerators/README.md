@@ -26,7 +26,7 @@
 
 <p align="center"><a href="svg/accel_arch_operand_reuse__s2ta2022.svg"><img src="svg/accel_arch_operand_reuse__s2ta2022.svg" width="720" alt="常见加速器结构对比（点积 / 脉动阵列 / 张量 PE）"></a></p>
 
-> **常见加速器结构对比（点积 / 脉动阵列 / 张量 PE）** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 2 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **常见加速器结构对比（点积 / 脉动阵列 / 张量 PE）** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，源码包内的图（arXiv 版正文未使用） · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：三类常见加速器结构在“操作数复用”上的差别：左边点积式，中间脉动阵列，右边空间阵列。  
 > 用色：<img src="palette/accel_arch_operand_reuse__s2ta2022.svg" height="28" alt="palette">
 
@@ -185,7 +185,7 @@
 
 <p align="center"><a href="svg/hybrid_grained_hw_view__hgpipe2024.svg"><img src="svg/hybrid_grained_hw_view__hgpipe2024.svg" width="680" alt="混合粒度流水的硬件视图"></a></p>
 
-> **混合粒度流水的硬件视图** — Qingyu Guo et al., *HG-PIPE: Vision Transformer Acceleration with Hybrid-Grained Pipeline*, **ICCAD 2024**，原图 Fig. 8 · [arXiv:2407.17879](https://arxiv.org/abs/2407.17879) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0)  
+> **混合粒度流水的硬件视图** — Qingyu Guo et al., *HG-PIPE: Vision Transformer Acceleration with Hybrid-Grained Pipeline*, **ICCAD 2024**，原图 Fig. 7 · [arXiv:2407.17879](https://arxiv.org/abs/2407.17879) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0)  
 > **讲解**：混合粒度流水的硬件视图：各个算子模块按什么粒度衔接，缓冲放在哪里。  
 > 用色：<img src="palette/hybrid_grained_hw_view__hgpipe2024.svg" height="28" alt="palette">
 
@@ -350,7 +350,7 @@
 
 <p align="center"><a href="svg/s2ta_accelerator_overview__s2ta2022.svg"><img src="svg/s2ta_accelerator_overview__s2ta2022.svg" width="720" alt="S2TA 加速器与 TPE 阵列总览"></a></p>
 
-> **S2TA 加速器与 TPE 阵列总览** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 9 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+> **S2TA 加速器与 TPE 阵列总览** — Zhi-Gang Liu et al., *S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration*, **HPCA 2022**，原图 Fig. 7 · [arXiv:2107.07983](https://arxiv.org/abs/2107.07983) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
 > **讲解**：(a) 加速器总览：张量 PE 阵列、动态激活剪枝、本地 SRAM 和微控制器；(b) 起是几种 PE 配置，从最简单的标量 MAC 到支持结构化稀疏的版本。  
 > 用色：<img src="palette/s2ta_accelerator_overview__s2ta2022.svg" height="28" alt="palette">
 

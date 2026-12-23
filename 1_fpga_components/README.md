@@ -75,7 +75,7 @@ BRAM 的框图几乎都是同一个版式：存储阵列居中，四周是负责
 
 <p align="center"><a href="svg/bram_top_level_cim__comefa2022.svg"><img src="svg/bram_top_level_cim__comefa2022.svg" width="600" alt="FPGA BRAM 顶层逻辑结构（存内计算新增模块高亮）"></a></p>
 
-> **FPGA BRAM 顶层逻辑结构（存内计算新增模块高亮）** — Aman Arora et al., *CoMeFa: Compute-in-Memory Blocks for FPGAs*, **FCCM 2022**，原图 Fig. 4 · [arXiv:2203.12521](https://arxiv.org/abs/2203.12521) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
+> **FPGA BRAM 顶层逻辑结构（存内计算新增模块高亮）** — Aman Arora et al., *CoMeFa: Compute-in-Memory Blocks for FPGAs*, **FCCM 2022**，原图 Fig. 1 · [arXiv:2203.12521](https://arxiv.org/abs/2203.12521) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
 > **讲解**：FPGA BRAM 的顶层逻辑结构，红框是为存内计算新增或修改的模块。原图题特别说明：图上两个端口的灵敏放大器画得很远，但在物理版图里它们是相邻的，所以才有条件在旁边加一组处理单元。  
 > 用色：<img src="palette/bram_top_level_cim__comefa2022.svg" height="28" alt="palette">
 
@@ -224,7 +224,7 @@ DSP 块是一条固定的数据通路：**预加器 → 乘法器 → 后加器*
 
 <p align="center"><a href="svg/bram_m20k_m4bram_top__m4bram2023.svg"><img src="svg/bram_m20k_m4bram_top__m4bram2023.svg" width="600" alt="基于 M20K 改造的 M4BRAM 顶层结构"></a></p>
 
-> **基于 M20K 改造的 M4BRAM 顶层结构** — Yuzong Chen, Jordan Dotzel, Mohamed S. Abdelfattah, *M4BRAM: Mixed-Precision Matrix-Matrix Multiplication in FPGA Block RAMs*, **FPT 2023**，原图 Fig. 4 · [arXiv:2311.02758](https://arxiv.org/abs/2311.02758) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
+> **基于 M20K 改造的 M4BRAM 顶层结构** — Yuzong Chen, Jordan Dotzel, Mohamed S. Abdelfattah, *M4BRAM: Mixed-Precision Matrix-Matrix Multiplication in FPGA Block RAMs*, **FPT 2023**，原图 Fig. 3 · [arXiv:2311.02758](https://arxiv.org/abs/2311.02758) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
 > **讲解**：M4BRAM 的顶层结构，同样基于 M20K，新增模块为橙色。可以和上面的 BRAMAC 对照，看两者新增的模块有什么差别。  
 > 用色：<img src="palette/bram_m20k_m4bram_top__m4bram2023.svg" height="28" alt="palette">
 
@@ -250,21 +250,21 @@ DSP 块是一条固定的数据通路：**预加器 → 乘法器 → 后加器*
 
 <p align="center"><a href="svg/bram_cim_pe_dual_port__comefa2022.svg"><img src="svg/bram_cim_pe_dual_port__comefa2022.svg" width="520" alt="BRAM 存内计算处理单元（CoMeFa-D）"></a></p>
 
-> **BRAM 存内计算处理单元（CoMeFa-D）** — Aman Arora et al., *CoMeFa: Compute-in-Memory Blocks for FPGAs*, **FCCM 2022**，原图 Fig. 5 · [arXiv:2203.12521](https://arxiv.org/abs/2203.12521) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
+> **BRAM 存内计算处理单元（CoMeFa-D）** — Aman Arora et al., *CoMeFa: Compute-in-Memory Blocks for FPGAs*, **FCCM 2022**，原图 Fig. 2 · [arXiv:2203.12521](https://arxiv.org/abs/2203.12521) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
 > **讲解**：存内计算处理单元的一种实现（原文的 CoMeFa-D）。它夹在灵敏放大器（SA）和写驱动（WD）之间，对位线上同时读出的数据做位串行运算，再写回阵列。  
 > 用色：<img src="palette/bram_cim_pe_dual_port__comefa2022.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/bram_cim_pe_area__comefa2022.svg"><img src="svg/bram_cim_pe_area__comefa2022.svg" width="520" alt="BRAM 存内计算处理单元（CoMeFa-A）"></a></p>
 
-> **BRAM 存内计算处理单元（CoMeFa-A）** — Aman Arora et al., *CoMeFa: Compute-in-Memory Blocks for FPGAs*, **FCCM 2022**，原图 Fig. 6 · [arXiv:2203.12521](https://arxiv.org/abs/2203.12521) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
+> **BRAM 存内计算处理单元（CoMeFa-A）** — Aman Arora et al., *CoMeFa: Compute-in-Memory Blocks for FPGAs*, **FCCM 2022**，原图 Fig. 3 · [arXiv:2203.12521](https://arxiv.org/abs/2203.12521) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
 > **讲解**：处理单元的另一种实现（原文的 CoMeFa-A）。和上一张图对照着看：同样的功能，电路组织方式不同，图中用颜色区分了各组信号。  
 > 用色：<img src="palette/bram_cim_pe_area__comefa2022.svg" height="28" alt="palette">
 
 
 <p align="center"><a href="svg/bram_cim_rw_cycle__comefa2022.svg"><img src="svg/bram_cim_rw_cycle__comefa2022.svg" width="480" alt="单周期内的读-算-写时序"></a></p>
 
-> **单周期内的读-算-写时序** — Aman Arora et al., *CoMeFa: Compute-in-Memory Blocks for FPGAs*, **FCCM 2022**，原图 Fig. 7 · [arXiv:2203.12521](https://arxiv.org/abs/2203.12521) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
+> **单周期内的读-算-写时序** — Aman Arora et al., *CoMeFa: Compute-in-Memory Blocks for FPGAs*, **FCCM 2022**，原图 Fig. 4 · [arXiv:2203.12521](https://arxiv.org/abs/2203.12521) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
 > **讲解**：一个时钟周期内各控制信号的先后顺序：预充电、读字线、读选择、灵敏放大器使能、写字线、写选择、写驱动使能。读时序图时先看左侧信号名的分组，再看彩色小方块标出的关键时刻。  
 > 用色：<img src="palette/bram_cim_rw_cycle__comefa2022.svg" height="28" alt="palette">
 
@@ -335,7 +335,7 @@ DSP 块是一条固定的数据通路：**预加器 → 乘法器 → 后加器*
 
 <p align="center"><a href="svg/fpga_column_layouts__koios2021.svg"><img src="svg/fpga_column_layouts__koios2021.svg" width="560" alt="FPGA 列式版图（LB / DSP / BRAM 列排布）"></a></p>
 
-> **FPGA 列式版图（LB / DSP / BRAM 列排布）** — Aman Arora et al., *Koios: A Deep Learning Benchmark Suite for FPGA Architecture and CAD Research*, **FPL 2021**，原图 Fig. 5 · [arXiv:2106.07087](https://arxiv.org/abs/2106.07087) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
+> **FPGA 列式版图（LB / DSP / BRAM 列排布）** — Aman Arora et al., *Koios: A Deep Learning Benchmark Suite for FPGA Architecture and CAD Research*, **FPL 2021**，原图 Fig. 4 · [arXiv:2106.07087](https://arxiv.org/abs/2106.07087) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0)（禁止改画）  
 > **讲解**：架构探索里用到的几种器件列排布。B 是 BRAM 列，L 是逻辑块列，D 是 DSP 列。上面一组从基线逐步加密硬核列，下面一组分别加重 DSP 或 BRAM 的比例。  
 > 用色：<img src="palette/fpga_column_layouts__koios2021.svg" height="28" alt="palette">
 

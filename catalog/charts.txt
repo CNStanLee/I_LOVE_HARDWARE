@@ -1,0 +1,161 @@
+# 结果图（第 6 层）的图型、用途和样式标签。格式: slug | 图型 | 用途 | 样式
+# 逐张看图后人工标注；每一栏可以写多个，用逗号分隔，第一个是主要的。tools/chart_stats.pl 据此统计。
+# 是否通栏、是否含位图、用什么工具画的不在这里标：分别取自论文源码（result_figures.tsv 的 layout 列）、SVG 本身和原始 PDF 的元数据（figures_meta.tsv）。
+#
+# 样式标签的含义:
+#   对数轴 / 非线性轴  数值轴是对数刻度（含按 2 的幂取刻度）/ 平方根等其他非线性刻度
+#   归一化            数值除以某个基线，基线为 1
+#   参照线            画了一条表示基线、目标或门槛的直线
+#   不从零起          数值轴的起点不是 0（对数轴不算）
+#   断轴 / 截断柱      轴中间断开 / 超出上限的柱子在顶端截断并另写数值
+#   标数值            在柱顶、点旁或段内直接写出数值或倍数
+#   图内标注          图里有文字、箭头、色带等说明性标注
+#   纹理              柱子用斜线、网格等纹理填充
+#   双重编码          同一个系列同时用两种手段区分（颜色 + 纹理 / 标记形状 / 线型）
+#   同色深浅          有顺序的系列用同一色相的深浅表示
+#   配对色            成对的系列用同一色相的深浅两档
+#   突出重点          只给要强调的系列或数据点上醒目的颜色，其余用灰色
+#   灰度              全图没有彩色
+#   双轴 / 轴线染色    左右两根数值轴 / 轴的刻度和标题染成与对应系列相同的颜色
+#   小多图 / 共用图例  多个面板并排 / 多个面板共用一个图例
+#   两级横轴          横轴标签分两级（如 位宽 / 模型）
+#   平均值组          最后一组是平均值或几何平均
+#   误差线 / 范围带    表示波动范围的竖线 / 半透明带
+#   横向              柱子是横着画的
+#   色条 / 局部放大    用色条表示第三个量 / 有局部放大的小图
+#   图例在上 / 在内 / 在下 / 在右 / 无图例   图例相对于绘图区的位置；无图例 = 直接标注在图形上或坐标轴上
+
+# ---- 和别人比（分组柱状图） ----
+speedup_bars_baseline_geomean__comefa2022 | 分组柱状图 | 性能对比 | 参照线, 平均值组, 图例在内
+latency_log_bars_value_labels__dfx2022 | 分组柱状图 | 性能对比, 与已有工作对比 | 对数轴, 标数值, 两级横轴, 平均值组, 图内标注, 图例在上
+gflops_log_bars__dfx2022 | 分组柱状图 | 性能对比, 与已有工作对比 | 对数轴, 标数值, 图例在上
+speedup_log_bars_many_workloads__tailors2023 | 分组柱状图 | 性能对比 | 对数轴, 参照线, 平均值组, 图例在内
+speedup_hatched_bars_two_level_axis__m4bram2023 | 分组柱状图 | 性能对比, 与已有工作对比 | 纹理, 双重编码, 两级横轴, 平均值组, 标数值, 不从零起, 图例在上
+throughput_bars_five_systems__ouroboros2026 | 分组柱状图 | 性能对比, 与已有工作对比 | 归一化, 两级横轴, 图例在上
+edp_paired_color_bars__tasd2025 | 分组柱状图 | 能耗与能效, 性能对比, 与已有工作对比 | 归一化, 截断柱, 标数值, 配对色, 两级横轴, 平均值组, 图例在上
+clipped_bars_brace_groups__gemini2024 | 分组柱状图 | 权衡与设计空间, 与已有工作对比 | 归一化, 截断柱, 标数值, 两级横轴, 不从零起, 图例在上
+speedup_facet_bars__flexagon2023 | 分组柱状图 | 性能对比, 与已有工作对比 | 小多图, 平均值组, 非线性轴, 无图例
+speedup_hatched_errorbar_panels__topkspmv2021 | 分组柱状图, 堆叠柱状图 | 性能对比, 与已有工作对比 | 小多图, 纹理, 双重编码, 误差线, 标数值, 同色深浅, 共用图例, 图例在下
+latency_grayscale_log_bars__matcha2022 | 分组柱状图 | 性能对比, 与已有工作对比 | 对数轴, 灰度, 图例在上
+speedup_seaborn_bars__salo2022 | 分组柱状图 | 性能对比 | 平均值组, 无图例
+energy_efficiency_sheets_style_bars__streamtensor2025 | 分组柱状图 | 能耗与能效, 与已有工作对比 | 图例在上
+latency_matlab_bars__vitprune2024 | 分组柱状图 | 性能对比, 与已有工作对比 | 图例在内
+compression_ratio_bars_gap_labels__sst2025 | 分组柱状图 | 性能对比, 与已有工作对比 | 图内标注, 图例在内
+cad_validation_sequential_bars__doubleduty2025 | 分组柱状图 | 模型与工具验证, 面积与资源 | 归一化, 标数值, 参照线, 同色深浅, 图例在内
+area_delay_adp_three_panels__doubleduty2025 | 分组柱状图 | 面积与资源, 权衡与设计空间 | 小多图, 归一化, 标数值, 参照线, 不从零起, 共用图例, 图例在上
+relative_performance_paired_shades__mempool2021 | 分组柱状图 | 性能对比 | 归一化, 参照线, 配对色, 图例在下
+packing_density_horizontal_bars__sommer2022 | 简单柱状图 | 面积与资源, 与已有工作对比 | 横向, 标数值, 不从零起, 无图例
+memory_bars_gap_arrows__hida2024 | 分组柱状图 | 面积与资源, 与已有工作对比 | 对数轴, 图内标注, 图例在上
+energy_efficiency_color_hatch_log_panels__regate2025 | 分组柱状图 | 负载特征与动机, 能耗与能效 | 小多图, 对数轴, 纹理, 双重编码, 两级横轴, 无图例
+utilization_bars_value_labels__regate2025 | 分组柱状图 | 负载特征与动机 | 小多图, 标数值, 纹理, 双重编码, 两级横轴, 无图例
+per_layer_energy_annotated_bars__s2ta2022 | 分组柱状图 | 能耗与能效, 与已有工作对比 | 图内标注, 图例在内
+arch_density_sequential_bars__koios2021 | 分组柱状图 | 权衡与设计空间 | 小多图, 归一化, 同色深浅, 共用图例, 图例在上
+alm_vs_precision_small_multiples__kratos2024 | 分组柱状图 | 面积与资源, 随参数的趋势 | 小多图, 归一化, 共用图例, 图例在上
+ablation_3d_bars__hida2024 | 三维柱状图 | 消融, 敏感性分析 | 小多图, 对数轴, 无图例
+# ---- 柱 + 线（双轴组合图） ----
+adp_bars_accuracy_line_highlight_ours__treelut2025 | 柱线组合图 | 精度与质量, 面积与资源, 与已有工作对比 | 双轴, 对数轴, 突出重点, 图例在内
+latency_bars_speedup_line__sparsetrain2020 | 柱线组合图 | 性能对比 | 双轴, 平均值组, 图例在上
+precision_sweep_bars_lines_outside_legend__comefa2022 | 柱线组合图 | 敏感性分析, 性能对比 | 双轴, 图例在右
+speedup_bars_accuracy_line_threshold__m4bram2023 | 柱线组合图 | 性能对比, 精度与质量 | 小多图, 双轴, 纹理, 双重编码, 参照线, 图内标注, 共用图例, 图例在上, 不从零起
+energy_bars_speedup_line_takeaway__s2ta2022 | 柱线组合图 | 能耗与能效, 性能对比, 随参数的趋势 | 双轴, 归一化, 标数值, 图内标注, 同色深浅, 图例在上
+energy_stack_speedup_line__s2ta2022 | 柱线组合图, 堆叠柱状图 | 构成分解, 能耗与能效, 性能对比 | 双轴, 归一化, 标数值, 图例在上
+speedup_bars_ops_line_colored_axis__nmsparse2022 | 柱线组合图 | 性能对比, 构成分解 | 双轴, 轴线染色, 归一化, 标数值, 平均值组, 图例在上
+transfer_time_bars_bandwidth_markers__terapool2026 | 柱线组合图 | 性能对比 | 双轴, 标数值, 图例在上
+instruction_energy_stack_edp_markers__terapool2026 | 柱线组合图, 堆叠柱状图 | 构成分解, 能耗与能效 | 双轴, 两级横轴, 配对色, 图例在上
+adder_delay_lines_area_power_bars__bramac2023 | 折线图, 分组柱状图 | 面积与资源, 性能对比 | 小多图, 双轴, 纹理, 双重编码, 图例在内
+dual_axis_bars_colored_axes__mixedprec2022 | 分组柱状图 | 能耗与能效 | 双轴, 轴线染色, 对数轴, 归一化, 图内标注, 无图例
+dual_axis_lines_colored_axes__ouroboros2026 | 折线图 | 敏感性分析 | 双轴, 轴线染色, 归一化, 双重编码, 不从零起, 图例在内
+accuracy_speedup_dual_axis_lines__tasd2025 | 折线图 | 权衡与设计空间, 精度与质量, 性能对比 | 双轴, 参照线, 不从零起, 图例在内
+area_bars_accuracy_boxplots__neuralutassemble2025 | 柱线组合图, 箱线图 | 消融, 面积与资源, 精度与质量 | 双轴, 轴线染色, 图内标注, 无图例
+accuracy_luts_dual_axis_points__reducedlut2025 | 散点图 | 权衡与设计空间, 精度与质量, 面积与资源 | 小多图, 双轴, 参照线, 图内标注, 不从零起, 图例在内
+throughput_line_over_cost_bars__sparta2027 | 柱线组合图 | 敏感性分析, 权衡与设计空间 | 小多图, 范围带, 标数值, 不从零起, 图例在内
+energy_stack_lines_regime_marks__ouroboros2026 | 柱线组合图, 堆叠柱状图 | 负载特征与动机, 能耗与能效, 构成分解 | 图内标注, 图例在上
+storage_bars_traffic_share__sparta2027 | 柱线组合图, 百分比堆叠柱 | 负载特征与动机 | 小多图, 双轴, 参照线, 同色深浅, 两级横轴, 图例在内
+# ---- 构成与分解 ----
+ops_vs_latency_share_linked_bars__dfx2022 | 百分比堆叠柱 | 构成分解, 负载特征与动机 | 横向, 标数值, 图内标注, 图例在下
+energy_breakdown_single_bar__s2ta2022 | 百分比堆叠柱 | 构成分解, 负载特征与动机 | 横向, 标数值, 图例在上
+runtime_breakdown_three_devices__vitality2023 | 百分比堆叠柱 | 构成分解, 负载特征与动机 | 横向, 标数值, 图内标注, 图例在上
+latency_breakdown_grayscale_stack__matcha2022 | 百分比堆叠柱 | 构成分解, 负载特征与动机 | 灰度, 图例在内
+energy_breakdown_static_dynamic_stack__regate2025 | 百分比堆叠柱 | 构成分解, 能耗与能效, 负载特征与动机 | 小多图, 纹理, 双重编码, 两级横轴, 共用图例, 图例在上
+latency_breakdown_pie__dfx2022 | 饼图 | 构成分解 | 标数值, 图例在右
+area_delay_breakdown_grayscale_pies__bramac2023 | 饼图 | 构成分解 | 小多图, 灰度, 标数值, 图例在右
+area_power_breakdown_labeled_pies__sparta2027 | 饼图 | 构成分解, 面积与资源 | 小多图, 标数值, 无图例
+hierarchical_area_breakdown_bars__terapool2026 | 层次分解图 | 构成分解, 面积与资源 | 横向, 标数值, 无图例
+instruction_energy_horizontal_stack__mempool2021 | 堆叠柱状图 | 构成分解, 能耗与能效 | 横向, 标数值, 图例在内
+stall_fraction_table_bars__terapool2026 | 百分比堆叠柱, 表格 | 构成分解, 性能对比 | 横向, 标数值, 图例在下
+throughput_hatched_stack_panels__bramac2023 | 堆叠柱状图 | 性能对比, 构成分解, 与已有工作对比 | 小多图, 纹理, 图例在内
+throughput_base_plus_increment_bars__comefa2022 | 堆叠柱状图, 分组柱状图 | 性能对比, 构成分解 | 图例在内
+eda_runtime_stack_total_labels__terapool2026 | 堆叠柱状图 | 构成分解, 物理实现与实测 | 标数值, 两级横轴, 图例在上
+compile_time_stack_inside_labels__streamtensor2025 | 堆叠柱状图 | 构成分解, 算法过程 | 标数值, 图例在上
+energy_savings_stack_total_labels__regate2025 | 堆叠柱状图 | 能耗与能效, 构成分解 | 小多图, 纹理, 双重编码, 标数值, 共用图例, 图例在上
+traffic_ops_stack_ratio_labels__sparta2027 | 堆叠柱状图 | 构成分解, 性能对比, 与已有工作对比 | 小多图, 归一化, 标数值, 双轴, 误差线, 同色深浅, 图例在内
+latency_grayscale_stack_axis_arrow__dfx2022 | 堆叠柱状图 | 负载特征与动机, 性能对比 | 灰度, 图内标注, 图例在内
+carbon_vs_lifespan_highlight_optimum__regate2025 | 堆叠柱状图 | 权衡与设计空间, 能耗与能效 | 小多图, 纹理, 突出重点, 共用图例, 图例在上
+# ---- 趋势、可扩展性、敏感性 ----
+adp_vs_lut_size_lines__kratos2024 | 折线图 | 权衡与设计空间, 随参数的趋势 | 小多图, 归一化, 双重编码, 共用图例, 图例在上
+efficiency_eight_lines_color_dash__accelcim2026 | 折线图 | 敏感性分析 | 双重编码, 不从零起, 图例在内
+memory_vs_image_size_bw_lines__aocstream2023 | 折线图 | 负载特征与动机, 面积与资源 | 灰度, 图例在上
+cycles_loglog_lines_shared_legend__sam2023 | 折线图 | 性能对比, 随参数的趋势 | 小多图, 对数轴, 双重编码, 共用图例, 图例在上
+perplexity_grid_small_multiples__sparta2027 | 折线图 | 精度与质量, 敏感性分析 | 小多图, 参照线, 同色深浅, 共用图例, 不从零起, 图例在上
+accuracy_metric_dataset_grid__topkspmv2021 | 折线图 | 精度与质量 | 小多图, 双重编码, 共用图例, 不从零起, 图例在下
+frequency_broken_axis_lines__sst2025 | 折线图 | 性能对比, 随参数的趋势 | 断轴, 双重编码, 图例在内
+memory_access_broken_axis_band__trim2025 | 折线图 | 性能对比, 与已有工作对比 | 断轴, 归一化, 标数值, 图内标注, 范围带, 参照线, 图例在内
+network_throughput_latency_curves__mempool2021 | 折线图 | 性能对比, 随参数的趋势 | 小多图, 图例在内
+accuracy_vs_layers_annotated_lines__polylut2023 | 折线图 | 精度与质量, 随参数的趋势 | 图内标注, 参照线, 不从零起, 图例在上
+frequency_vs_pipeline_depth_bands__rapidlayout2020 | 折线图 | 性能对比, 敏感性分析 | 范围带, 参照线, 双重编码, 不从零起, 图例在上
+occupancy_distribution_zoom_inset__tailors2023 | 折线图, 累积分布图 | 模型与工具验证, 负载特征与动机 | 小多图, 局部放大, 参照线, 图例在内
+scalability_bars_step_ratios__dfx2022 | 简单柱状图 | 随参数的趋势 | 标数值, 图内标注, 无图例
+throughput_bars_cause_annotations__ouroboros2026 | 简单柱状图 | 敏感性分析 | 归一化, 图内标注, 无图例
+lut_error_curves_direct_labels__hgpipe2024 | 折线图 | 误差分析 | 图内标注, 无图例
+tanh_step_approximation__finngl2025 | 折线图 | 算法过程, 误差分析 | 图例在内
+# ---- 权衡与设计空间 ----
+design_space_pareto_infeasible_region__hida2024 | Pareto 前沿图, 散点图 | 权衡与设计空间 | 图内标注, 突出重点, 图例在内
+pareto_fronts_segmented_loglog__accelcim2026 | Pareto 前沿图 | 权衡与设计空间 | 小多图, 对数轴, 图内标注, 图例在内
+error_vs_luts_pareto_steps__polylut2023 | Pareto 前沿图 | 权衡与设计空间 | 图内标注, 标数值, 突出重点, 不从零起, 图例在上
+error_vs_latency_pareto_labeled__neuralut2024 | Pareto 前沿图 | 权衡与设计空间, 与已有工作对比 | 图内标注, 标数值, 不从零起, 图例在上
+area_delay_pareto_small_multiples__rlmul2025 | Pareto 前沿图 | 权衡与设计空间, 与已有工作对比 | 小多图, 共用图例, 不从零起, 图例在上
+efficiency_scatter_colorbar__accelcim2026 | 散点图 | 权衡与设计空间 | 色条, 无图例
+placement_methods_scatter__rapidlayout2020 | 散点图 | 算法过程, 权衡与设计空间 | 小多图, 双重编码, 参照线, 共用图例, 图例在上
+quality_efficiency_errorbar_points__sparta2027 | 范围与误差线图 | 权衡与设计空间, 敏感性分析 | 小多图, 误差线, 双重编码, 同色深浅, 参照线, 图例在内
+runtime_scatter_trendline__koios2021 | 散点图 | 算法过程, 随参数的趋势 | 图例在内
+prediction_scatter_labeled_outliers__tailors2023 | 散点图 | 模型与工具验证 | 参照线, 图内标注, 无图例
+simulator_validation_scatter__regate2025 | 散点图 | 模型与工具验证 | 小多图, 对数轴, 参照线, 图内标注, 无图例
+roofline_bandwidth_lines__topkspmv2021 | Roofline 图 | 性能对比, 负载特征与动机 | 小多图, 对数轴, 图内标注, 同色深浅, 双重编码, 图例在内
+roofline_hand_drawn__hgpipe2024 | Roofline 图 | 负载特征与动机, 性能对比 | 图内标注, 标数值, 无图例
+# ---- 分布与不确定性 ----
+efficiency_drop_histogram__accelcim2026 | 直方图 | 负载特征与动机 | 参照线, 无图例
+delay_histogram_density_curve__ufomac2024 | 直方图 | 负载特征与动机 | 不从零起, 无图例
+occupancy_long_tail_histogram__tailors2023 | 直方图 | 负载特征与动机 | 断轴, 图内标注, 无图例
+channel_utilization_histogram_pair__doubleduty2025 | 直方图 | 物理实现与实测, 负载特征与动机 | 断轴, 图例在内
+attention_distribution_by_layer__vitality2023 | 直方图 | 负载特征与动机, 算法过程 | 小多图, 同色深浅, 图内标注, 图例在右
+sram_demand_cdf_panels__regate2025 | 累积分布图 | 负载特征与动机 | 小多图, 双重编码, 图例在内
+efficiency_boxplots_by_capacity__accelcim2026 | 箱线图 | 负载特征与动机 | 无图例
+layer_sparsity_boxplots_line__tasd2025 | 箱线图, 折线图 | 负载特征与动机 | 图例在内
+alm_vs_sparsity_boxplots_trend__kratos2024 | 箱线图 | 面积与资源, 随参数的趋势 | 小多图, 归一化, 参照线, 图例在内
+accuracy_boxplots_ablation__neuralut2024 | 箱线图 | 消融, 精度与质量 | 图内标注, 不从零起, 无图例
+sparsity_violins_attention_heatmap__sparta2027 | 小提琴图, 热力图 | 负载特征与动机 | 小多图, 图内标注, 色条, 无图例
+fmax_range_plot__kratos2024 | 范围与误差线图 | 性能对比 | 小多图, 误差线, 共用图例, 不从零起, 图例在上
+benchmark_metric_ranges__koios2021 | 范围与误差线图 | 负载特征与动机 | 小多图, 误差线, 图例在右
+optimization_trajectories_mean_band__rlmul2025 | 折线图 | 算法过程 | 小多图, 范围带, 共用图例, 不从零起, 图例在上
+convergence_curves_bands__rapidlayout2020 | 折线图 | 算法过程 | 小多图, 对数轴, 范围带, 双重编码, 共用图例, 图例在上
+# ---- 二维数据 ----
+speedup_heatmap_grid__bramac2023 | 热力图 | 性能对比, 随参数的趋势 | 小多图, 色条, 无图例
+network_traffic_heat_on_topology__gemini2024 | 热力图 | 负载特征与动机, 性能对比 | 色条, 无图例
+best_dataflow_per_layer_dots__flexagon2023 | 点阵图 | 负载特征与动机 | 图例在右
+decision_surface_contours__polylut2023 | 等高线图 | 算法过程 | 无图例
+# ---- 消融 ----
+ablation_ladder_sequential_blues__sparta2027 | 分组柱状图 | 消融 | 归一化, 同色深浅, 两级横轴, 不从零起, 图例在内
+ablation_bars_gain_arrows__vitality2023 | 简单柱状图 | 消融, 精度与质量 | 标数值, 图内标注, 不从零起, 无图例
+ablation_dsp_bars_accuracy_lines__hgpipe2024 | 柱线组合图 | 消融, 精度与质量, 面积与资源 | 横向, 双轴, 标数值, 图例在内
+ablation_mirrored_bars__ouroboros2026 | 简单柱状图 | 消融 | 小多图, 横向, 归一化, 标数值, 无图例
+# ---- 时间与过程 ----
+pipeline_timing_trace__hgpipe2024 | 时间线 | 运行时行为 | 标数值, 图内标注, 无图例
+speedup_bars_stage_timeline__sparta2027 | 分组柱状图, 时间线 | 性能对比, 运行时行为 | 小多图, 归一化, 标数值, 同色深浅, 两级横轴, 图例在内
+latency_telemetry_stacked_area__radsim2022 | 柱线组合图, 堆叠面积图 | 运行时行为, 构成分解 | 小多图, 双轴, 图例在内
+# ---- 物理实现与实测 ----
+fpga_layout_resource_table__dfx2022 | 版图与照片, 表格 | 物理实现与实测 | 无图例
+floorplan_visualization__rapidlayout2020 | 版图与照片 | 物理实现与实测 | 无图例
+hierarchical_layout_zoom__terapool2026 | 版图与照片 | 物理实现与实测 | 图内标注, 标数值, 无图例
+routing_congestion_maps__terapool2026 | 版图与照片, 热力图 | 物理实现与实测 | 小多图, 色条, 无图例
+chip_micrograph_spec_table__gemmchip2026 | 版图与照片, 表格 | 物理实现与实测 | 图内标注, 无图例
+shmoo_and_measured_efficiency__gemmchip2026 | Shmoo 图, 折线图, 简单柱状图 | 物理实现与实测, 能耗与能效 | 小多图, 双轴, 轴线染色, 图例在内

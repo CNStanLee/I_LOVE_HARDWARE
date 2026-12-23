@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Source : Aman Arora et al., "CoMeFa: Compute-in-Memory Blocks for FPGAs", FCCM 2022.
-           arXiv:2203.12521 (https://arxiv.org/abs/2203.12521), Fig. 7, file "figures_bagus/read_write_cycle_in_comefa.pdf".
+           arXiv:2203.12521 (https://arxiv.org/abs/2203.12521), Fig. 4, file "figures_bagus/read_write_cycle_in_comefa.pdf".
   License: CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0)
   Changes: converted from the authors' original PDF figure to SVG with pdftocairo; no other modification.
   Collected for study in the I_LOVE_HARDWARE figure library.
